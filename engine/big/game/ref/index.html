@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Остановленная полночь</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c1026'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23f0dca8'/%3E%3Cpath d='M15 7h2v9h-2z' fill='%230c1026'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body class="title">
+<canvas aria-label="Игра «Остановленная полночь»" role="img"></canvas>
+<div class="bars" aria-hidden="true"></div>
+<div class="hud" hidden>
+<div class="lives" role="img" aria-label="Жизни"></div>
+<div class="loot"><span class="sp"><svg viewBox="0 0 16 16"><path d="M8 1l3.4 7L8 15 4.6 8z"/></svg><b>0</b></span><span class="ge"></span></div>
+<div class="abl"></div>
+<button class="ico" data-testid="pause" aria-label="Пауза"><svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+<div class="bossbar" hidden><span>Страж</span><i></i></div>
+</div>
+<div class="card" aria-hidden="true"><small></small><b></b></div>
+<div class="hint" hidden></div>
+<div class="sub" aria-live="polite"></div>
+<div class="touch" hidden>
+<div class="stick" data-testid="stick"><i></i></div>
+<div class="btns"><button data-testid="freeze" aria-label="Секундомер"></button><button data-testid="magnet" aria-label="Магнит"></button><button data-testid="jump" aria-label="Прыжок, держать в падении: зонт"></button></div>
+</div>
+<main class="menu" id="title">
+<h1>Остановленная<br>полночь</h1>
+<p>Город уснул в двенадцать. Проснулась только ты.</p>
+<div class="row"><button class="big" data-testid="play">Играть</button><button class="big alt" data-testid="continue" hidden>Продолжить</button></div>
+<dl class="keys"><div><dt>WASD</dt><dd>бег</dd></div><div><dt>Пробел</dt><dd>прыжок, второй раз в воздухе</dd></div><div><dt>Мышь</dt><dd>камера</dd></div><div><dt>P</dt><dd>пауза</dd></div><div><dt>M</dt><dd>звук</dd></div></dl>
+</main>
+<section class="menu" id="pause" hidden aria-label="Пауза">
+<h2>Пауза</h2><p class="where"></p>
+<div class="col"><button class="big" id="back">Дальше</button><button id="mute">Звук включён</button><button id="again">Начать главу заново</button><button id="quit">На первый экран</button></div>
+<dl class="keys"></dl>
+</section>
+<section class="menu" id="won" hidden aria-label="Конец">
+<h2>Доброе утро</h2><dl class="sum"></dl>
+<div class="row"><button class="big" id="replay">Сыграть ещё раз</button></div>
+</section>
+<section class="menu" id="nogl" hidden><h2>Здесь не запустить 3D</h2><p>Игре нужен WebGL 2, а браузер его не даёт. Включите аппаратное ускорение в настройках браузера или откройте игру в свежем Chrome, Safari или Firefox.</p></section>
+</body>
+</html>

@@ -1,0 +1,104 @@
+// Главы собираются «черепашкой»: она ставит площадку впереди и тут же записывает автопилоту, как до неё добраться.
+const D = [[0, -1], [1, 0], [0, 1], [-1, 0]];
+const go = (x, z, e = .5) => ({ k: 'go', x, z, e }), C = 'Часовщик', I = 'Искра', S = 'Страж';
+class Turtle {
+  constructor(ch, name, kill) { Object.assign(this, { ch, name, boxes: [], movers: [], winds: [], crates: [], plates: [], lamps: [], sparks: [], bugs: [], talks: [], items: [], spikes: [], pads: [], ops: [], plats: [], deco: [], face: Math.PI, kill, x: 0, y: 0, z: 0, d: 0, on: null }); }
+  at(f, s = 0) { const [a, b] = D[this.d]; return [this.x + a * f - b * s, this.z + b * f + a * s]; }
+  box(a, b, s, w, top, h, mat, o = {}) { const [x0, z0] = this.at(a, s - w / 2), [x1, z1] = this.at(b, s + w / 2), q = { x0: Math.min(x0, x1), x1: Math.max(x0, x1), z0: Math.min(z0, z1), z1: Math.max(z0, z1), y0: top - h, y1: top, mat, ...o }; this.boxes.push(q); return q; }
+  op(...o) { this.ops.push(...o); return this; }
+  say(...lines) { const [x, z] = this.c; this.talks.push({ x, y: this.y, z, r: Math.max(3.4, Math.min(this.w, this.len) / 2 + .6), lines, lamp: this.lamps.length }); return this; }
+  // следующая площадка: промежуток, длина, ширина, подъём
+  plat(gap, len, w, rise = 0, o = {}) {
+    const y = this.y + rise, [lx, lz] = this.at(gap + Math.min(1.5, len / 2), o.s || 0), g = gap + (this.on ? 1.5 : 0), dbl = g > 2.7 || rise > 1.2, gl = g > 5.4 || o.glide;
+    if (this.boxes.length && !o.quiet) { if (!this.on) this.op(go(...this.at(-.5, 0), .4)); this.op({ k: 'jump', x: lx, z: lz, y, d: dbl, g: gl }); if (!o.bare) for (let i = 1; i < 4; i++) { const [sx, sz] = this.at(gap * i / 4, (o.s || 0) * i / 4); this.spark(sx, this.y + rise * i / 4 + (dbl ? 2.3 : 1.5) * Math.sin(i / 4 * Math.PI) + .5, sz); } }
+    const b = this.box(gap, gap + len, o.s || 0, w, y, o.h || 1.1, o.mat || 'floor', o.box); this.plats.push({ ...b, d: this.d, tag: o.tag, rail: o.rail }); [this.x, this.z] = this.at(gap + len, o.s || 0); this.y = y; this.len = len; this.w = w; this.c = this.at(-len / 2); this.on = null; this.b = b; return this;
+  }
+  turn(k) { [this.x, this.z] = this.c; this.d = (this.d + k + 4) % 4; [this.len, this.w] = [this.w, this.len]; [this.x, this.z] = this.at(this.len / 2); return this; }
+  spark(x, y, z) { this.sparks.push({ x, y, z, i: this.sparks.length }); }
+  row(n, a = -this.len + 1.5, b = -1, s = 0, h = .8) { for (let i = 0; i < n; i++) { const [x, z] = this.at(a + (b - a) * i / (n - 1 || 1), s); this.spark(x, this.y + h, z); } return this; }
+  // тайник в стороне от дороги
+  side(s, f = -this.len / 2, rise = 1, n = 5) { const b = this.box(f - 1.3, f + 1.3, s, 2.6, this.y + rise, .7, 'small'); this.plats.push({ ...b, d: this.d, tag: 'side' }); const [x, z] = this.at(f, s); for (let i = 0; i < n; i++) this.spark(x + Math.cos(i * 6.283 / n) * .75, this.y + rise + .8, z + Math.sin(i * 6.283 / n) * .75); return this; }
+  lamp(s = this.w / 2 - .7) { const [x, z] = this.at(-this.len / 2, s), i = this.lamps.length, [cx, cz] = this.c; this.lamps.push({ x, y: this.y, z, at: [cx, this.y, cz] }); return this.op({ k: 'lamp', i }, go(cx, cz, .6)); }
+  mover(m) { this.movers.push({ ph: 0, rest: .18, ax: 0, ay: 0, az: 0, h: .6, ux: 0, uz: 0, o: 0, st: 0, cx: m.x, cy: m.y, cz: m.z, ...m }); return this.movers.at(-1); }
+  slide(gap, size, dist, time, rise = 0, ph = 0) { const [x, z] = this.at(gap + size / 2), [a, b] = D[this.d], m = this.mover({ kind: 'slide', x, y: this.y, z, ax: a * dist, az: b * dist, ay: rise, time, ph, w2: size / 2, d2: size / 2, look: 'raft' }); if (!this.on) this.op(go(...this.at(-.5), .4)); this.op({ k: 'board', m, near: 0 }, { k: 'ride', m, far: 1 }); [this.x, this.z] = this.at(gap + size + dist); this.y += rise; this.on = m; this.c = [m.x + m.ax, m.z + m.az]; this.w = this.len = size; return this; }
+  lift(gap, size, h, time) { return this.slide(gap, size, 0, time, h); }
+  cross(gap, size, dist, time, ph = 0) { const [x0, z0] = this.at(gap + size / 2, -dist / 2), [x1, z1] = this.at(gap + size / 2, dist / 2), m = this.mover({ kind: 'slide', x: x0, y: this.y, z: z0, ax: x1 - x0, az: z1 - z0, time, ph, rest: .05, w2: size / 2, d2: size / 2, look: 'raft' }); const [mx, mz] = this.at(gap + size / 2); if (!this.on) this.op(go(...this.at(-.5), .4)); this.op({ k: 'board', m, mid: [mx, mz] }, { k: 'mid', m, at: [mx, mz] }); [this.x, this.z] = this.at(gap + size); this.on = m; this.c = [mx, mz]; this.w = this.len = size; return this; }
+  crumble(n, gap = 1.6, rise = .35, zig = 0) { for (let i = 0; i < n; i++) { const s = zig * (i % 2 ? 1 : -1), [x, z] = this.at(gap + 1.1, s); this.mover({ kind: 'fall', x, y: this.y + rise, z, w2: 1.1, d2: 1.1, h: .45, look: 'crack' }); if (!this.on) this.op(go(...this.at(-.5), .4)); this.op({ k: 'jump', x, z, y: this.y + rise, d: false, e: .5 }); this.spark(x, this.y + rise + .9, z); [this.x, this.z] = this.at(gap + 2.2); this.y += rise; this.on = true; } return this; }
+  disc(gap, r, w, rise = 0) { const [x, z] = this.at(gap + r), y = this.y + rise; this.mover({ kind: 'disc', x, y, z, r, w, w2: r, d2: r, h: .7, look: 'gear' }); this.op(go(...this.at(-.5), .45), { k: 'jump', x, z, y, d: true }); for (let i = 0; i < 4; i++) this.spark(x + Math.cos(i * 1.57) * r * .6, y + .8, z + Math.sin(i * 1.57) * r * .6); [this.x, this.z] = this.at(gap + r * 2); this.y = y; this.c = [x, z]; this.len = this.w = r * 2; this.on = null; return this; }
+  bug(f, span, time = 3, ph = 0) { const [ax, az] = this.at(f, -span / 2), [bx, bz] = this.at(f, span / 2), b = { ax, az, bx, bz, y: this.y, time, ph, x: ax, z: az }; this.bugs.push(b); return this.op({ k: 'stomp', b }); }
+  spike(a, b, s, w) { const [x0, z0] = this.at(a, s - w / 2), [x1, z1] = this.at(b, s + w / 2), [hx, hz] = this.at((a + b) / 2 + 1.2, s); this.spikes.push({ x0: Math.min(x0, x1), x1: Math.max(x0, x1), z0: Math.min(z0, z1), z1: Math.max(z0, z1), y: this.y, hx, hz }); return this; }
+  hop(a, b) { const [x0, z0] = this.at(a), [x1, z1] = this.at(b); return this.op(go(x0, z0, .35), { k: 'jump', x: x1, z: z1, y: this.y, d: Math.abs(b - a) > 3.4 }); }
+  // поток воздуха в провале; дальше обязательно идёт площадка выше
+  wind(gap, rise, len, w, o = {}) { const [x, z] = this.at(gap / 2), r = Math.min(gap / 2, 3), q = { x0: x - r, x1: x + r, z0: z - r, z1: z + r, y0: this.y - 7, y1: this.y + rise + 2.6, power: 7.5, ph: 0, ...o }; this.winds.push(q); this.op(go(...this.at(-.5), .4)); const y = this.y + rise, [tx, tz] = this.at(gap + Math.min(1.5, len / 2)); this.op({ k: 'soar', w: q, cx: x, cz: z, x: tx, z: tz, y }); for (let i = 0; i < 5; i++) this.spark(x, this.y + 1.5 + i * rise / 5, z); return this.plat(gap, len, w, rise, { ...o.plat, quiet: true }); }
+  pad(f, v, gap, rise, len, w, o = {}) { const [x, z] = this.at(f); this.pads.push({ x, y: this.y, z, r: .95, v }); const [tx, tz] = this.at(gap + Math.min(1.5, len / 2)); this.op(go(...this.at(f - 2.2), .35), { k: 'pad', x, z, tx, tz, y: this.y + rise }); for (let i = 0; i < 4; i++) this.spark(x, this.y + 2 + i * 1.1, z); return this.plat(gap, len, w, rise, { ...o, quiet: true }); }
+  item(type, n, f, lines) { const [x, z] = this.at(f); this.items.push({ type, n, x, y: this.y + .6, z, lines }); return this.op(go(x, z, .5), { k: 'calm' }); }
+  crate(f, s) { const [x, z] = this.at(f, s), c = { hx: x, hy: this.y + .01, hz: z }; this.crates.push(c); return c; }
+  // ящик на плиту: дверь держится, пока он лежит
+  plate(f, s, id) { const [x, z] = this.at(f, s), q = { x, y: this.y, z, id }; this.plates.push(q); return q; }
+  door(f, id, w = this.w + 7) { const [x, z] = this.at(f); for (const k of [-1, 1]) this.box(f - .5, f + .5, k * (w / 4 + .7), w / 2 - 1.4, this.y + 5.2, 5.2 + 1, 'wall'); this.box(f - .5, f + .5, 0, 2.8, this.y + 5.2, 1.6, 'wall'); const s = this.d % 2; return this.mover({ kind: 'door', id, x, y: this.y + 3.6, z, ay: 3.3, h: 3.6, w2: s ? .3 : 1.4, d2: s ? 1.4 : .3, look: 'door' }); }
+  bring(c, q) { const [a, b] = D[this.d]; return this.op({ k: 'grab', c }, { k: 'put', c, x: q.x, z: q.z, ux: a, uz: b }); }
+  press(f, time, ph) { const [x, z] = this.at(f), [a, b] = D[this.d], s = this.d % 2, m = this.mover({ kind: 'press', hazard: true, x, y: this.y + 2.6, z, ay: 2.6, h: 2.6, time, ph, w2: s ? 1 : this.w / 2 - .2, d2: s ? this.w / 2 - .2 : 1, bx0: -a * 4, bz0: -b * 4, look: 'press' }); return this.op(go(...this.at(f - 2), .35), { k: 'wait', f: g => { const t = ((g.T / time + ph) % 1 + 1) % 1; return t < .2 || t > .95; } }, go(...this.at(f + 1.9), .5)); }
+  swing(f, time, ph, amp = 1, len = 6) { const [x, z] = this.at(f), [a, b] = D[this.d]; return this.mover({ kind: 'swing', hazard: true, ball: .95, x, y: this.y + 1.1, z, len, amp, time, ph, ux: -b, uz: a, w2: .9, d2: .9, h: .9, bx0: 0, bz0: 0, look: 'pend' }); }
+  leave(f = -2) { const [x, z] = this.at(f); this.exit = { x, y: this.y, z, d: this.d }; return this.op(go(x, z, .3), { k: 'end' }); }
+}
+
+function roofs() {
+  const t = new Turtle(1, 'Крыши', -13); t.plat(-5, 10, 10, 0, { tag: 'start' }); t.spawn = [0, 0, 2.5];
+  t.say([C, 'Искра? Слышишь меня? Это рупор над тобой.'], [C, 'Часы встали ровно в полночь. Весь город застыл, проснулась только ты.'], [I, 'Темно. Где все фонари?'], [C, 'Погасли. Зажигай их по дороге и иди ко мне, наверх.']);
+  t.plat(2.3, 7, 7).row(4).plat(2.4, 6, 7, 1).lamp().say([C, 'Вот так. У горящего фонаря ты всегда очнёшься, если упадёшь.']);
+  t.plat(3.4, 6, 6, 2.4).row(3).say([I, 'Если толкнуться ещё раз прямо в воздухе, выходит выше!']).side(7.5, -3, 1.4); t.turn(1).slide(1.3, 3.2, 9, 3.2).plat(1.5, 9, 9).lamp().say([C, 'Осторожно, заводные жуки. Они чинили крыши, а теперь не узнают никого.'], [C, 'Прыгни сверху, у них там пружина.']).bug(-3.2, 5, 2.6).bug(-2, 5, 2.2, .7);
+  t.turn(-1).crumble(5, 1.5, .4, .7).plat(1.6, 8, 8, .3).lamp().row(4).say([I, 'Черепица под ногами сыплется.'], [C, 'Город держится на ходе часов. Пока они стоят, он понемногу падает.']);
+  t.lift(1.3, 3.4, 8, 3.4).plat(1.4, 10, 9, 0).bug(-6, 5, 2).bug(-3, 5, 1.8, .5).row(5, -8, -1).side(-8, -5, 1.8, 6);
+  t.plat(2.4, 15, 1.5, .4, { mat: 'beam' }).row(7).plat(2, 6, 7, .6).lamp().turn(1).cross(1.5, 3, 7, 2.6).cross(1.6, 3, 7, 2.2, .5).plat(1.6, 8, 8, .4).bug(-4, 5, 1.7);
+  t.disc(1.7, 3, .7).disc(1.9, 3, -.9, .8).plat(1.9, 7, 7, .8).lamp().say([C, 'Это зубчатое колесо старой ратуши. Когда-то по нему сверяли время.'], [I, 'А почему часы встали?'], [C, '…Сломались. Иди, Искра, не стой.']);
+  t.turn(-1).plat(2.5, 2.6, 2.6, 2.4, { mat: 'small' }).plat(2.5, 2.6, 2.6, 2.4, { mat: 'small' }).plat(2.5, 2.6, 2.6, 2.4, { mat: 'small' }).plat(2.6, 11, 10, 1).lamp().bug(-7, 6, 2.2).bug(-5, 6, 2, .4).item('umbrella', 0, -2.5, [[I, 'Зонт! Чей он?'], [C, 'Мой. Раскрой его в падении, и воздух тебя удержит.']]);
+  t.plat(15, 10, 10, -5, { glide: true }).lamp().row(5).plat(13, 12, 11, -3, { glide: true, tag: 'end' }).row(5, -9, -4).leave(-2.5); return t;
+}
+function garden() {
+  const t = new Turtle(2, 'Оранжерея', -13); t.plat(-5, 10, 11, 0, { tag: 'start' }); t.spawn = [0, 0, 2.5];
+  t.say([C, 'Оранжерея. Здесь росло всё, что цветёт по ночам.'], [C, 'Из труб идёт тёплый воздух. Поймай его зонтом.']); t.wind(7, 4, 8, 8).lamp().row(4).wind(9, 7, 8, 8).row(4).say([I, 'Я лечу!'], [C, 'Ты смеёшься. Я и забыл, как это звучит.']);
+  t.turn(1).plat(2.4, 14, 7, .4).spike(-11.2, -9.8, 0, 7).hop(-12.3, -8.4).spike(-6.6, -5.2, 0, 7).hop(-7.6, -3.6).side(8, -8, 1.6, 6);
+  t.pad(-1.2, 17, 2.4, 5, 7, 7).row(3).say([I, 'Грибы пружинят!']).pad(-1.2, 17, 5, 5, 8, 8).lamp().bug(-4, 5, 2);
+  t.turn(-1).plat(14, 8, 8, -3, { glide: true }).row(3).wind(9, 8, 7, 7, { time: 3.4 }).lamp().say([C, 'Этот вентилятор дышит с перерывами. Подожди его.']).wind(9, 7, 6, 6, { time: 3, ph: .4 });
+  t.turn(1).plat(2.4, 14, 1.6, 0, { mat: 'beam' }).row(6).plat(2, 9, 9, .5).lamp().bug(-6, 6, 2).bug(-3.4, 6, 1.7, .5).say([I, 'Здесь чья-то лейка. Вода в ней застыла на лету.'], [C, 'Это Марта. Она поливала орхидеи, когда пробило двенадцать.'], [I, 'Мы её разбудим.']);
+  t.crumble(4, 1.6, .5, .6).plat(1.6, 6, 6, .4).pad(-1.2, 18, 4, 6, 6, 6).turn(-1).wind(10, 9, 8, 8).lamp().row(3).plat(18, 7, 7, -6, { glide: true }).side(-8, -3, 1.2, 6).wind(8, 6, 7, 7, { time: 3.2, ph: .2 });
+  t.plat(3.4, 12, 11, 1).lamp().bug(-8, 7, 2.2).bug(-6, 7, 1.9, .3).bug(-4.4, 7, 2, .8).item('gear', 1, -2.4, [[I, 'Первая шестерня. Тёплая.'], [C, 'Секундная. Осталось две.'], [C, 'Знаешь, можно и не спешить. Ночь теперь длинная.']]); t.plat(2.4, 9, 9, 0, { tag: 'end' }).row(3, -7, -4).leave(-2.5); return t;
+}
+function foundry() {
+  const t = new Turtle(3, 'Литейная', -7.5); t.plat(-5, 10, 11, 0, { tag: 'start' }); t.spawn = [0, 0, 2.5];
+  t.say([C, 'Литейная. Внизу расплав, не оступись.'], [C, 'На верстаке мой старый магнит. Железо его слушается.']).plat(2.4, 20, 10).lamp().item('magnet', 0, -14, [[I, 'Тянет, как будто за руку.'], [C, 'Дверь держит тяжёлая плита. Сама ты слишком лёгкая, поставь на неё ящик.']]);
+  let c = t.crate(-9, 2.6), q = t.plate(-5.5, 2.4, 'a'); t.bring(c, q); t.door(-2, 'a'); t.op(go(...t.at(-4, 0), .5), { k: 'wait', f: g => g.L.movers.find(m => m.id === 'a').o > .95 }, go(...t.at(-.6), .5));
+  t.plat(2.4, 10, 8).row(4).turn(1).plat(2.4, 12, 9).lamp().say([I, 'Слишком высоко даже для двух прыжков.'], [C, 'А если встать на что-нибудь?']); c = t.crate(-6, -2.4); { const [x, z] = t.at(-.75); t.bring(c, { x, z }); const [jx, jz] = t.at(-3); t.op(go(jx, jz, .4), { k: 'jump', x, z, y: t.y + 1.3, d: false, e: .45 }); t.y += 4; const [lx, lz] = t.at(1.4); t.op({ k: 'jump', x: lx, z: lz, y: t.y, d: true }); t.plat(0, 8, 9, 0, { quiet: true, h: 5.5 }); }
+  t.row(3).lamp(); const belt = (gap, len, w, v, side = 0) => { const k = D[t.d]; t.plat(gap, len, w, 0, { mat: 'belt', box: { belt: true, bx: k[0] * v - k[1] * side, bz: k[1] * v + k[0] * side } }); return t; };
+  belt(2.2, 16, 4, -3.4).row(6); t.plat(1.8, 5, 7, .6); belt(2, 12, 3.4, 0, 2.2).row(5); belt(1.6, 12, 3.4, 0, -2.2).row(5); t.plat(2, 7, 8, .5).lamp().say([I, 'Сколько железа. Что здесь отливали?'], [C, 'Колокола. Фонари. Тебя.']);
+  t.turn(-1).plat(2.3, 20, 6).press(-16, 3, 0).press(-11, 2.7, .35).press(-6, 2.5, .6).row(5, -18, -3).plat(2.4, 7, 8, .6).lamp().bug(-3.5, 5, 1.8);
+  t.turn(1).slide(1.4, 3.6, 10, 3.6).plat(1.4, 8, 9, 0).lamp(); t.plat(2.4, 17, 11).say([C, 'Здесь две плиты и два ящика. Ничего, ты сильнее, чем кажешься.']);
+  { const a = t.crate(-13, -3.4), b = t.crate(-13, 3.4), pa = t.plate(-5.6, -3.2, 'b'), pb = t.plate(-5.6, 3.2, 'b'); t.bring(a, pa).op(go(...t.at(-12, 0), .6)).bring(b, pb).door(-2, 'b'); t.op(go(...t.at(-4.4, 0), .5), { k: 'wait', f: g => g.L.movers.find(m => m.id === 'b').o > .95 }, go(...t.at(-.6), .5)); }
+  t.plat(2.3, 7, 8, .4).lamp().row(3).turn(-1).plat(14, 7, 7, -3.5, { glide: true }).wind(9, 7, 7, 7, { time: 3.4 }).lamp(); t.side(8, -3, 1.4, 6).lift(1.4, 3.4, 7, 3).plat(1.4, 10, 9).bug(-6.5, 6, 1.8).bug(-4, 6, 1.6, .5);
+  belt(2.2, 14, 3.6, -3.2); t.plat(2, 14, 8, .4).lamp().press(-10, 2.5, 0).press(-6, 2.2, .5); t.plat(2.4, 11, 10, .6).lamp().item('gear', 2, -3.5, [[C, 'Минутная. Хорошая работа.'], [I, 'Часовщик, у меня скрипит пружина.'], [C, '…Это от жара. Иди дальше.']]).plat(2.3, 8, 9, 0, { tag: 'end' }).leave(-2.5); return t;
+}
+function hall() {
+  const t = new Turtle(4, 'Зал маятников', -13); t.plat(-5, 10, 11, 0, { tag: 'start' }); t.spawn = [0, 0, 2.5];
+  t.say([C, 'Зал маятников. Часть механизмов ещё бежит на старом заводе.'], [C, 'Возьми секундомер. Он останавливает всё, кроме тебя.']).plat(2.4, 9, 9).lamp().item('watch', 0, -4, [[I, 'Нажала, и стало тихо.'], [C, 'Ненадолго. Пять секунд.']]);
+  const run = (len, n, time) => { t.plat(2.2, len, 3.4, 0, { mat: 'beam' }); t.op({ k: 'wait', f: g => g.cool <= 0 && g.freezeT <= 0 }, { k: 'fz' }, go(...t.at(-1), .6)); for (let i = 0; i < n; i++) t.swing(-len + 3 + i * (len - 5) / (n - 1), time, i * 1.9, .85, 5); return t.row(8, -len + 2, -2); };
+  run(22, 7, .95).plat(2.3, 7, 8, .3).lamp().say([I, 'На стене страница из дневника.'], [I, '«Завод Искры кончится в полночь. Ключ сломан, второго нет».']);
+  t.turn(1).disc(1.7, 3.2, 1).disc(1.8, 3, -1.4, 1).disc(1.8, 2.6, 1.8, 1).plat(1.8, 7, 7, .8).lamp();
+  const piston = (gap, h) => { const [x, z] = t.at(gap + 1.6), m = t.mover({ kind: 'piston', x, y: t.y, z, ay: h, time: 1.5, w2: 1.6, d2: 1.6, h: .8, look: 'piston' }); t.op(go(...t.at(-.5), .4), { k: 'board', m, near: 0 }, { k: 'wait', stay: m, f: g => g.cool <= 0 && g.freezeT <= 0 && m.cy > m.y + h - .15 }, { k: 'fz', stay: m }); [t.x, t.z] = t.at(gap + 3.2); t.y += h; t.on = m; return t; };
+  t.say([C, 'Поршни бьют слишком быстро. Поймай верхнюю точку.']); piston(1.4, 7).plat(1.6, 7, 7, 1.2).lamp(); piston(1.4, 7).plat(1.6, 8, 8, 1.2).lamp().say([I, '«Тогда пусть полночь не кончается».'], [I, 'Часовщик. Это вы остановили часы.'], [C, 'Да.'], [C, 'Иначе в двенадцать ты бы замолчала. Я не смог.']);
+  t.turn(-1).cross(1.6, 3, 9, 1.5).cross(1.6, 3, 9, 1.3, .5).plat(1.6, 7, 7).lamp().side(-8, -3, 1.6, 6); run(24, 8, .85).plat(2.3, 7, 8).lamp();
+  t.turn(1).wind(10, 8, 8, 8, { time: 2.8 }).row(3).plat(2.3, 20, 10).lamp(); { const c = t.crate(-16, 3), q = t.plate(-7, 2.6, 'c'); t.bring(c, q).door(-3, 'c'); t.op(go(...t.at(-5, 0), .5), { k: 'wait', f: g => g.L.movers.find(m => m.id === 'c').o > .95 }, go(...t.at(-.6), .5)); }
+  t.plat(2.3, 7, 8).lamp().say([I, 'Весь город стоит из-за меня.'], [C, 'Город подождёт. Ты бы не подождала.']).turn(-1).disc(1.8, 4.2, 1.5).plat(1.8, 7, 7, .6).lamp(); piston(1.4, 8).plat(1.6, 6, 6, 1).lamp(); run(20, 7, .8);
+  t.plat(2.4, 12, 11).lamp().bug(-8, 7, 1.8).bug(-6, 7, 1.6, .5).item('gear', 3, -3, [[I, 'Часовая. Все три.'], [C, 'Искра, не ходи наверх. Если часы пойдут, пойдёт и твоя полночь.'], [I, 'Я фонарщица. Кто-то должен дождаться утра.']]).plat(2.3, 8, 9, 0, { tag: 'end' }).leave(-2.5); return t;
+}
+function summit() {
+  const t = new Turtle(5, 'Вершина', -13); t.plat(-5, 10, 11, 0, { tag: 'start' }); t.spawn = [0, 0, 2.5];
+  t.say([C, 'Ветер наверху сильный. Держись за зонт.'], [I, 'Вы всё-таки мне помогаете.'], [C, 'Я всегда тебе помогал. Просто боялся.']).wind(9, 7, 8, 8, { time: 3.2 }).lamp().row(3).plat(2.3, 18, 10); { const c = t.crate(-15, -3), q = t.plate(-7, -2.6, 'd'); t.bring(c, q).door(-3, 'd'); t.op(go(...t.at(-5, 0), .5), { k: 'wait', f: g => g.L.movers.find(m => m.id === 'd').o > .95 }, go(...t.at(-.6), .5)); }
+  t.plat(2.3, 6, 7).lamp().turn(1).plat(2.2, 22, 3.4, 0, { mat: 'beam' }); t.op({ k: 'wait', f: g => g.cool <= 0 && g.freezeT <= 0 }, { k: 'fz' }, go(...t.at(-1), .6)); for (let i = 0; i < 7; i++) t.swing(-19 + i * 2.8, .85, i * 1.9, .85, 5); t.row(8, -20, -2).plat(2.3, 7, 8, .3).lamp(); t.turn(-1).crumble(5, 1.5, .5, .7).plat(1.6, 6, 6, .4).lamp().wind(10, 9, 7, 7).wind(9, 8, 7, 7, { time: 3, ph: .3 }).lamp().say([C, 'Дальше Страж. Я собрал его, чтобы никто не тронул часы.'], [C, 'Меня он больше не слушает.'], [I, 'Тогда пусть послушает меня.']);
+  t.plat(13, 6, 6, -4, { glide: true }).lamp(); const [cx, cz] = t.at(17.2), y = t.y; t.op(go(...t.at(-.5), .4), { k: 'jump', x: t.at(4.6)[0], z: t.at(4.6)[1], y, d: true }); t.boxes.push({ x0: cx - 14, x1: cx + 14, z0: cz - 14, z1: cz + 14, y0: y - 2, y1: y, r: 14, cx, cz, mat: 'arena' }); t.plats.push({ ...t.boxes.at(-1), d: 0, tag: 'arena' });
+  for (const k of [0, 1]) { const a = Math.PI / 4 + k * Math.PI, x = cx + Math.cos(a) * 8.5, z = cz + Math.sin(a) * 8.5; t.winds.push({ x0: x - 2, x1: x + 2, z0: z - 2, z1: z + 2, y0: y - 1, y1: y + 10.5, power: 8, ph: 0, boss: true, off: true }); } for (let i = 0; i < 2; i++) t.crates.push({ hx: cx, hy: -99, hz: cz, shell: true, gone: true });
+  t.boss = { x: cx, y, z: cz, talk: { 1: [[S, 'ВРЕМЯ ОСТАНОВЛЕНО. НАЗАД.'], [C, 'Он бросает гири. Лови их магнитом и отпускай в него!']], 2: [[S, 'ПОЛНОЧЬ НЕ КОНЧИТСЯ.'], [C, 'Пар из люков! Поднимись и прыгни ему на голову.']], 3: [[S, 'Я ДЕРЖУ ЕЁ. Я ДЕРЖУ ЕЁ.'], [C, 'Сердце открыто, только пока он стоит. Секундомер!']] }, end: [[S, 'Мне… велели беречь… тебя.'], [I, 'Ты сберёг. Дальше я сама.'], [C, 'Рычаг за ним. Поставь шестерни. И прости меня.']] };
+  t.op({ k: 'boss' }); t.d = 0; const hx = cx, hz = cz - 11; t.heart = { x: hx, y, z: hz }; t.op(go(cx + 6, cz, 1), go(hx, hz, .5), { k: 'end' }); return t;
+}
+export const NAMES = ['', 'Крыши', 'Оранжерея', 'Литейная', 'Зал маятников', 'Вершина'];
+export const FINALE = [[I, 'Секундная. Минутная. Часовая.'], [I, 'Доброе утро, город.'], ['', 'Стрелка сдвинулась. Двенадцать ноль одна.'], [I, 'Смотрите… светает.'], ['', 'Пружина щёлкнула в последний раз, и Искра замерла.'], ['', 'Но время шло. И тот, кто был заперт в полуночи, сошёл с места.'], [C, 'Ключ я выточил новый. Руки дрожат, не смейся.'], ['', 'Раз. Два. Три оборота.'], [I, 'Вы пришли сами.'], [C, 'Теперь я буду заводить тебя каждое утро.']];
+export const chapter = n => [roofs, garden, foundry, hall, summit][n - 1]();

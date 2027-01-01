@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Тесты локальных моделей. python3 bench.py --help"""
 import argparse,contextlib,json,os,random,shutil,subprocess,sys
-ROOT=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,ROOT+"/suites"); sys.dont_write_bytecode=True
+ROOT=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,ROOT+"/engine"); sys.dont_write_bytecode=True
 SUITES={"speed":"скорость: префил, генерация, запросы сразу","basic":"обычные разовые: картинки, тексты, честность, код","hard":"сложные разовые: логика, математика, код без запуска","quick":"32 быстрых решения по сообщениям","tables":"сложные таблицы, уровни 1–5, HTML и картинки","meetings":"созвоны трёх уровней длины: задачи и вопросы","agents":"базовые агентские, 9 задач","agents-hard":"сложные агентские, 5 задач","tables-agent":"таблицы Excel, уровни 6–7","specialists":"аналитик, дежурный, руководитель, техлид","dispatch":"четыре доработки проекта «Диспетчерская»","studio":"бот студии, четыре задачи подряд","big":"большие: игра, сайт со сценами, 3D-комната, презентация, монтаж"}
 def oneshots(name):
     if name=="basic": import cases; return cases.C
@@ -19,7 +19,7 @@ def main():
     if a.cmd=="new": results.folder(a.model); return
     if a.cmd=="report": return results.report(SUITES)
     if a.cmd=="blind": return blind(a.task,a.runs)
-    if a.cmd=="selftest": sys.exit(subprocess.run([sys.executable,ROOT+"/tests/selftest.py"]).returncode)
+    if a.cmd=="selftest": sys.exit(subprocess.run([sys.executable,ROOT+"/engine/tests/selftest.py"]).returncode)
     from client import Model
     m=Model(a.model); only=a.only.split(",") if a.only else None; d=results.folder(m.name); tag="" if a.harness=="qwen" else "-"+a.harness; tag+=f"-{a.profile}" if a.suite=="big" else ""; f=f"{d}/data/{a.suite}{tag}{'-part' if only else ''}.json"
     save=results.saver(m,a.suite,f)
@@ -56,8 +56,8 @@ def blind(task,runs):
         shutil.copytree(s+"/work",f"{o}/{l}",symlinks=True)
         if os.path.isdir(s+"/shots"): shutil.copytree(s+"/shots",f"{o}/{l}-shots")
     json.dump(dict(zip(L,runs)),open(f"{ROOT}/blind/{task}-key.json","w"),ensure_ascii=False,indent=1); q=json.dumps
-    CR=dict(game=["Выглядит цельно","Движение и отклик","Понятно без объяснений","Интересно играть"],site=["Характер и рисунок","Сцены при прокрутке","Плавность и переходы","Программа и телефон"],site3d=["Свет и материалы","Молния, иней, ткань","Движение и отклик","Композиция кадра"],slides=["Ведёт к решению","Диаграммы понятны","Единый стиль","Не перегружено"],video=["Склейки и ритм","Титры и субтитры","Звук","Цельность"])[task]
-    H="".join(f"<section><h2>{l}</h2>"+(f'<p><a href="{l}/index.html" target=_blank>Открыть работу</a></p>' if os.path.exists(f"{o}/{l}/index.html") else "".join(f'<p><a href="{l}/{f}">{f}</a></p>' for f in("deck.pptx","final.mp4") if os.path.exists(f"{o}/{l}/{f}")))+"".join(f'<img src="{l}-shots/{f}" alt="">' for f in (sorted(os.listdir(f"{o}/{l}-shots")) if os.path.isdir(f"{o}/{l}-shots") else []) if f.endswith(".png"))+"".join(f'<label>{c} <input type=range min=1 max=5 value=3 data-k="{l}|{c}"><output>3</output></label>' for c in CR)+"</section>" for l,_ in zip(L,runs))
+    CR=dict(game=["Мир, свет и материалы","Движение и отклик","Понятно без объяснений","Интересно играть","Звук, история, финал"],site=["Характер и рисунок","Сцены при прокрутке","Плавность и переходы","Программа и телефон"],site3d=["Свет и материалы","Молния, иней, ткань","Движение и отклик","Композиция кадра"],slides=["Ведёт к решению","Диаграммы понятны","Единый стиль","Не перегружено"],video=["Склейки и ритм","Титры и субтитры","Звук","Цельность"])[task]
+    H="".join(f"<section><h2>{l}</h2>"+(f'<p><a href="{l}/index.html" target=_blank>Открыть работу</a></p>' if os.path.exists(f"{o}/{l}/index.html") else "".join(f'<p><a href="{l}/{f}">{f}</a></p>' for f in("deck.pptx","final.mp4") if os.path.exists(f"{o}/{l}/{f}")))+"".join(f'<img src="{l}-shots/{f}" alt="">' for f in (sorted(os.listdir(f"{o}/{l}-shots")) if os.path.isdir(f"{o}/{l}-shots") else []) if f.endswith((".png",".jpg")))+"".join(f'<label>{c} <input type=range min=1 max=5 value=3 data-k="{l}|{c}"><output>3</output></label>' for c in CR)+"</section>" for l,_ in zip(L,runs))
     open(o+"/index.html","w",encoding="utf-8").write("<!doctype html><html lang=ru><meta charset=utf-8><title>Слепое сравнение</title><style>body{font:16px system-ui;margin:24px}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:24px}img{width:100%;margin:6px 0;border:1px solid #ccc}label{display:flex;gap:8px;align-items:center;margin:6px 0}input{flex:1}</style><h1>Слепое сравнение: "+task+"</h1><p>Оцените каждую работу от 1 до 5. Кто что сделал, записано в файле с ключом рядом с папкой: откройте его после оценки.</p><main>"+H+"</main><pre id=o></pre><script>const s=()=>{const r={};document.querySelectorAll('input').forEach(e=>{e.nextElementSibling.value=e.value;const [l]=e.dataset.k.split('|');r[l]=(r[l]||0)+ +e.value});o.textContent='Сумма: '+Object.entries(r).map(x=>x.join(' ')).join(', ')};oninput=s;s()</script></html>")
     print(f"Запустите python3 -m http.server 8899 --directory blind/{task} и откройте http://localhost:8899 (сайты не работают, если открыть файл напрямую). Ключ: blind/{task}-key.json, до оценки не смотрите.")
 if __name__=="__main__": main()
