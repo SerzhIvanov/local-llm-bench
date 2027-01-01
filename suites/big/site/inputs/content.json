@@ -1,0 +1,696 @@
+{
+ "festival": {
+  "name": {
+   "ru": "Кинофестиваль «Полярный круг»",
+   "en": "Polar Circle Film Festival"
+  },
+  "venues": {
+   "red": {
+    "ru": "Красный зал",
+    "en": "Red Hall"
+   },
+   "blue": {
+    "ru": "Синий зал",
+    "en": "Blue Hall"
+   },
+   "small": {
+    "ru": "Малый зал",
+    "en": "Small Hall"
+   }
+  },
+  "city": {
+   "ru": "Мурманск",
+   "en": "Murmansk"
+  },
+  "tagline": {
+   "ru": "Три дня кино там, где зимой нет солнца",
+   "en": "Three days of cinema where the winter has no sun"
+  }
+ },
+ "films": [
+  {
+   "id": "f1",
+   "title": {
+    "ru": "Северный берег",
+    "en": "North Shore"
+   },
+   "genre": {
+    "ru": "драма",
+    "en": "drama"
+   },
+   "minutes": 105,
+   "year": 2026,
+   "age": 16,
+   "about": {
+    "ru": "Смотритель маяка получает письмо от дочери, которую не видел двадцать лет, и впервые за это время идёт в город пешком.",
+    "en": "A lighthouse keeper gets a letter from the daughter he has not seen for twenty years and walks to town for the first time."
+   }
+  },
+  {
+   "id": "f2",
+   "title": {
+    "ru": "Ещё один июнь",
+    "en": "One More June"
+   },
+   "genre": {
+    "ru": "комедия",
+    "en": "comedy"
+   },
+   "minutes": 110,
+   "year": 2025,
+   "age": 6,
+   "about": {
+    "ru": "Школьный выпускной случайно повторяется каждый год, пока все бывшие одноклассники не соберутся снова.",
+    "en": "A school graduation keeps happening every year until the whole class finally turns up again."
+   }
+  },
+  {
+   "id": "f3",
+   "title": {
+    "ru": "Стеклянный дом",
+    "en": "Glass House"
+   },
+   "genre": {
+    "ru": "документальное",
+    "en": "documentary"
+   },
+   "minutes": 130,
+   "year": 2026,
+   "age": 18,
+   "about": {
+    "ru": "Семья три года живёт в доме без единой непрозрачной стены. Режиссёр поставил камеру у соседей.",
+    "en": "A family spends three years in a house without a single solid wall. The director put his camera next door."
+   }
+  },
+  {
+   "id": "f4",
+   "title": {
+    "ru": "Последний трамвай",
+    "en": "The Last Tram"
+   },
+   "genre": {
+    "ru": "анимация",
+    "en": "animation"
+   },
+   "minutes": 130,
+   "year": 2025,
+   "age": 0,
+   "about": {
+    "ru": "Трамвай № 9 снимают с маршрута. В последнюю ночь он решает довезти до дома каждого, кто опоздал.",
+    "en": "Tram No. 9 is being retired. On its last night it decides to bring every late passenger home."
+   }
+  },
+  {
+   "id": "f5",
+   "title": {
+    "ru": "Тихая вода",
+    "en": "Quiet Water"
+   },
+   "genre": {
+    "ru": "драма",
+    "en": "drama"
+   },
+   "minutes": 105,
+   "year": 2026,
+   "age": 6,
+   "about": {
+    "ru": "После наводнения в посёлке остаются двое, которые не разговаривали со школы. Лодка одна.",
+    "en": "After a flood only two people stay in the village. They have not spoken since school, and there is one boat."
+   }
+  },
+  {
+   "id": "f6",
+   "title": {
+    "ru": "Человек с картой",
+    "en": "The Man with a Map"
+   },
+   "genre": {
+    "ru": "комедия",
+    "en": "comedy"
+   },
+   "minutes": 75,
+   "year": 2025,
+   "age": 18,
+   "about": {
+    "ru": "Географ на пенсии ищет деревню, которую сам когда-то выдумал и нанёс на карту.",
+    "en": "A retired geographer looks for a village he once made up and drew on the map himself."
+   }
+  },
+  {
+   "id": "f7",
+   "title": {
+    "ru": "Соль",
+    "en": "Salt"
+   },
+   "genre": {
+    "ru": "документальное",
+    "en": "documentary"
+   },
+   "minutes": 100,
+   "year": 2026,
+   "age": 18,
+   "about": {
+    "ru": "Один год на соляном озере: пятеро рабочих, тысяча тонн белого и ни одного слова за кадром.",
+    "en": "One year on a salt lake: five workers, a thousand tonnes of white and not a word of narration."
+   }
+  },
+  {
+   "id": "f8",
+   "title": {
+    "ru": "Ночная пекарня",
+    "en": "Night Bakery"
+   },
+   "genre": {
+    "ru": "анимация",
+    "en": "animation"
+   },
+   "minutes": 120,
+   "year": 2025,
+   "age": 18,
+   "about": {
+    "ru": "Пекарь печёт по ночам сны на заказ. Однажды просят испечь кошмар, и платят вперёд.",
+    "en": "A baker makes dreams to order every night. One day someone asks for a nightmare and pays in advance."
+   }
+  },
+  {
+   "id": "f9",
+   "title": {
+    "ru": "Три письма",
+    "en": "Three Letters"
+   },
+   "genre": {
+    "ru": "драма",
+    "en": "drama"
+   },
+   "minutes": 70,
+   "year": 2025,
+   "age": 0,
+   "about": {
+    "ru": "Почтальон теряет сумку, в которой было ровно три письма. Он помнит адреса, но не помнит имён.",
+    "en": "A postman loses a bag with exactly three letters. He remembers the addresses but not the names."
+   }
+  },
+  {
+   "id": "f10",
+   "title": {
+    "ru": "Ёлка в августе",
+    "en": "A Fir Tree in August"
+   },
+   "genre": {
+    "ru": "комедия",
+    "en": "comedy"
+   },
+   "minutes": 70,
+   "year": 2025,
+   "age": 6,
+   "about": {
+    "ru": "В курортном городе по ошибке привезли новогоднюю ёлку летом. Праздник решили не отменять.",
+    "en": "A seaside town gets its New Year tree in the middle of summer by mistake. Nobody cancels the party."
+   }
+  },
+  {
+   "id": "f11",
+   "title": {
+    "ru": "Дальний свет",
+    "en": "High Beam"
+   },
+   "genre": {
+    "ru": "документальное",
+    "en": "documentary"
+   },
+   "minutes": 115,
+   "year": 2025,
+   "age": 16,
+   "about": {
+    "ru": "Дальнобойщики снимают дорогу на регистраторы. Из двух тысяч часов получился фильм о том, как ждут.",
+    "en": "Truckers film the road with dashcams. Two thousand hours turn into a film about waiting."
+   }
+  },
+  {
+   "id": "f12",
+   "title": {
+    "ru": "Мост",
+    "en": "The Bridge"
+   },
+   "genre": {
+    "ru": "анимация",
+    "en": "animation"
+   },
+   "minutes": 95,
+   "year": 2026,
+   "age": 18,
+   "about": {
+    "ru": "Две половины моста строят с разных берегов. Строители влюбляются раньше, чем встречаются.",
+    "en": "Two halves of a bridge are built from opposite banks. The builders fall in love before they meet."
+   }
+  },
+  {
+   "id": "f13",
+   "title": {
+    "ru": "Голоса соседей",
+    "en": "Neighbours' Voices"
+   },
+   "genre": {
+    "ru": "драма",
+    "en": "drama"
+   },
+   "minutes": 85,
+   "year": 2025,
+   "age": 12,
+   "about": {
+    "ru": "Звукорежиссёр теряет слух и начинает угадывать жизнь дома по дрожанию стен.",
+    "en": "A sound engineer is losing his hearing and learns to read his building by the way the walls tremble."
+   }
+  },
+  {
+   "id": "f14",
+   "title": {
+    "ru": "Зимний сад",
+    "en": "Winter Garden"
+   },
+   "genre": {
+    "ru": "комедия",
+    "en": "comedy"
+   },
+   "minutes": 105,
+   "year": 2025,
+   "age": 0,
+   "about": {
+    "ru": "Ботаник прячет в оранжерее сбежавшего жениха, невесту и, кажется, половину гостей.",
+    "en": "A botanist hides a runaway groom in the greenhouse. And the bride. And, it seems, half of the guests."
+   }
+  }
+ ],
+ "sessions": [
+  {
+   "id": "s1",
+   "film": "f11",
+   "start": "2027-02-12T11:15",
+   "venue": "red",
+   "price": 650,
+   "left": 12
+  },
+  {
+   "id": "s2",
+   "film": "f14",
+   "start": "2027-02-12T13:55",
+   "venue": "red",
+   "price": 500,
+   "left": 0
+  },
+  {
+   "id": "s3",
+   "film": "f13",
+   "start": "2027-02-12T16:10",
+   "venue": "red",
+   "price": 500,
+   "left": 3
+  },
+  {
+   "id": "s4",
+   "film": "f2",
+   "start": "2027-02-12T17:55",
+   "venue": "red",
+   "price": 650,
+   "left": 0
+  },
+  {
+   "id": "s5",
+   "film": "f7",
+   "start": "2027-02-12T11:15",
+   "venue": "blue",
+   "price": 350,
+   "left": 0
+  },
+  {
+   "id": "s6",
+   "film": "f14",
+   "start": "2027-02-12T13:15",
+   "venue": "blue",
+   "price": 400,
+   "left": 0
+  },
+  {
+   "id": "s7",
+   "film": "f1",
+   "start": "2027-02-12T15:20",
+   "venue": "blue",
+   "price": 650,
+   "left": 40
+  },
+  {
+   "id": "s8",
+   "film": "f7",
+   "start": "2027-02-12T17:50",
+   "venue": "blue",
+   "price": 350,
+   "left": 40
+  },
+  {
+   "id": "s9",
+   "film": "f4",
+   "start": "2027-02-12T11:30",
+   "venue": "small",
+   "price": 500,
+   "left": 12
+  },
+  {
+   "id": "s10",
+   "film": "f5",
+   "start": "2027-02-12T14:00",
+   "venue": "small",
+   "price": 500,
+   "left": 0
+  },
+  {
+   "id": "s11",
+   "film": "f7",
+   "start": "2027-02-12T16:05",
+   "venue": "small",
+   "price": 400,
+   "left": 0
+  },
+  {
+   "id": "s12",
+   "film": "f12",
+   "start": "2027-02-12T18:05",
+   "venue": "small",
+   "price": 350,
+   "left": 0
+  },
+  {
+   "id": "s13",
+   "film": "f13",
+   "start": "2027-02-13T11:15",
+   "venue": "red",
+   "price": 400,
+   "left": 40
+  },
+  {
+   "id": "s14",
+   "film": "f9",
+   "start": "2027-02-13T13:25",
+   "venue": "red",
+   "price": 650,
+   "left": 3
+  },
+  {
+   "id": "s15",
+   "film": "f4",
+   "start": "2027-02-13T15:20",
+   "venue": "red",
+   "price": 400,
+   "left": 0
+  },
+  {
+   "id": "s16",
+   "film": "f11",
+   "start": "2027-02-13T18:00",
+   "venue": "red",
+   "price": 350,
+   "left": 40
+  },
+  {
+   "id": "s17",
+   "film": "f4",
+   "start": "2027-02-13T11:15",
+   "venue": "blue",
+   "price": 500,
+   "left": 0
+  },
+  {
+   "id": "s18",
+   "film": "f5",
+   "start": "2027-02-13T14:10",
+   "venue": "blue",
+   "price": 400,
+   "left": 0
+  },
+  {
+   "id": "s19",
+   "film": "f7",
+   "start": "2027-02-13T16:15",
+   "venue": "blue",
+   "price": 350,
+   "left": 0
+  },
+  {
+   "id": "s20",
+   "film": "f4",
+   "start": "2027-02-13T18:15",
+   "venue": "blue",
+   "price": 650,
+   "left": 0
+  },
+  {
+   "id": "s21",
+   "film": "f13",
+   "start": "2027-02-13T11:00",
+   "venue": "small",
+   "price": 500,
+   "left": 12
+  },
+  {
+   "id": "s22",
+   "film": "f2",
+   "start": "2027-02-13T12:55",
+   "venue": "small",
+   "price": 350,
+   "left": 0
+  },
+  {
+   "id": "s23",
+   "film": "f10",
+   "start": "2027-02-13T15:05",
+   "venue": "small",
+   "price": 350,
+   "left": 3
+  },
+  {
+   "id": "s24",
+   "film": "f6",
+   "start": "2027-02-13T17:00",
+   "venue": "small",
+   "price": 650,
+   "left": 12
+  },
+  {
+   "id": "s25",
+   "film": "f8",
+   "start": "2027-02-14T11:30",
+   "venue": "red",
+   "price": 400,
+   "left": 0
+  },
+  {
+   "id": "s26",
+   "film": "f3",
+   "start": "2027-02-14T14:00",
+   "venue": "red",
+   "price": 500,
+   "left": 3
+  },
+  {
+   "id": "s27",
+   "film": "f14",
+   "start": "2027-02-14T16:30",
+   "venue": "red",
+   "price": 400,
+   "left": 3
+  },
+  {
+   "id": "s28",
+   "film": "f12",
+   "start": "2027-02-14T18:35",
+   "venue": "red",
+   "price": 650,
+   "left": 3
+  },
+  {
+   "id": "s29",
+   "film": "f2",
+   "start": "2027-02-14T11:30",
+   "venue": "blue",
+   "price": 350,
+   "left": 40
+  },
+  {
+   "id": "s30",
+   "film": "f2",
+   "start": "2027-02-14T13:40",
+   "venue": "blue",
+   "price": 350,
+   "left": 0
+  },
+  {
+   "id": "s31",
+   "film": "f5",
+   "start": "2027-02-14T16:15",
+   "venue": "blue",
+   "price": 650,
+   "left": 3
+  },
+  {
+   "id": "s32",
+   "film": "f7",
+   "start": "2027-02-14T18:30",
+   "venue": "blue",
+   "price": 500,
+   "left": 40
+  },
+  {
+   "id": "s33",
+   "film": "f12",
+   "start": "2027-02-14T11:00",
+   "venue": "small",
+   "price": 400,
+   "left": 0
+  },
+  {
+   "id": "s34",
+   "film": "f8",
+   "start": "2027-02-14T12:55",
+   "venue": "small",
+   "price": 500,
+   "left": 0
+  },
+  {
+   "id": "s35",
+   "film": "f4",
+   "start": "2027-02-14T15:15",
+   "venue": "small",
+   "price": 350,
+   "left": 0
+  },
+  {
+   "id": "s36",
+   "film": "f5",
+   "start": "2027-02-14T17:45",
+   "venue": "small",
+   "price": 650,
+   "left": 40
+  }
+ ],
+ "story": {
+  "projector": {
+   "title": {
+    "ru": "Свет проходит шесть деталей",
+    "en": "Light passes through six parts"
+   },
+   "parts": [
+    {
+     "id": "reel",
+     "name": {
+      "ru": "Катушка",
+      "en": "Reel"
+     },
+     "note": {
+      "ru": "Шестьсот метров плёнки, двадцать минут фильма.",
+      "en": "Six hundred metres of film, twenty minutes of story."
+     }
+    },
+    {
+     "id": "lamp",
+     "name": {
+      "ru": "Лампа",
+      "en": "Lamp"
+     },
+     "note": {
+      "ru": "Ксеноновая дуга. Смотреть на неё без экрана нельзя.",
+      "en": "A xenon arc. Never look at it without a screen."
+     }
+    },
+    {
+     "id": "condenser",
+     "name": {
+      "ru": "Конденсор",
+      "en": "Condenser"
+     },
+     "note": {
+      "ru": "Собирает рассеянный свет в ровный пучок.",
+      "en": "Gathers scattered light into an even beam."
+     }
+    },
+    {
+     "id": "shutter",
+     "name": {
+      "ru": "Обтюратор",
+      "en": "Shutter"
+     },
+     "note": {
+      "ru": "Закрывает свет, пока кадр меняется. Поэтому мы не видим движения плёнки.",
+      "en": "Blocks the light while the frame changes, so we never see the film move."
+     }
+    },
+    {
+     "id": "gate",
+     "name": {
+      "ru": "Фильмовый канал",
+      "en": "Film gate"
+     },
+     "note": {
+      "ru": "Здесь кадр замирает на одну двадцать четвёртую секунды.",
+      "en": "Here the frame stands still for one twenty-fourth of a second."
+     }
+    },
+    {
+     "id": "lens",
+     "name": {
+      "ru": "Объектив",
+      "en": "Lens"
+     },
+     "note": {
+      "ru": "Превращает кадр размером с ноготь в стену света.",
+      "en": "Turns a frame the size of a fingernail into a wall of light."
+     }
+    }
+   ]
+  },
+  "reel": {
+   "title": {
+    "ru": "Четырнадцать фильмов",
+    "en": "Fourteen films"
+   }
+  },
+  "circle": {
+   "title": {
+    "ru": "66°33′ северной широты",
+    "en": "66°33′ north"
+   },
+   "text": {
+    "ru": "За этой линией зимой солнце не встаёт. Поэтому свет мы привозим с собой.",
+    "en": "Beyond this line the winter sun never rises. So we bring our own light."
+   }
+  },
+  "halls": [
+   {
+    "id": "red",
+    "seats": 420,
+    "text": {
+     "ru": "Бархат, балкон и самый большой экран города. Здесь идут премьеры.",
+     "en": "Velvet, a balcony and the largest screen in town. Premieres happen here."
+    }
+   },
+   {
+    "id": "blue",
+    "seats": 180,
+    "text": {
+     "ru": "Бывший планетарий. Кресла откидываются, звук идёт сверху.",
+     "en": "A former planetarium. Seats recline and the sound comes from above."
+    }
+   },
+   {
+    "id": "small",
+    "seats": 46,
+    "text": {
+     "ru": "Сорок шесть мест и печка. После показа режиссёр садится рядом.",
+     "en": "Forty-six seats and a stove. After the screening the director sits down next to you."
+    }
+   }
+  ],
+  "manifesto": {
+   "ru": "Мы не спорим, что важнее, фильм или разговор после него. Мы просто оставляем свет включённым до утра.",
+   "en": "We do not argue whether the film matters more or the talk after it. We just leave the light on until morning."
+  }
+ }
+}

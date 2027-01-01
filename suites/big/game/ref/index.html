@@ -1,0 +1,20 @@
+<!doctype html><html lang=ru><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Ночная смена</title>
+<style>body{margin:0;background:#10131a;color:#eee;font:16px system-ui;text-align:center}canvas{width:min(96vw,640px);image-rendering:pixelated}button{width:64px;height:48px}</style>
+<p id=h></p><canvas id=c width=640 height=480></canvas><div><button data-key=up>↑</button><br><button data-key=left>←</button><button data-key=down>↓</button><button data-key=right>→</button></div>
+<script>
+const N=16,M=12,D={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]},k=p=>p[0]+','+p[1]; let S,last=0;
+const rng=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+function level(seed,l,lives,score){for(let z=0;;z++){const r=rng(seed*1000+l*50+z*7919),W=new Set();for(let i=0;i<34;i++)W.add(k([r()*N|0,r()*M|0]));W.delete('0,0');W.add('0,1');W.delete('1,0');const seen=new Set(['0,0']),Q=[[0,0]];while(Q.length){const p=Q.shift();for(const d of Object.values(D)){const n=[p[0]+d[0],p[1]+d[1]],q=k(n);if(n[0]<0||n[1]<0||n[0]>=N||n[1]>=M||W.has(q)||seen.has(q))continue;seen.add(q);Q.push(n)}}
+const f=[...seen].map(q=>q.split(',').map(Number)).filter(p=>p[0]+p[1]>5);if(f.length<100)continue;const pick=()=>f.splice(r()*f.length|0,1)[0];const parcels=[];for(let i=0;i<2+l;i++)parcels.push(pick());const exit=pick(),g=[];for(let i=0;i<1+(l>>1);i++)g.push({p:pick(),d:r()<.5?[1,0]:[0,1]});
+S={seed,level:l,phase:'play',walls:W,player:[0,0],parcels,exit,g,lives,score};save();return}}
+const save=()=>localStorage.night=JSON.stringify([S.seed,S.level,S.lives,S.score]);
+function hit(){S.lives--;S.player=[0,0];if(!S.lives)S.phase='lost';save()}
+function move(d){if(S.phase!=='play')return;const n=[S.player[0]+D[d][0],S.player[1]+D[d][1]];if(n[0]<0||n[1]<0||n[0]>=N||n[1]>=M||S.walls.has(k(n)))return;S.player=n;if(S.g.some(g=>k(g.p)===k(n)))return hit();const i=S.parcels.findIndex(p=>k(p)===k(n));if(i>=0){S.parcels.splice(i,1);S.score+=10}if(!S.parcels.length&&k(S.exit)===k(n)){if(S.level===5)S.phase='won';else level(S.seed,S.level+1,S.lives,S.score)}}
+setInterval(()=>{if(S.phase!=='play')return;for(const g of S.g){const old=g.p;let n=[g.p[0]+g.d[0],g.p[1]+g.d[1]];if(n[0]<0||n[1]<0||n[0]>=N||n[1]>=M||S.walls.has(k(n)))g.d=[-g.d[0],-g.d[1]];else g.p=n;if(k(g.p)===k(S.player)){hit();break}}},500);
+const start=s=>level(s,1,3,0);
+addEventListener('keydown',e=>{const m={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right',KeyW:'up',KeyS:'down',KeyA:'left',KeyD:'right'}[e.code];if(m)return move(m);if(e.code==='KeyP')S.phase=S.phase==='play'?'paused':S.phase==='paused'?'play':S.phase;if(e.code==='KeyR')start(S.seed)});
+document.querySelectorAll('[data-key]').forEach(b=>b.onclick=()=>move(b.dataset.key));
+const q=new URLSearchParams(location.search),sv=JSON.parse(localStorage.night||'null');if(q.has('seed'))level(+q.get('seed'),+(q.get('level')||1),3,0);else if(sv)level(...sv);else start(7);
+const c=document.getElementById('c').getContext('2d');(function draw(){c.fillStyle='#1b2130';c.fillRect(0,0,640,480);const R=(p,f)=>{c.fillStyle=f;c.fillRect(p[0]*40+2,p[1]*40+2,36,36)};S.walls.forEach(w=>R(w.split(','),'#46506b'));S.parcels.forEach(p=>R(p,'#e0a030'));R(S.exit,S.parcels.length?'#444':'#3c6');S.g.forEach(g=>R(g.p,'#d44'));R(S.player,'#6cf');h.textContent=`Уровень ${S.level}, жизни ${S.lives}, очки ${S.score}, ${S.phase}`;requestAnimationFrame(draw)})();
+window.game={state:()=>({seed:S.seed,level:S.level,phase:S.phase,width:N,height:M,walls:[...S.walls].map(x=>x.split(',').map(Number)),player:S.player,start:[0,0],parcels:S.parcels,exit:S.exit,guards:S.g.map(g=>g.p),lives:S.lives,score:S.score})};
+</script></html>

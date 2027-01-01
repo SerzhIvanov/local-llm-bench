@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Шторм на маяке</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a1116'/%3E%3Cpath d='M18 3 7 18h7l-2 11 13-16h-8z' fill='%23ffbf6b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<canvas data-testid="stage" aria-label="Комната смотрителя маяка ночью: окно, дверь, стол с лампой" role="img"></canvas>
+<div data-testid="fallback" hidden></div>
+<h1>Шторм на маяке</h1>
+<div class="bar" role="group" aria-label="Что сделать в комнате">
+<button data-testid="lightning">Молния</button>
+<button data-testid="frost" aria-pressed="false">Мороз</button>
+<button data-testid="window" aria-pressed="false">Окно</button>
+<button data-testid="door" aria-pressed="false">Дверь</button>
+<button data-testid="lamp" aria-pressed="true">Лампа</button>
+<span class="gap"></span>
+<button data-testid="sound" aria-pressed="false">Звук</button>
+<button data-testid="reset">Сначала</button>
+</div>
+</body>
+</html>

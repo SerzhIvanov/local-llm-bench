@@ -1,0 +1,9 @@
+node_modules/
+results/**/*-part.json
+results/**/*.tmp
+blind/
+models.json
+harnesses.json
+__pycache__/
+.DS_Store
+.venv/

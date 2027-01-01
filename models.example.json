@@ -1,0 +1,13 @@
+{
+  "_comment": "inputs: что принимает сервер (text, image, pdf, video). fast и think уходят в запрос как есть. agent.effort и agent.sampling получает агент.",
+  "my-model": {
+    "url": "http://127.0.0.1:8080/v1",
+    "model": null,
+    "inputs": ["text", "image"],
+    "parallel": 4,
+    "context": 131072,
+    "fast": {"reasoning_effort": "low", "temperature": 1.0, "top_p": 0.95},
+    "think": {"reasoning_effort": "medium", "temperature": 1.0, "top_p": 0.95},
+    "agent": {"effort": "medium", "sampling": {"temperature": 1.0, "top_p": 0.95}}
+  }
+}

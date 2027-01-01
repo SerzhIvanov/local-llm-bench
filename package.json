@@ -1,0 +1,7 @@
+{
+  "name": "local-llm-bench",
+  "private": true,
+  "description": "Агент и браузерный инструмент для агентских тестов",
+  "engines": {"node": ">=22"},
+  "dependencies": {"@qwen-code/qwen-code": "^0.29.7", "chrome-devtools-mcp": "^1.17.0"}
+}
