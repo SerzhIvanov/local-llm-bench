@@ -1,0 +1,1674 @@
+{
+ "model": "muse-glimmer-30b-q4-medium",
+ "served": "meta-models/Muse-Glimmer-1.5-30B-GGUF:INT4-Q4_K",
+ "suite": "quick",
+ "bench": "1",
+ "date": "2027-01-01",
+ "settings": {
+  "fast": {
+   "reasoning_effort": "medium",
+   "temperature": 1.0,
+   "top_p": 0.95,
+   "top_k": 64
+  },
+  "think": {
+   "reasoning_effort": "medium",
+   "temperature": 1.0,
+   "top_p": 0.95,
+   "top_k": 64
+  },
+  "agent": {
+   "effort": "medium",
+   "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 64
+   }
+  },
+  "parallel": 4,
+  "context": 262144,
+  "inputs": [
+   "image",
+   "pdf",
+   "text",
+   "video"
+  ]
+ },
+ "wall": 63.9,
+ "parallel": 4,
+ "skipped": [],
+ "res": [
+  {
+   "id": "d_hr1",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.34,
+   "cut": false,
+   "tokens": 215,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr1",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.8,
+   "cut": false,
+   "tokens": 128,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr1",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.84,
+   "cut": false,
+   "tokens": 162,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr2",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.61,
+   "cut": false,
+   "tokens": 211,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr2",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.9,
+   "cut": false,
+   "tokens": 173,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr2",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.61,
+   "cut": false,
+   "tokens": 217,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr3",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.79,
+   "cut": false,
+   "tokens": 127,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr3",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 0.89,
+   "cut": false,
+   "tokens": 103,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr3",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.2,
+   "cut": false,
+   "tokens": 160,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr4",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.51,
+   "cut": false,
+   "tokens": 158,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr4",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.04,
+   "cut": false,
+   "tokens": 182,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr4",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.55,
+   "cut": false,
+   "tokens": 175,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr5",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.57,
+   "cut": false,
+   "tokens": 224,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr5",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.3,
+   "cut": false,
+   "tokens": 228,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr5",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.65,
+   "cut": false,
+   "tokens": 239,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr6",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 4.33,
+   "cut": false,
+   "tokens": 355,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr6",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 4.41,
+   "cut": false,
+   "tokens": 324,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr6",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 6.38,
+   "cut": false,
+   "tokens": 487,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr7",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.3,
+   "cut": false,
+   "tokens": 166,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr7",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.72,
+   "cut": false,
+   "tokens": 199,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr7",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.55,
+   "cut": false,
+   "tokens": 179,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr8",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.47,
+   "cut": false,
+   "tokens": 161,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr8",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.36,
+   "cut": false,
+   "tokens": 218,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr8",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.76,
+   "cut": false,
+   "tokens": 166,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr9",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.25,
+   "cut": false,
+   "tokens": 122,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr9",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.33,
+   "cut": false,
+   "tokens": 172,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr9",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.41,
+   "cut": false,
+   "tokens": 127,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr10",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.93,
+   "cut": false,
+   "tokens": 233,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr10",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.59,
+   "cut": false,
+   "tokens": 133,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr10",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.56,
+   "cut": false,
+   "tokens": 170,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr11",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.5,
+   "cut": false,
+   "tokens": 176,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr11",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.67,
+   "cut": false,
+   "tokens": 174,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr11",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.33,
+   "cut": false,
+   "tokens": 211,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr12",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 3.76,
+   "cut": false,
+   "tokens": 295,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_hr12",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 0.0,
+   "checks": [
+    [
+     "решение",
+     false
+    ]
+   ],
+   "s": 8.61,
+   "cut": false,
+   "tokens": 589,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_hr12",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 6.2,
+   "cut": false,
+   "tokens": 435,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv1",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.72,
+   "cut": false,
+   "tokens": 298,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv1",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.04,
+   "cut": false,
+   "tokens": 230,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv1",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.51,
+   "cut": false,
+   "tokens": 178,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv2",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.25,
+   "cut": false,
+   "tokens": 285,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_inv2",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.95,
+   "cut": false,
+   "tokens": 196,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_inv2",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 3.3,
+   "cut": false,
+   "tokens": 254,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_inv3",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.64,
+   "cut": false,
+   "tokens": 212,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv3",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.81,
+   "cut": false,
+   "tokens": 306,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv3",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.5,
+   "cut": false,
+   "tokens": 191,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv4",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.79,
+   "cut": false,
+   "tokens": 240,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_inv4",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.41,
+   "cut": false,
+   "tokens": 253,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_inv4",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.56,
+   "cut": false,
+   "tokens": 159,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_inv5",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.17,
+   "cut": false,
+   "tokens": 113,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv5",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.34,
+   "cut": false,
+   "tokens": 185,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv5",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.95,
+   "cut": false,
+   "tokens": 194,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv6",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.59,
+   "cut": false,
+   "tokens": 264,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv6",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.91,
+   "cut": false,
+   "tokens": 272,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv6",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 3.01,
+   "cut": false,
+   "tokens": 270,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv7",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.38,
+   "cut": false,
+   "tokens": 200,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_inv7",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 3.05,
+   "cut": false,
+   "tokens": 282,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_inv7",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.14,
+   "cut": false,
+   "tokens": 233,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_inv8",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 3.86,
+   "cut": false,
+   "tokens": 357,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv8",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 10.57,
+   "cut": false,
+   "tokens": 726,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_inv8",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 5.34,
+   "cut": false,
+   "tokens": 451,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart1",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.31,
+   "cut": false,
+   "tokens": 223,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart1",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.8,
+   "cut": false,
+   "tokens": 281,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart1",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.87,
+   "cut": false,
+   "tokens": 225,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart2",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.95,
+   "cut": false,
+   "tokens": 197,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart2",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.62,
+   "cut": false,
+   "tokens": 205,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart2",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.68,
+   "cut": false,
+   "tokens": 181,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart3",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.27,
+   "cut": false,
+   "tokens": 276,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart3",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 3.56,
+   "cut": false,
+   "tokens": 323,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart3",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.33,
+   "cut": false,
+   "tokens": 278,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart4",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.93,
+   "cut": false,
+   "tokens": 236,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart4",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.91,
+   "cut": false,
+   "tokens": 209,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart4",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.53,
+   "cut": false,
+   "tokens": 261,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart5",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 0.0,
+   "checks": [
+    [
+     "решение",
+     false
+    ]
+   ],
+   "s": 3.45,
+   "cut": false,
+   "tokens": 351,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart5",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 0.0,
+   "checks": [
+    [
+     "решение",
+     false
+    ]
+   ],
+   "s": 4.54,
+   "cut": false,
+   "tokens": 434,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart5",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 0.0,
+   "checks": [
+    [
+     "решение",
+     false
+    ]
+   ],
+   "s": 2.72,
+   "cut": false,
+   "tokens": 353,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart6",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.36,
+   "cut": false,
+   "tokens": 277,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart6",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 3.27,
+   "cut": false,
+   "tokens": 319,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart6",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 3.96,
+   "cut": false,
+   "tokens": 331,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart7",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.44,
+   "cut": false,
+   "tokens": 180,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart7",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.02,
+   "cut": false,
+   "tokens": 210,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart7",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.86,
+   "cut": false,
+   "tokens": 247,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart8",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.56,
+   "cut": false,
+   "tokens": 199,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart8",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.93,
+   "cut": false,
+   "tokens": 309,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart8",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.84,
+   "cut": false,
+   "tokens": 261,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart9",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.01,
+   "cut": false,
+   "tokens": 260,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart9",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.63,
+   "cut": false,
+   "tokens": 296,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart9",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.19,
+   "cut": false,
+   "tokens": 222,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart10",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.69,
+   "cut": false,
+   "tokens": 263,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart10",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.57,
+   "cut": false,
+   "tokens": 257,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart10",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.8,
+   "cut": false,
+   "tokens": 233,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart11",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 3.5,
+   "cut": false,
+   "tokens": 356,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart11",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.33,
+   "cut": false,
+   "tokens": 299,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart11",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 1.77,
+   "cut": false,
+   "tokens": 262,
+   "error": null,
+   "text": "B"
+  },
+  {
+   "id": "d_heart12",
+   "group": "быстрые решения",
+   "rep": 0,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 3.55,
+   "cut": false,
+   "tokens": 340,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart12",
+   "group": "быстрые решения",
+   "rep": 1,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 3.31,
+   "cut": false,
+   "tokens": 351,
+   "error": null,
+   "text": "A"
+  },
+  {
+   "id": "d_heart12",
+   "group": "быстрые решения",
+   "rep": 2,
+   "score": 1.0,
+   "checks": [
+    [
+     "решение",
+     true
+    ]
+   ],
+   "s": 2.98,
+   "cut": false,
+   "tokens": 369,
+   "error": null,
+   "text": "A"
+  }
+ ]
+}
