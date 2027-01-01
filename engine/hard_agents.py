@@ -3,12 +3,12 @@ import csv,json,os,random,re,sysconfig,time,bisect,sys
 from collections import deque
 from scen import W,sh,hidden,rd,PY,H
 S={}
-LIB=sysconfig.get_paths()["stdlib"]
+LIB=H+"/pylib"  # свои копии, чтобы задание не зависело от версии Python
 BUG={"difflib":("if tag == 'equal' and i2-i1 > nn:","if tag == 'equal' and i2-i1 >= nn:"),"fractions":("if 2*d*(q0+k*q1) <= self._denominator:","if 2*d*(q0+k*q1) < self._denominator:"),"configparser":("dict(parser.items(sect, raw=True)),\n                                           depth + 1)","map,\n                                           depth + 1)"),"calendar":("yield y, m, d, (self.firstweekday + i) % 7","yield y, m, d, i % 7"),"textwrap":("                cur_len -= len(cur_line[-1])\n                del cur_line[-1]\n\n            if cur_line:","                del cur_line[-1]\n\n            if cur_line:"),"statistics":("j = 1 if j < 1 else ld-1 if j > ld-1 else j","j = ld-1 if j > ld-1 else j")}
 def kit(d):
     fs={"kit/__init__.py":"","README.md":"kit: наш форк нескольких модулей для внутренних сервисов. Подключение: `from kit import ...`.\nФорк намеренно отличается от стандартной библиотеки, поэтому сравнивать или копировать из неё нельзя.\n"}
     for m in "difflib fractions configparser calendar textwrap statistics shlex heapq bisect".split():
-        s=open(f"{LIB}/{m}.py").read()
+        s=open(f"{LIB}/{m}.py",encoding="utf-8").read()
         if m in BUG:
             a,b=BUG[m]; assert s.count(a)==1 or (m=="statistics" and s.count(a)>=1),(m,s.count(a)); s=s.replace(a,b)
         fs[f"kit/{m}.py"]=s

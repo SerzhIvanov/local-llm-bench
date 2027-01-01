@@ -39,7 +39,9 @@ def rows(d,suites):
 def table(head,body): return "\n".join("| "+" | ".join(str(c).replace("|","\\|").replace("\n"," ") for c in r)+" |" for r in [head,["---"]*len(head),*body])
 def report(suites):
     M={}; V=set()
-    for m in sorted(os.listdir(BASE)) if os.path.isdir(BASE) else []:
+    L=["low","medium","high","xhigh"]  # уровни рассуждений одной модели идут от низкого к высокому, а не по алфавиту
+    def order(m): h,_,e=m.rpartition("-"); return (h,L.index(e),"") if e in L else (m,-1,"")
+    for m in sorted(os.listdir(BASE),key=order) if os.path.isdir(BASE) else []:
         d=f"{BASE}/{m}"
         if not os.path.exists(d+"/card.json") or not os.path.isdir(d+"/data"): continue
         T,v=rows(d,suites)

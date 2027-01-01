@@ -9,7 +9,8 @@ def run(m,cases,reps,save):
     m.id; t=time.time(); R=[]
     def one(a):
         c,i=a; body=[part(f) for f in c["files"]]+[{"type":"text","text":c["prompt"]}] if c["files"] else c["prompt"]
-        r=m.ask(body,c["mode"],c["mt"]+(4000 if c["mode"]=="think" else 0)); k=[("сервер ответил",False)] if "error" in r else None
+        # запас по длине, чтобы ответ не обрывался на высоких уровнях рассуждений
+        r=m.ask(body,c["mode"],c["mt"]+4000 if c["mode"]=="think" else max(c["mt"],16000)); k=[("сервер ответил",False)] if "error" in r else None
         if k is None:
             try: k=c["check"](r["text"])
             except Exception as e: k=[("ответ в нужном виде: "+repr(e)[:80],False)]

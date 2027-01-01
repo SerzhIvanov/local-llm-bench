@@ -9,6 +9,7 @@
 | Вопросы и ответы к ним | `cases.py`, `hardcases.py`, `tables.py`, `meetings.py` |
 | Задачи агента | `scen.py`, `hard_agents.py`, `tables_xlsx.py`, `specialists.py` |
 | Картинки и документы к заданиям | `assets/`, `docs/`, `meetings/` |
+| Файлы стандартной библиотеки Python 3.12 для двух заданий, лицензия внутри | `pylib/` |
 | Запуск модели и агента, песочница | `client.py`, `oneshot.py`, `harness.py`, `box.py`, `gate.py`, `services.py` |
 | Таблицы результатов | `results.py` |
 | Проверка самих проверок | `tests/` |
