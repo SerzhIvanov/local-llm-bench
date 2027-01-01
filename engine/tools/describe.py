@@ -43,8 +43,11 @@ page("questions-basic.md","Обычные вопросы","Один запрос
 page("questions-hard.md","Сложные вопросы","Один запрос, по три попытки. Писать код в ответе можно, запустить его модель не может. 13 заданий.","hard",one(H1))
 G={}
 for c in hardcases.D:
-    h,t=c["prompt"].split("Ситуация:\n"); s,o=t.split("\n\nВарианты:\n"); g=G.setdefault(re.sub(r"\d","",c["id"]),(h,o,[])); assert g[:2]==(h,o); g[2].append((s,next(a for a in "AB" if all(v for _,v in c["check"](a)))))
-page("questions-quick.md","Быстрые решения","Модель отвечает одной буквой, рассуждения выключены. 32 ситуации по три попытки.","quick","".join(f"## {QN[k]}\n\n{quote(h+'Ситуация: [текст из таблицы]'+chr(10)*2+'Варианты:'+chr(10)+o)}\n| Ситуация | Верно |\n| --- | --- |\n"+"".join(f"| {esc(s).replace(chr(10),' ')} | {a} |\n" for s,a in r)+"\n" for k,(h,o,r) in G.items()))
+    h,t=c["prompt"].split("Ситуация:\n"); s,o=t.split("\n\nВарианты:\n"); g=G.setdefault(re.sub(r"\d","",c["id"]),(h,o,[])); assert g[:2]==(h,o); g[2].append(s)
+N=iter(range(1,99)); Q=[]
+for k,(h,o,r) in G.items():
+    Q.append(f"## {QN[k]}\n\nЗапрос целиком, на примере первого вопроса:\n\n{quote(h+'Ситуация:'+chr(10)+r[0]+chr(10)*2+'Варианты:'+chr(10)+o)}\nВ остальных вопросах меняется только ситуация:\n\n| № | Ситуация |\n| --- | --- |\n"+"".join(f"| {next(N)} | {esc(s).replace(chr(10),' ')} |\n" for s in r)+"\n")
+page("questions-quick.md","Быстрые решения",f"{len(hardcases.D)} отдельных вопроса по три попытки. В каждом запросе одна ситуация, модель отвечает одной буквой, рассуждения выключены. Правильных ответов модель не видит, здесь их тоже нет.","quick","".join(Q))
 def files(S):
     with tempfile.TemporaryDirectory() as t:
         d=os.path.realpath(t)+"/work"; os.makedirs(d)
