@@ -1,0 +1,1340 @@
+2026-12-05T02:50:00Z INFO  [gateway] cache hit ratio 0.90
+2026-12-05T02:50:01Z INFO  [catalog] healthcheck ok
+2026-12-05T02:50:03Z INFO  [billing] cache hit ratio 0.94
+2026-12-05T02:50:03Z INFO  [catalog] healthcheck ok
+2026-12-05T02:50:05Z INFO  [orders] healthcheck ok
+2026-12-05T02:50:05Z INFO  [orders] cache hit ratio 0.94
+2026-12-05T02:50:07Z INFO  [gateway] GET /api/gateway/8524 200 50ms
+2026-12-05T02:50:07Z INFO  [gateway] job 500 done in 308ms
+2026-12-05T02:50:07Z INFO  [billing] GET /api/billing/6948 200 26ms
+2026-12-05T02:50:08Z INFO  [orders] GET /api/orders/3512 200 15ms
+2026-12-05T02:50:10Z INFO  [gateway] healthcheck ok
+2026-12-05T02:50:13Z INFO  [notify] cache hit ratio 0.88
+2026-12-05T02:50:17Z INFO  [billing] cache hit ratio 0.91
+2026-12-05T02:50:18Z INFO  [billing] healthcheck ok
+2026-12-05T02:50:18Z INFO  [orders] job 634 done in 125ms
+2026-12-05T02:50:20Z INFO  [catalog] healthcheck ok
+2026-12-05T02:50:22Z INFO  [gateway] cache hit ratio 0.86
+2026-12-05T02:50:27Z INFO  [orders] cache hit ratio 0.86
+2026-12-05T02:50:28Z INFO  [notify] cache hit ratio 0.96
+2026-12-05T02:50:42Z INFO  [gateway] cache hit ratio 0.82
+2026-12-05T02:50:47Z INFO  [billing] healthcheck ok
+2026-12-05T02:50:47Z INFO  [orders] job 114 done in 322ms
+2026-12-05T02:50:48Z INFO  [catalog] cache hit ratio 0.81
+2026-12-05T02:50:49Z INFO  [billing] GET /api/billing/6177 200 8ms
+2026-12-05T02:50:51Z INFO  [notify] healthcheck ok
+2026-12-05T02:50:53Z INFO  [gateway] healthcheck ok
+2026-12-05T02:50:54Z INFO  [notify] healthcheck ok
+2026-12-05T02:50:55Z INFO  [billing] cache hit ratio 0.97
+2026-12-05T02:50:55Z INFO  [billing] GET /api/billing/7012 200 62ms
+2026-12-05T02:50:58Z INFO  [gateway] job 974 done in 234ms
+2026-12-05T02:51:01Z INFO  [notify] cache hit ratio 0.92
+2026-12-05T02:51:05Z INFO  [billing] GET /api/billing/8696 200 84ms
+2026-12-05T02:51:05Z INFO  [catalog] GET /api/catalog/7177 200 40ms
+2026-12-05T02:51:07Z INFO  [orders] healthcheck ok
+2026-12-05T02:51:08Z INFO  [catalog] GET /api/catalog/6267 200 52ms
+2026-12-05T02:51:10Z INFO  [billing] cache hit ratio 0.86
+2026-12-05T02:51:11Z INFO  [notify] healthcheck ok
+2026-12-05T02:51:11Z INFO  [billing] cache hit ratio 0.95
+2026-12-05T02:51:12Z INFO  [catalog] cache hit ratio 0.89
+2026-12-05T02:51:12Z INFO  [orders] cache hit ratio 0.87
+2026-12-05T02:51:14Z INFO  [orders] GET /api/orders/6352 200 34ms
+2026-12-05T02:51:19Z INFO  [catalog] healthcheck ok
+2026-12-05T02:51:20Z INFO  [catalog] cache hit ratio 0.85
+2026-12-05T02:51:24Z INFO  [notify] healthcheck ok
+2026-12-05T02:51:24Z INFO  [notify] cache hit ratio 0.83
+2026-12-05T02:51:28Z INFO  [gateway] GET /api/gateway/4039 200 16ms
+2026-12-05T02:51:29Z INFO  [orders] healthcheck ok
+2026-12-05T02:51:29Z INFO  [gateway] GET /api/gateway/6247 200 79ms
+2026-12-05T02:51:40Z INFO  [billing] healthcheck ok
+2026-12-05T02:51:44Z INFO  [notify] job 998 done in 115ms
+2026-12-05T02:51:44Z INFO  [notify] healthcheck ok
+2026-12-05T02:51:55Z INFO  [gateway] job 388 done in 391ms
+2026-12-05T02:51:58Z INFO  [gateway] job 683 done in 360ms
+2026-12-05T02:51:59Z INFO  [orders] healthcheck ok
+2026-12-05T02:51:59Z INFO  [gateway] healthcheck ok
+2026-12-05T02:52:01Z INFO  [catalog] cache hit ratio 0.92
+2026-12-05T02:52:05Z INFO  [orders] GET /api/orders/1427 200 48ms
+2026-12-05T02:52:05Z INFO  [gateway] healthcheck ok
+2026-12-05T02:52:06Z INFO  [catalog] job 767 done in 195ms
+2026-12-05T02:52:06Z INFO  [billing] job 325 done in 175ms
+2026-12-05T02:52:08Z INFO  [notify] cache hit ratio 0.80
+2026-12-05T02:52:10Z INFO  [orders] GET /api/orders/8228 200 54ms
+2026-12-05T02:52:12Z INFO  [catalog] cache hit ratio 0.91
+2026-12-05T02:52:23Z INFO  [gateway] GET /api/gateway/7604 200 61ms
+2026-12-05T02:52:24Z INFO  [billing] cache hit ratio 0.95
+2026-12-05T02:52:26Z INFO  [billing] GET /api/billing/6636 200 30ms
+2026-12-05T02:52:30Z INFO  [billing] job 116 done in 294ms
+2026-12-05T02:52:37Z INFO  [catalog] GET /api/catalog/4227 200 75ms
+2026-12-05T02:52:44Z INFO  [notify] GET /api/notify/8169 200 78ms
+2026-12-05T02:52:46Z INFO  [catalog] job 342 done in 215ms
+2026-12-05T02:52:51Z INFO  [orders] healthcheck ok
+2026-12-05T02:52:53Z INFO  [billing] healthcheck ok
+2026-12-05T02:52:54Z INFO  [notify] cache hit ratio 0.91
+2026-12-05T02:52:54Z INFO  [billing] GET /api/billing/5359 200 46ms
+2026-12-05T02:52:56Z INFO  [notify] cache hit ratio 0.93
+2026-12-05T02:52:59Z INFO  [catalog] GET /api/catalog/3457 200 39ms
+2026-12-05T02:53:01Z INFO  [catalog] GET /api/catalog/5859 200 58ms
+2026-12-05T02:53:02Z INFO  [billing] job 724 done in 192ms
+2026-12-05T02:53:02Z INFO  [billing] healthcheck ok
+2026-12-05T02:53:04Z INFO  [notify] healthcheck ok
+2026-12-05T02:53:07Z INFO  [orders] cache hit ratio 0.82
+2026-12-05T02:53:08Z INFO  [orders] GET /api/orders/7974 200 6ms
+2026-12-05T02:53:09Z INFO  [billing] GET /api/billing/1306 200 42ms
+2026-12-05T02:53:10Z INFO  [billing] cache hit ratio 0.94
+2026-12-05T02:53:11Z INFO  [catalog] GET /api/catalog/7926 200 37ms
+2026-12-05T02:53:11Z INFO  [orders] job 330 done in 81ms
+2026-12-05T02:53:18Z INFO  [notify] cache hit ratio 0.82
+2026-12-05T02:53:26Z INFO  [orders] job 196 done in 235ms
+2026-12-05T02:53:28Z INFO  [gateway] GET /api/gateway/6838 200 18ms
+2026-12-05T02:53:29Z INFO  [gateway] job 505 done in 384ms
+2026-12-05T02:53:32Z INFO  [orders] cache hit ratio 0.85
+2026-12-05T02:53:34Z INFO  [orders] cache hit ratio 0.89
+2026-12-05T02:53:35Z INFO  [orders] job 342 done in 81ms
+2026-12-05T02:53:37Z INFO  [billing] cache hit ratio 0.80
+2026-12-05T02:53:37Z INFO  [catalog] GET /api/catalog/6917 200 21ms
+2026-12-05T02:53:39Z INFO  [gateway] job 424 done in 89ms
+2026-12-05T02:53:41Z INFO  [billing] cache hit ratio 0.88
+2026-12-05T02:53:42Z INFO  [notify] healthcheck ok
+2026-12-05T02:53:42Z INFO  [billing] GET /api/billing/1591 200 49ms
+2026-12-05T02:53:44Z INFO  [billing] cache hit ratio 0.93
+2026-12-05T02:53:44Z INFO  [orders] healthcheck ok
+2026-12-05T02:53:49Z INFO  [billing] GET /api/billing/8285 200 58ms
+2026-12-05T02:53:51Z INFO  [catalog] cache hit ratio 0.86
+2026-12-05T02:53:54Z INFO  [orders] cache hit ratio 0.91
+2026-12-05T02:53:54Z INFO  [gateway] cache hit ratio 0.96
+2026-12-05T02:54:04Z INFO  [billing] job 953 done in 134ms
+2026-12-05T02:54:09Z INFO  [notify] healthcheck ok
+2026-12-05T02:54:09Z INFO  [billing] cache hit ratio 0.96
+2026-12-05T02:54:15Z INFO  [billing] GET /api/billing/1798 200 4ms
+2026-12-05T02:54:16Z INFO  [gateway] GET /api/gateway/2001 200 74ms
+2026-12-05T02:54:20Z INFO  [billing] cache hit ratio 0.92
+2026-12-05T02:54:20Z INFO  [billing] healthcheck ok
+2026-12-05T02:54:20Z INFO  [gateway] job 496 done in 37ms
+2026-12-05T02:54:20Z INFO  [orders] GET /api/orders/7499 200 62ms
+2026-12-05T02:54:20Z INFO  [gateway] cache hit ratio 0.89
+2026-12-05T02:54:20Z INFO  [billing] cache hit ratio 0.91
+2026-12-05T02:54:21Z INFO  [gateway] GET /api/gateway/2405 200 29ms
+2026-12-05T02:54:22Z INFO  [catalog] job 704 done in 146ms
+2026-12-05T02:54:22Z INFO  [gateway] GET /api/gateway/8584 200 34ms
+2026-12-05T02:54:27Z INFO  [catalog] job 692 done in 223ms
+2026-12-05T02:54:27Z INFO  [orders] cache hit ratio 0.95
+2026-12-05T02:54:27Z INFO  [gateway] GET /api/gateway/6327 200 48ms
+2026-12-05T02:54:29Z INFO  [orders] job 182 done in 255ms
+2026-12-05T02:54:30Z INFO  [billing] job 418 done in 375ms
+2026-12-05T02:54:41Z INFO  [gateway] job 827 done in 227ms
+2026-12-05T02:54:43Z INFO  [gateway] cache hit ratio 0.82
+2026-12-05T02:54:44Z INFO  [catalog] cache hit ratio 0.85
+2026-12-05T02:54:47Z INFO  [orders] job 922 done in 375ms
+2026-12-05T02:54:53Z INFO  [catalog] healthcheck ok
+2026-12-05T02:54:55Z INFO  [gateway] cache hit ratio 0.97
+2026-12-05T02:54:57Z INFO  [notify] GET /api/notify/1057 200 52ms
+2026-12-05T02:54:58Z INFO  [catalog] job 452 done in 54ms
+2026-12-05T02:55:00Z INFO  [notify] GET /api/notify/8818 200 11ms
+2026-12-05T02:55:01Z INFO  [billing] GET /api/billing/6104 200 24ms
+2026-12-05T02:55:02Z INFO  [catalog] healthcheck ok
+2026-12-05T02:55:05Z INFO  [billing] cache hit ratio 0.94
+2026-12-05T02:55:07Z INFO  [gateway] job 469 done in 351ms
+2026-12-05T02:55:07Z INFO  [billing] job 634 done in 230ms
+2026-12-05T02:55:10Z INFO  [notify] job 331 done in 44ms
+2026-12-05T02:55:11Z INFO  [gateway] cache hit ratio 0.84
+2026-12-05T02:55:12Z INFO  [gateway] cache hit ratio 0.83
+2026-12-05T02:55:15Z INFO  [orders] job 492 done in 200ms
+2026-12-05T02:55:19Z INFO  [catalog] healthcheck ok
+2026-12-05T02:55:20Z INFO  [catalog] cache hit ratio 0.95
+2026-12-05T02:55:28Z INFO  [notify] cache hit ratio 0.82
+2026-12-05T02:55:28Z INFO  [notify] healthcheck ok
+2026-12-05T02:55:32Z INFO  [gateway] cache hit ratio 0.84
+2026-12-05T02:55:36Z INFO  [billing] job 400 done in 189ms
+2026-12-05T02:55:39Z INFO  [catalog] healthcheck ok
+2026-12-05T02:55:40Z INFO  [billing] job 982 done in 198ms
+2026-12-05T02:55:57Z INFO  [catalog] cache hit ratio 0.86
+2026-12-05T02:56:02Z INFO  [orders] cache hit ratio 0.96
+2026-12-05T02:56:05Z INFO  [gateway] healthcheck ok
+2026-12-05T02:56:07Z INFO  [notify] healthcheck ok
+2026-12-05T02:56:13Z INFO  [orders] healthcheck ok
+2026-12-05T02:56:14Z INFO  [catalog] cache hit ratio 0.95
+2026-12-05T02:56:14Z INFO  [gateway] cache hit ratio 0.92
+2026-12-05T02:56:19Z INFO  [notify] GET /api/notify/9622 200 54ms
+2026-12-05T02:56:20Z INFO  [notify] job 509 done in 232ms
+2026-12-05T02:56:24Z INFO  [gateway] job 324 done in 289ms
+2026-12-05T02:56:30Z INFO  [notify] GET /api/notify/6174 200 69ms
+2026-12-05T02:56:33Z INFO  [catalog] cache hit ratio 0.96
+2026-12-05T02:56:37Z INFO  [gateway] healthcheck ok
+2026-12-05T02:56:42Z INFO  [orders] cache hit ratio 0.81
+2026-12-05T02:56:46Z INFO  [gateway] GET /api/gateway/4627 200 83ms
+2026-12-05T02:56:47Z INFO  [gateway] GET /api/gateway/6135 200 27ms
+2026-12-05T02:56:47Z INFO  [gateway] healthcheck ok
+2026-12-05T02:56:48Z INFO  [gateway] healthcheck ok
+2026-12-05T02:56:54Z INFO  [billing] GET /api/billing/5327 200 61ms
+2026-12-05T02:56:54Z INFO  [gateway] GET /api/gateway/2516 200 77ms
+2026-12-05T02:56:54Z INFO  [gateway] healthcheck ok
+2026-12-05T02:56:55Z INFO  [catalog] GET /api/catalog/4258 200 28ms
+2026-12-05T02:56:55Z INFO  [billing] GET /api/billing/8862 200 12ms
+2026-12-05T02:56:57Z INFO  [billing] GET /api/billing/3807 200 49ms
+2026-12-05T02:57:01Z INFO  [notify] healthcheck ok
+2026-12-05T02:57:05Z INFO  [gateway] cache hit ratio 0.88
+2026-12-05T02:57:07Z INFO  [notify] GET /api/notify/1504 200 28ms
+2026-12-05T02:57:08Z INFO  [catalog] healthcheck ok
+2026-12-05T02:57:09Z INFO  [catalog] job 196 done in 107ms
+2026-12-05T02:57:09Z INFO  [catalog] cache hit ratio 0.90
+2026-12-05T02:57:10Z INFO  [gateway] healthcheck ok
+2026-12-05T02:57:11Z INFO  [catalog] job 391 done in 196ms
+2026-12-05T02:57:13Z INFO  [gateway] healthcheck ok
+2026-12-05T02:57:22Z INFO  [catalog] cache hit ratio 0.85
+2026-12-05T02:57:23Z INFO  [orders] job 861 done in 220ms
+2026-12-05T02:57:24Z INFO  [notify] cache hit ratio 0.89
+2026-12-05T02:57:26Z INFO  [orders] job 215 done in 355ms
+2026-12-05T02:57:31Z INFO  [gateway] job 240 done in 119ms
+2026-12-05T02:57:33Z INFO  [orders] job 437 done in 127ms
+2026-12-05T02:57:34Z INFO  [orders] GET /api/orders/1460 200 85ms
+2026-12-05T02:57:35Z INFO  [orders] job 636 done in 97ms
+2026-12-05T02:57:40Z INFO  [notify] GET /api/notify/1054 200 52ms
+2026-12-05T02:57:41Z INFO  [gateway] GET /api/gateway/6472 200 90ms
+2026-12-05T02:57:42Z INFO  [notify] GET /api/notify/2433 200 34ms
+2026-12-05T02:57:48Z INFO  [gateway] cache hit ratio 0.80
+2026-12-05T02:57:49Z INFO  [catalog] job 390 done in 53ms
+2026-12-05T02:57:52Z INFO  [gateway] healthcheck ok
+2026-12-05T02:57:54Z INFO  [catalog] cache hit ratio 0.91
+2026-12-05T02:57:54Z INFO  [orders] job 952 done in 274ms
+2026-12-05T02:57:57Z INFO  [orders] GET /api/orders/1899 200 68ms
+2026-12-05T02:57:58Z INFO  [billing] GET /api/billing/2405 200 17ms
+2026-12-05T02:57:58Z INFO  [catalog] GET /api/catalog/9358 200 59ms
+2026-12-05T02:57:59Z INFO  [billing] job 330 done in 312ms
+2026-12-05T02:58:01Z INFO  [gateway] healthcheck ok
+2026-12-05T02:58:01Z INFO  [catalog] cache hit ratio 0.81
+2026-12-05T02:58:01Z INFO  [catalog] cache hit ratio 0.92
+2026-12-05T02:58:02Z INFO  [gateway] job 507 done in 41ms
+2026-12-05T02:58:04Z INFO  [orders] job 817 done in 200ms
+2026-12-05T02:58:05Z INFO  [billing] healthcheck ok
+2026-12-05T02:58:12Z INFO  [notify] job 320 done in 142ms
+2026-12-05T02:58:14Z WARN  [catalog] disk usage 78% on /var/lib/catalog
+2026-12-05T02:58:15Z INFO  [gateway] healthcheck ok
+2026-12-05T02:58:16Z INFO  [gateway] cache hit ratio 0.90
+2026-12-05T02:58:16Z INFO  [catalog] cache hit ratio 0.81
+2026-12-05T02:58:17Z INFO  [notify] cache hit ratio 0.81
+2026-12-05T02:58:18Z INFO  [orders] GET /api/orders/9043 200 77ms
+2026-12-05T02:58:20Z INFO  [catalog] cache hit ratio 0.92
+2026-12-05T02:58:20Z INFO  [catalog] job 430 done in 279ms
+2026-12-05T02:58:24Z INFO  [catalog] job 415 done in 37ms
+2026-12-05T02:58:27Z INFO  [billing] GET /api/billing/6465 200 67ms
+2026-12-05T02:58:27Z INFO  [orders] healthcheck ok
+2026-12-05T02:58:27Z INFO  [catalog] healthcheck ok
+2026-12-05T02:58:33Z INFO  [notify] cache hit ratio 0.84
+2026-12-05T02:58:41Z INFO  [notify] healthcheck ok
+2026-12-05T02:58:45Z INFO  [gateway] job 795 done in 98ms
+2026-12-05T02:58:45Z INFO  [notify] healthcheck ok
+2026-12-05T02:58:50Z INFO  [billing] cache hit ratio 0.92
+2026-12-05T02:58:50Z INFO  [notify] job 775 done in 344ms
+2026-12-05T02:58:50Z INFO  [orders] cache hit ratio 0.81
+2026-12-05T02:58:52Z INFO  [gateway] healthcheck ok
+2026-12-05T02:58:54Z INFO  [gateway] GET /api/gateway/6174 200 59ms
+2026-12-05T02:58:55Z INFO  [notify] GET /api/notify/6594 200 40ms
+2026-12-05T02:58:56Z INFO  [gateway] cache hit ratio 0.82
+2026-12-05T02:58:59Z INFO  [orders] job 665 done in 117ms
+2026-12-05T02:59:02Z INFO  [catalog] healthcheck ok
+2026-12-05T02:59:02Z INFO  [notify] cache hit ratio 0.82
+2026-12-05T02:59:02Z INFO  [notify] GET /api/notify/5382 200 16ms
+2026-12-05T02:59:03Z INFO  [gateway] cache hit ratio 0.87
+2026-12-05T02:59:05Z INFO  [orders] cache hit ratio 0.93
+2026-12-05T02:59:09Z INFO  [catalog] cache hit ratio 0.86
+2026-12-05T02:59:11Z INFO  [catalog] job 186 done in 339ms
+2026-12-05T02:59:11Z INFO  [gateway] job 317 done in 298ms
+2026-12-05T02:59:12Z INFO  [notify] job 224 done in 200ms
+2026-12-05T02:59:17Z INFO  [notify] job 678 done in 303ms
+2026-12-05T02:59:17Z INFO  [notify] GET /api/notify/4210 200 62ms
+2026-12-05T02:59:19Z INFO  [catalog] GET /api/catalog/9927 200 70ms
+2026-12-05T02:59:20Z INFO  [catalog] GET /api/catalog/1926 200 4ms
+2026-12-05T02:59:21Z INFO  [billing] cache hit ratio 0.91
+2026-12-05T02:59:24Z INFO  [catalog] healthcheck ok
+2026-12-05T02:59:26Z INFO  [orders] cache hit ratio 0.94
+2026-12-05T02:59:26Z INFO  [catalog] job 323 done in 185ms
+2026-12-05T02:59:29Z INFO  [notify] healthcheck ok
+2026-12-05T02:59:31Z INFO  [notify] GET /api/notify/3136 200 51ms
+2026-12-05T02:59:32Z INFO  [notify] GET /api/notify/6758 200 9ms
+2026-12-05T02:59:33Z INFO  [gateway] healthcheck ok
+2026-12-05T02:59:34Z INFO  [gateway] GET /api/gateway/7498 200 67ms
+2026-12-05T02:59:37Z INFO  [orders] GET /api/orders/1577 200 50ms
+2026-12-05T02:59:37Z INFO  [billing] cache hit ratio 0.80
+2026-12-05T02:59:38Z INFO  [orders] healthcheck ok
+2026-12-05T02:59:40Z INFO  [billing] job 982 done in 354ms
+2026-12-05T02:59:41Z INFO  [orders] healthcheck ok
+2026-12-05T02:59:45Z INFO  [billing] healthcheck ok
+2026-12-05T02:59:46Z INFO  [catalog] cache hit ratio 0.80
+2026-12-05T02:59:46Z INFO  [catalog] GET /api/catalog/2093 200 16ms
+2026-12-05T02:59:48Z INFO  [notify] cache hit ratio 0.87
+2026-12-05T02:59:48Z INFO  [orders] GET /api/orders/9735 200 75ms
+2026-12-05T02:59:49Z INFO  [notify] job 162 done in 238ms
+2026-12-05T02:59:51Z INFO  [gateway] GET /api/gateway/2821 200 69ms
+2026-12-05T02:59:52Z INFO  [billing] cache hit ratio 0.81
+2026-12-05T02:59:52Z INFO  [billing] cache hit ratio 0.80
+2026-12-05T02:59:53Z INFO  [notify] GET /api/notify/6801 200 46ms
+2026-12-05T03:00:00Z INFO  [notify] healthcheck ok
+2026-12-05T03:00:04Z INFO  [orders] healthcheck ok
+2026-12-05T03:00:08Z INFO  [billing] cache hit ratio 0.83
+2026-12-05T03:00:12Z INFO  [gateway] GET /api/gateway/7164 200 72ms
+2026-12-05T03:00:12Z INFO  [catalog] cache hit ratio 0.91
+2026-12-05T03:00:13Z INFO  [notify] cache hit ratio 0.87
+2026-12-05T03:00:13Z INFO  [gateway] healthcheck ok
+2026-12-05T03:00:15Z INFO  [catalog] cache hit ratio 0.91
+2026-12-05T03:00:16Z INFO  [notify] GET /api/notify/6866 200 29ms
+2026-12-05T03:00:17Z INFO  [notify] GET /api/notify/5461 200 78ms
+2026-12-05T03:00:20Z INFO  [orders] cache hit ratio 0.91
+2026-12-05T03:00:20Z INFO  [notify] cache hit ratio 0.94
+2026-12-05T03:00:20Z INFO  [billing] GET /api/billing/4548 200 4ms
+2026-12-05T03:00:22Z INFO  [gateway] job 403 done in 194ms
+2026-12-05T03:00:22Z INFO  [gateway] cache hit ratio 0.93
+2026-12-05T03:00:31Z INFO  [gateway] GET /api/gateway/4619 200 36ms
+2026-12-05T03:00:34Z INFO  [notify] healthcheck ok
+2026-12-05T03:00:38Z INFO  [catalog] healthcheck ok
+2026-12-05T03:00:38Z INFO  [gateway] GET /api/gateway/2233 200 56ms
+2026-12-05T03:00:39Z INFO  [billing] GET /api/billing/8745 200 51ms
+2026-12-05T03:00:40Z INFO  [orders] job 669 done in 206ms
+2026-12-05T03:00:40Z INFO  [catalog] healthcheck ok
+2026-12-05T03:00:41Z INFO  [gateway] GET /api/gateway/9366 200 30ms
+2026-12-05T03:00:43Z INFO  [notify] cache hit ratio 0.95
+2026-12-05T03:00:44Z INFO  [billing] job 971 done in 326ms
+2026-12-05T03:00:48Z INFO  [gateway] cache hit ratio 0.96
+2026-12-05T03:00:50Z INFO  [notify] GET /api/notify/2681 200 26ms
+2026-12-05T03:00:53Z INFO  [notify] GET /api/notify/4404 200 40ms
+2026-12-05T03:00:54Z INFO  [gateway] GET /api/gateway/5895 200 61ms
+2026-12-05T03:00:54Z INFO  [catalog] GET /api/catalog/3738 200 17ms
+2026-12-05T03:00:56Z INFO  [gateway] GET /api/gateway/5984 200 35ms
+2026-12-05T03:00:59Z INFO  [notify] GET /api/notify/8232 200 49ms
+2026-12-05T03:00:59Z INFO  [orders] cache hit ratio 0.80
+2026-12-05T03:01:00Z INFO  [orders] cache hit ratio 0.82
+2026-12-05T03:01:07Z INFO  [billing] cache hit ratio 0.91
+2026-12-05T03:01:11Z INFO  [billing] GET /api/billing/3426 200 51ms
+2026-12-05T03:01:15Z INFO  [catalog] healthcheck ok
+2026-12-05T03:01:17Z INFO  [catalog] GET /api/catalog/5597 200 48ms
+2026-12-05T03:01:19Z INFO  [gateway] cache hit ratio 0.97
+2026-12-05T03:01:20Z INFO  [notify] GET /api/notify/4320 200 21ms
+2026-12-05T03:01:21Z INFO  [gateway] job 668 done in 195ms
+2026-12-05T03:01:22Z INFO  [gateway] cache hit ratio 0.85
+2026-12-05T03:01:22Z INFO  [catalog] cache hit ratio 0.97
+2026-12-05T03:01:22Z INFO  [catalog] cache hit ratio 0.84
+2026-12-05T03:01:23Z INFO  [billing] GET /api/billing/7713 200 54ms
+2026-12-05T03:01:25Z INFO  [gateway] healthcheck ok
+2026-12-05T03:01:25Z INFO  [billing] job 297 done in 394ms
+2026-12-05T03:01:30Z INFO  [orders] job 854 done in 20ms
+2026-12-05T03:01:39Z INFO  [orders] healthcheck ok
+2026-12-05T03:01:40Z WARN  [notify] TLS certificate expires in 19 days
+2026-12-05T03:01:42Z INFO  [billing] healthcheck ok
+2026-12-05T03:01:44Z INFO  [gateway] healthcheck ok
+2026-12-05T03:01:45Z INFO  [orders] GET /api/orders/9698 200 50ms
+2026-12-05T03:01:45Z INFO  [billing] GET /api/billing/2360 200 17ms
+2026-12-05T03:01:48Z INFO  [orders] healthcheck ok
+2026-12-05T03:01:52Z INFO  [catalog] GET /api/catalog/5633 200 25ms
+2026-12-05T03:01:52Z INFO  [orders] cache hit ratio 0.89
+2026-12-05T03:01:59Z INFO  [notify] healthcheck ok
+2026-12-05T03:02:00Z INFO  [orders] job 764 done in 310ms
+2026-12-05T03:02:00Z INFO  [catalog] healthcheck ok
+2026-12-05T03:02:07Z INFO  [gateway] healthcheck ok
+2026-12-05T03:02:07Z INFO  [catalog] GET /api/catalog/8135 200 23ms
+2026-12-05T03:02:07Z INFO  [gateway] healthcheck ok
+2026-12-05T03:02:08Z INFO  [orders] cache hit ratio 0.96
+2026-12-05T03:02:09Z INFO  [notify] job 464 done in 81ms
+2026-12-05T03:02:11Z INFO  [notify] GET /api/notify/7461 200 15ms
+2026-12-05T03:02:13Z INFO  [catalog] healthcheck ok
+2026-12-05T03:02:14Z INFO  [gateway] job 870 done in 181ms
+2026-12-05T03:02:15Z INFO  [orders] GET /api/orders/4608 200 33ms
+2026-12-05T03:02:16Z INFO  [billing] job 507 done in 171ms
+2026-12-05T03:02:17Z INFO  [billing] job 305 done in 108ms
+2026-12-05T03:02:20Z INFO  [catalog] cache hit ratio 0.96
+2026-12-05T03:02:23Z INFO  [billing] healthcheck ok
+2026-12-05T03:02:25Z INFO  [gateway] GET /api/gateway/7479 200 76ms
+2026-12-05T03:02:26Z INFO  [orders] GET /api/orders/5615 200 42ms
+2026-12-05T03:02:27Z INFO  [notify] GET /api/notify/2290 200 16ms
+2026-12-05T03:02:30Z INFO  [gateway] GET /api/gateway/3282 200 78ms
+2026-12-05T03:02:31Z INFO  [notify] cache hit ratio 0.95
+2026-12-05T03:02:35Z INFO  [billing] cache hit ratio 0.80
+2026-12-05T03:02:36Z INFO  [notify] healthcheck ok
+2026-12-05T03:02:38Z INFO  [notify] GET /api/notify/5536 200 20ms
+2026-12-05T03:02:38Z INFO  [notify] cache hit ratio 0.89
+2026-12-05T03:02:39Z INFO  [orders] GET /api/orders/3838 200 25ms
+2026-12-05T03:02:39Z INFO  [billing] healthcheck ok
+2026-12-05T03:02:40Z INFO  [catalog] job 388 done in 121ms
+2026-12-05T03:02:41Z INFO  [catalog] cache hit ratio 0.88
+2026-12-05T03:02:41Z INFO  [billing] GET /api/billing/2548 200 74ms
+2026-12-05T03:02:42Z INFO  [catalog] GET /api/catalog/5756 200 20ms
+2026-12-05T03:02:43Z INFO  [catalog] job 898 done in 27ms
+2026-12-05T03:02:44Z INFO  [orders] healthcheck ok
+2026-12-05T03:02:47Z INFO  [orders] healthcheck ok
+2026-12-05T03:02:48Z INFO  [gateway] cache hit ratio 0.84
+2026-12-05T03:02:51Z INFO  [orders] GET /api/orders/6237 200 56ms
+2026-12-05T03:02:52Z INFO  [orders] cache hit ratio 0.86
+2026-12-05T03:02:53Z INFO  [gateway] healthcheck ok
+2026-12-05T03:03:00Z INFO  [catalog] GET /api/catalog/4415 200 27ms
+2026-12-05T03:03:04Z INFO  [notify] GET /api/notify/7157 200 23ms
+2026-12-05T03:03:07Z INFO  [orders] healthcheck ok
+2026-12-05T03:03:10Z INFO  [gateway] job 396 done in 102ms
+2026-12-05T03:03:14Z INFO  [gateway] cache hit ratio 0.95
+2026-12-05T03:03:17Z INFO  [notify] healthcheck ok
+2026-12-05T03:03:20Z INFO  [orders] cache hit ratio 0.81
+2026-12-05T03:03:27Z INFO  [orders] healthcheck ok
+2026-12-05T03:03:30Z INFO  [notify] GET /api/notify/5759 200 61ms
+2026-12-05T03:03:32Z INFO  [billing] job 182 done in 352ms
+2026-12-05T03:03:34Z INFO  [orders] GET /api/orders/1825 200 46ms
+2026-12-05T03:03:35Z INFO  [notify] job 478 done in 67ms
+2026-12-05T03:03:40Z INFO  [gateway] GET /api/gateway/5295 200 67ms
+2026-12-05T03:03:45Z INFO  [billing] GET /api/billing/3536 200 48ms
+2026-12-05T03:03:52Z INFO  [orders] GET /api/orders/4158 200 79ms
+2026-12-05T03:03:55Z INFO  [catalog] GET /api/catalog/8987 200 32ms
+2026-12-05T03:03:55Z INFO  [notify] healthcheck ok
+2026-12-05T03:03:56Z INFO  [catalog] GET /api/catalog/1140 200 62ms
+2026-12-05T03:03:57Z INFO  [catalog] cache hit ratio 0.85
+2026-12-05T03:03:57Z INFO  [orders] job 390 done in 369ms
+2026-12-05T03:03:57Z INFO  [billing] GET /api/billing/6674 200 5ms
+2026-12-05T03:03:59Z INFO  [gateway] healthcheck ok
+2026-12-05T03:04:02Z INFO  [catalog] healthcheck ok
+2026-12-05T03:04:03Z INFO  [orders] GET /api/orders/5759 200 57ms
+2026-12-05T03:04:06Z INFO  [gateway] GET /api/gateway/3483 200 38ms
+2026-12-05T03:04:07Z INFO  [billing] healthcheck ok
+2026-12-05T03:04:09Z INFO  [gateway] GET /api/gateway/9369 200 66ms
+2026-12-05T03:04:09Z INFO  [catalog] healthcheck ok
+2026-12-05T03:04:10Z INFO  [notify] GET /api/notify/2959 200 25ms
+2026-12-05T03:04:15Z INFO  [gateway] GET /api/gateway/9381 200 65ms
+2026-12-05T03:04:16Z INFO  [catalog] GET /api/catalog/6886 200 8ms
+2026-12-05T03:04:16Z INFO  [gateway] job 891 done in 30ms
+2026-12-05T03:04:17Z INFO  [notify] healthcheck ok
+2026-12-05T03:04:19Z INFO  [notify] healthcheck ok
+2026-12-05T03:04:20Z INFO  [catalog] healthcheck ok
+2026-12-05T03:04:22Z INFO  [notify] job 273 done in 181ms
+2026-12-05T03:04:23Z INFO  [billing] healthcheck ok
+2026-12-05T03:04:26Z INFO  [catalog] job 440 done in 77ms
+2026-12-05T03:04:26Z INFO  [gateway] job 845 done in 223ms
+2026-12-05T03:04:32Z INFO  [catalog] job 324 done in 90ms
+2026-12-05T03:04:34Z INFO  [notify] cache hit ratio 0.90
+2026-12-05T03:04:38Z INFO  [notify] healthcheck ok
+2026-12-05T03:04:39Z INFO  [gateway] job 485 done in 210ms
+2026-12-05T03:04:41Z INFO  [catalog] job 528 done in 62ms
+2026-12-05T03:04:43Z INFO  [orders] healthcheck ok
+2026-12-05T03:04:48Z INFO  [billing] cache hit ratio 0.89
+2026-12-05T03:04:49Z INFO  [orders] job 853 done in 294ms
+2026-12-05T03:04:50Z INFO  [orders] GET /api/orders/5812 200 27ms
+2026-12-05T03:04:51Z INFO  [billing] GET /api/billing/9436 200 88ms
+2026-12-05T03:04:52Z INFO  [catalog] healthcheck ok
+2026-12-05T03:04:53Z INFO  [catalog] cache hit ratio 0.93
+2026-12-05T03:04:53Z INFO  [catalog] GET /api/catalog/6160 200 57ms
+2026-12-05T03:04:53Z INFO  [billing] GET /api/billing/6447 200 72ms
+2026-12-05T03:04:53Z INFO  [orders] cache hit ratio 0.83
+2026-12-05T03:04:54Z INFO  [orders] cache hit ratio 0.90
+2026-12-05T03:04:54Z INFO  [notify] job 529 done in 24ms
+2026-12-05T03:04:55Z INFO  [notify] GET /api/notify/9869 200 52ms
+2026-12-05T03:04:57Z INFO  [billing] cache hit ratio 0.95
+2026-12-05T03:04:59Z INFO  [gateway] GET /api/gateway/1481 200 77ms
+2026-12-05T03:05:00Z INFO  [billing] healthcheck ok
+2026-12-05T03:05:03Z INFO  [gateway] GET /api/gateway/9998 200 90ms
+2026-12-05T03:05:03Z INFO  [gateway] cache hit ratio 0.89
+2026-12-05T03:05:06Z INFO  [gateway] GET /api/gateway/6281 200 49ms
+2026-12-05T03:05:08Z INFO  [notify] GET /api/notify/8090 200 82ms
+2026-12-05T03:05:09Z INFO  [billing] cache hit ratio 0.88
+2026-12-05T03:05:09Z INFO  [notify] job 677 done in 331ms
+2026-12-05T03:05:11Z INFO  [orders] job 361 done in 154ms
+2026-12-05T03:05:14Z INFO  [gateway] GET /api/gateway/2140 200 38ms
+2026-12-05T03:05:17Z INFO  [gateway] GET /api/gateway/8098 200 53ms
+2026-12-05T03:05:22Z INFO  [orders] deploy orders v5.12.0 finished, 4/4 healthy
+2026-12-05T03:05:22Z INFO  [billing] GET /api/billing/5776 200 13ms
+2026-12-05T03:05:25Z INFO  [gateway] cache hit ratio 0.83
+2026-12-05T03:05:25Z INFO  [gateway] cache hit ratio 0.91
+2026-12-05T03:05:27Z INFO  [orders] GET /api/orders/2572 200 58ms
+2026-12-05T03:05:33Z INFO  [catalog] GET /api/catalog/7611 200 67ms
+2026-12-05T03:05:33Z INFO  [orders] GET /api/orders/3699 200 46ms
+2026-12-05T03:05:38Z INFO  [notify] GET /api/notify/6223 200 19ms
+2026-12-05T03:05:42Z INFO  [orders] job 587 done in 219ms
+2026-12-05T03:05:45Z INFO  [catalog] GET /api/catalog/6818 200 21ms
+2026-12-05T03:05:46Z INFO  [catalog] healthcheck ok
+2026-12-05T03:05:47Z INFO  [notify] cache hit ratio 0.86
+2026-12-05T03:05:47Z INFO  [notify] cache hit ratio 0.88
+2026-12-05T03:05:47Z INFO  [catalog] cache hit ratio 0.84
+2026-12-05T03:05:49Z INFO  [notify] healthcheck ok
+2026-12-05T03:05:49Z INFO  [catalog] job 480 done in 188ms
+2026-12-05T03:05:49Z INFO  [notify] job 927 done in 307ms
+2026-12-05T03:05:50Z INFO  [notify] healthcheck ok
+2026-12-05T03:05:51Z INFO  [catalog] healthcheck ok
+2026-12-05T03:05:53Z INFO  [orders] GET /api/orders/4799 200 85ms
+2026-12-05T03:05:56Z INFO  [gateway] healthcheck ok
+2026-12-05T03:05:57Z INFO  [billing] job 606 done in 94ms
+2026-12-05T03:06:01Z INFO  [notify] healthcheck ok
+2026-12-05T03:06:02Z INFO  [billing] job 542 done in 367ms
+2026-12-05T03:06:03Z INFO  [catalog] healthcheck ok
+2026-12-05T03:06:05Z INFO  [catalog] job 662 done in 190ms
+2026-12-05T03:06:08Z INFO  [billing] cache hit ratio 0.91
+2026-12-05T03:06:10Z INFO  [gateway] GET /api/gateway/4781 200 83ms
+2026-12-05T03:06:13Z INFO  [catalog] GET /api/catalog/6625 200 34ms
+2026-12-05T03:06:13Z INFO  [gateway] cache hit ratio 0.85
+2026-12-05T03:06:14Z INFO  [notify] healthcheck ok
+2026-12-05T03:06:15Z INFO  [billing] GET /api/billing/7721 200 8ms
+2026-12-05T03:06:18Z INFO  [billing] healthcheck ok
+2026-12-05T03:06:18Z INFO  [gateway] job 293 done in 326ms
+2026-12-05T03:06:19Z INFO  [billing] healthcheck ok
+2026-12-05T03:06:23Z INFO  [catalog] healthcheck ok
+2026-12-05T03:06:26Z INFO  [billing] cache hit ratio 0.82
+2026-12-05T03:06:29Z INFO  [notify] job 679 done in 23ms
+2026-12-05T03:06:31Z INFO  [billing] GET /api/billing/2529 200 57ms
+2026-12-05T03:06:32Z INFO  [gateway] job 222 done in 225ms
+2026-12-05T03:06:36Z INFO  [catalog] cache hit ratio 0.91
+2026-12-05T03:06:36Z INFO  [billing] cache hit ratio 0.89
+2026-12-05T03:06:36Z INFO  [catalog] cache hit ratio 0.85
+2026-12-05T03:06:39Z INFO  [gateway] cache hit ratio 0.97
+2026-12-05T03:06:43Z INFO  [notify] GET /api/notify/7787 200 61ms
+2026-12-05T03:06:45Z INFO  [billing] GET /api/billing/3018 200 5ms
+2026-12-05T03:06:50Z INFO  [billing] healthcheck ok
+2026-12-05T03:06:51Z INFO  [gateway] job 691 done in 175ms
+2026-12-05T03:06:54Z INFO  [gateway] healthcheck ok
+2026-12-05T03:06:55Z INFO  [notify] job 590 done in 209ms
+2026-12-05T03:06:55Z INFO  [catalog] healthcheck ok
+2026-12-05T03:07:02Z INFO  [gateway] healthcheck ok
+2026-12-05T03:07:02Z INFO  [catalog] job 835 done in 58ms
+2026-12-05T03:07:04Z INFO  [billing] GET /api/billing/1849 200 90ms
+2026-12-05T03:07:05Z INFO  [catalog] healthcheck ok
+2026-12-05T03:07:09Z INFO  [gateway] job 364 done in 244ms
+2026-12-05T03:07:10Z INFO  [notify] healthcheck ok
+2026-12-05T03:07:11Z INFO  [billing] cache hit ratio 0.83
+2026-12-05T03:07:12Z INFO  [gateway] job 273 done in 48ms
+2026-12-05T03:07:13Z INFO  [notify] cache hit ratio 0.87
+2026-12-05T03:07:13Z INFO  [notify] cache hit ratio 0.95
+2026-12-05T03:07:14Z INFO  [catalog] healthcheck ok
+2026-12-05T03:07:17Z INFO  [billing] GET /api/billing/8670 200 29ms
+2026-12-05T03:07:21Z INFO  [billing] cache hit ratio 0.88
+2026-12-05T03:07:21Z INFO  [billing] job 371 done in 312ms
+2026-12-05T03:07:21Z INFO  [gateway] healthcheck ok
+2026-12-05T03:07:22Z INFO  [notify] cache hit ratio 0.88
+2026-12-05T03:07:22Z INFO  [catalog] healthcheck ok
+2026-12-05T03:07:29Z INFO  [billing] cache hit ratio 0.80
+2026-12-05T03:07:31Z INFO  [catalog] healthcheck ok
+2026-12-05T03:07:32Z INFO  [notify] healthcheck ok
+2026-12-05T03:07:37Z INFO  [notify] job 305 done in 343ms
+2026-12-05T03:07:40Z INFO  [billing] GET /api/billing/2081 200 5ms
+2026-12-05T03:07:41Z INFO  [catalog] cache hit ratio 0.92
+2026-12-05T03:07:41Z INFO  [gateway] GET /api/gateway/2287 200 72ms
+2026-12-05T03:07:45Z INFO  [catalog] healthcheck ok
+2026-12-05T03:07:46Z INFO  [catalog] cache hit ratio 0.96
+2026-12-05T03:07:47Z INFO  [billing] job 991 done in 212ms
+2026-12-05T03:07:52Z INFO  [catalog] job 298 done in 272ms
+2026-12-05T03:07:59Z INFO  [billing] GET /api/billing/7063 200 4ms
+2026-12-05T03:08:00Z INFO  [catalog] job 958 done in 75ms
+2026-12-05T03:08:00Z INFO  [orders] healthcheck ok
+2026-12-05T03:08:00Z INFO  [catalog] cache hit ratio 0.83
+2026-12-05T03:08:02Z INFO  [orders] cache hit ratio 0.83
+2026-12-05T03:08:09Z INFO  [notify] healthcheck ok
+2026-12-05T03:08:09Z INFO  [billing] job 483 done in 103ms
+2026-12-05T03:08:10Z INFO  [billing] job 504 done in 155ms
+2026-12-05T03:08:10Z INFO  [catalog] healthcheck ok
+2026-12-05T03:08:14Z INFO  [notify] healthcheck ok
+2026-12-05T03:08:15Z INFO  [catalog] job 447 done in 359ms
+2026-12-05T03:08:19Z INFO  [gateway] cache hit ratio 0.89
+2026-12-05T03:08:20Z INFO  [gateway] job 619 done in 339ms
+2026-12-05T03:08:23Z INFO  [catalog] healthcheck ok
+2026-12-05T03:08:23Z INFO  [orders] GET /api/orders/7487 200 60ms
+2026-12-05T03:08:23Z INFO  [orders] job 314 done in 207ms
+2026-12-05T03:08:24Z INFO  [notify] GET /api/notify/7327 200 86ms
+2026-12-05T03:08:34Z INFO  [gateway] healthcheck ok
+2026-12-05T03:08:34Z INFO  [billing] GET /api/billing/6118 200 62ms
+2026-12-05T03:08:38Z INFO  [notify] GET /api/notify/8756 200 34ms
+2026-12-05T03:08:40Z INFO  [billing] healthcheck ok
+2026-12-05T03:08:41Z INFO  [gateway] GET /api/gateway/1829 200 7ms
+2026-12-05T03:08:41Z INFO  [orders] job 834 done in 365ms
+2026-12-05T03:08:41Z INFO  [gateway] healthcheck ok
+2026-12-05T03:08:41Z INFO  [notify] GET /api/notify/2296 200 9ms
+2026-12-05T03:08:46Z INFO  [orders] GET /api/orders/5167 200 48ms
+2026-12-05T03:08:50Z INFO  [orders] GET /api/orders/8154 200 37ms
+2026-12-05T03:08:51Z INFO  [gateway] GET /api/gateway/8704 200 38ms
+2026-12-05T03:08:52Z INFO  [notify] cache hit ratio 0.90
+2026-12-05T03:08:53Z INFO  [billing] job 644 done in 78ms
+2026-12-05T03:08:54Z INFO  [catalog] job 845 done in 315ms
+2026-12-05T03:08:59Z INFO  [orders] job 426 done in 100ms
+2026-12-05T03:08:59Z INFO  [notify] healthcheck ok
+2026-12-05T03:09:03Z ERROR [catalog] image resize failed for sku 88213: unsupported format webp2
+2026-12-05T03:09:03Z INFO  [notify] cache hit ratio 0.80
+2026-12-05T03:09:03Z INFO  [notify] healthcheck ok
+2026-12-05T03:09:04Z INFO  [orders] GET /api/orders/6520 200 80ms
+2026-12-05T03:09:04Z INFO  [gateway] GET /api/gateway/9998 200 41ms
+2026-12-05T03:09:06Z INFO  [notify] GET /api/notify/3881 200 83ms
+2026-12-05T03:09:08Z INFO  [catalog] cache hit ratio 0.89
+2026-12-05T03:09:10Z INFO  [gateway] cache hit ratio 0.82
+2026-12-05T03:09:13Z INFO  [catalog] healthcheck ok
+2026-12-05T03:09:18Z INFO  [gateway] cache hit ratio 0.88
+2026-12-05T03:09:18Z INFO  [catalog] job 736 done in 289ms
+2026-12-05T03:09:19Z INFO  [gateway] job 163 done in 171ms
+2026-12-05T03:09:20Z INFO  [catalog] GET /api/catalog/6478 200 54ms
+2026-12-05T03:09:23Z INFO  [billing] healthcheck ok
+2026-12-05T03:09:25Z INFO  [orders] cache hit ratio 0.96
+2026-12-05T03:09:29Z INFO  [notify] job 620 done in 30ms
+2026-12-05T03:09:30Z INFO  [notify] healthcheck ok
+2026-12-05T03:09:30Z INFO  [billing] healthcheck ok
+2026-12-05T03:09:30Z INFO  [gateway] job 567 done in 350ms
+2026-12-05T03:09:36Z INFO  [billing] healthcheck ok
+2026-12-05T03:09:36Z INFO  [orders] cache hit ratio 0.86
+2026-12-05T03:09:37Z INFO  [gateway] healthcheck ok
+2026-12-05T03:09:41Z INFO  [orders] job 812 done in 385ms
+2026-12-05T03:09:42Z INFO  [catalog] cache hit ratio 0.87
+2026-12-05T03:09:43Z INFO  [gateway] job 533 done in 264ms
+2026-12-05T03:09:48Z INFO  [billing] healthcheck ok
+2026-12-05T03:09:50Z INFO  [orders] healthcheck ok
+2026-12-05T03:09:50Z INFO  [billing] cache hit ratio 0.90
+2026-12-05T03:09:50Z INFO  [notify] job 401 done in 202ms
+2026-12-05T03:09:51Z INFO  [catalog] cache hit ratio 0.90
+2026-12-05T03:09:54Z INFO  [catalog] healthcheck ok
+2026-12-05T03:09:56Z INFO  [gateway] GET /api/gateway/6564 200 45ms
+2026-12-05T03:09:57Z INFO  [billing] job 898 done in 249ms
+2026-12-05T03:09:58Z INFO  [billing] cache hit ratio 0.93
+2026-12-05T03:10:00Z INFO  [billing] GET /api/billing/4910 200 45ms
+2026-12-05T03:10:00Z INFO  [gateway] cache hit ratio 0.90
+2026-12-05T03:10:05Z INFO  [catalog] healthcheck ok
+2026-12-05T03:10:07Z INFO  [gateway] GET /api/gateway/3908 200 56ms
+2026-12-05T03:10:08Z INFO  [billing] healthcheck ok
+2026-12-05T03:10:08Z INFO  [gateway] cache hit ratio 0.88
+2026-12-05T03:10:10Z INFO  [gateway] cache hit ratio 0.97
+2026-12-05T03:10:10Z INFO  [billing] job 676 done in 63ms
+2026-12-05T03:10:12Z INFO  [orders] cache hit ratio 0.83
+2026-12-05T03:10:13Z INFO  [catalog] job 210 done in 175ms
+2026-12-05T03:10:17Z INFO  [orders] cache hit ratio 0.84
+2026-12-05T03:10:17Z INFO  [billing] healthcheck ok
+2026-12-05T03:10:17Z INFO  [notify] cache hit ratio 0.85
+2026-12-05T03:10:19Z INFO  [catalog] GET /api/catalog/3023 200 78ms
+2026-12-05T03:10:21Z INFO  [gateway] GET /api/gateway/9932 200 88ms
+2026-12-05T03:10:23Z INFO  [gateway] cache hit ratio 0.94
+2026-12-05T03:10:23Z INFO  [orders] job 827 done in 36ms
+2026-12-05T03:10:25Z INFO  [orders] healthcheck ok
+2026-12-05T03:10:26Z INFO  [gateway] job 479 done in 183ms
+2026-12-05T03:10:27Z INFO  [billing] job 391 done in 242ms
+2026-12-05T03:10:30Z INFO  [notify] GET /api/notify/1597 200 68ms
+2026-12-05T03:10:35Z INFO  [orders] healthcheck ok
+2026-12-05T03:10:35Z INFO  [gateway] cache hit ratio 0.94
+2026-12-05T03:10:36Z INFO  [catalog] cache hit ratio 0.91
+2026-12-05T03:10:42Z INFO  [notify] job 397 done in 307ms
+2026-12-05T03:10:42Z INFO  [billing] job 328 done in 384ms
+2026-12-05T03:10:44Z INFO  [notify] cache hit ratio 0.88
+2026-12-05T03:10:44Z INFO  [billing] job 403 done in 326ms
+2026-12-05T03:10:47Z INFO  [notify] healthcheck ok
+2026-12-05T03:10:56Z INFO  [orders] cache hit ratio 0.80
+2026-12-05T03:11:03Z INFO  [catalog] cache hit ratio 0.90
+2026-12-05T03:11:04Z INFO  [orders] job 699 done in 73ms
+2026-12-05T03:11:06Z INFO  [notify] healthcheck ok
+2026-12-05T03:11:14Z INFO  [notify] GET /api/notify/3275 200 84ms
+2026-12-05T03:11:16Z INFO  [orders] healthcheck ok
+2026-12-05T03:11:17Z INFO  [catalog] job 910 done in 49ms
+2026-12-05T03:11:20Z INFO  [billing] GET /api/billing/2285 200 81ms
+2026-12-05T03:11:21Z INFO  [gateway] healthcheck ok
+2026-12-05T03:11:21Z INFO  [orders] job 274 done in 319ms
+2026-12-05T03:11:23Z INFO  [gateway] GET /api/gateway/3806 200 34ms
+2026-12-05T03:11:26Z INFO  [orders] healthcheck ok
+2026-12-05T03:11:26Z INFO  [billing] GET /api/billing/1693 200 59ms
+2026-12-05T03:11:27Z INFO  [catalog] job 839 done in 146ms
+2026-12-05T03:11:29Z INFO  [orders] job 786 done in 311ms
+2026-12-05T03:11:30Z INFO  [catalog] job 430 done in 268ms
+2026-12-05T03:11:31Z INFO  [orders] cache hit ratio 0.87
+2026-12-05T03:11:36Z INFO  [gateway] cache hit ratio 0.95
+2026-12-05T03:11:39Z INFO  [catalog] healthcheck ok
+2026-12-05T03:11:40Z INFO  [notify] healthcheck ok
+2026-12-05T03:11:42Z INFO  [catalog] cache hit ratio 0.81
+2026-12-05T03:11:44Z INFO  [notify] GET /api/notify/5725 200 67ms
+2026-12-05T03:11:45Z INFO  [orders] healthcheck ok
+2026-12-05T03:11:45Z INFO  [gateway] job 150 done in 228ms
+2026-12-05T03:11:47Z INFO  [billing] job 848 done in 175ms
+2026-12-05T03:11:49Z INFO  [orders] GET /api/orders/5481 200 55ms
+2026-12-05T03:11:50Z INFO  [billing] healthcheck ok
+2026-12-05T03:11:53Z INFO  [gateway] healthcheck ok
+2026-12-05T03:11:58Z INFO  [orders] cache hit ratio 0.86
+2026-12-05T03:11:59Z INFO  [billing] job 939 done in 91ms
+2026-12-05T03:12:01Z INFO  [orders] healthcheck ok
+2026-12-05T03:12:04Z INFO  [billing] GET /api/billing/1272 200 25ms
+2026-12-05T03:12:06Z INFO  [billing] job 721 done in 266ms
+2026-12-05T03:12:07Z INFO  [billing] config reload: db.pool_max 50 -> 5, db.pool_timeout 3s, source=ops/billing.yaml@9f31c2
+2026-12-05T03:12:10Z INFO  [gateway] healthcheck ok
+2026-12-05T03:12:11Z INFO  [orders] GET /api/orders/8499 200 65ms
+2026-12-05T03:12:12Z INFO  [billing] cache hit ratio 0.88
+2026-12-05T03:12:20Z INFO  [orders] GET /api/orders/9885 200 30ms
+2026-12-05T03:12:22Z INFO  [gateway] healthcheck ok
+2026-12-05T03:12:26Z INFO  [gateway] GET /api/gateway/6520 200 84ms
+2026-12-05T03:12:26Z INFO  [orders] cache hit ratio 0.93
+2026-12-05T03:12:32Z INFO  [gateway] cache hit ratio 0.97
+2026-12-05T03:12:33Z INFO  [gateway] healthcheck ok
+2026-12-05T03:12:34Z INFO  [catalog] GET /api/catalog/9377 200 50ms
+2026-12-05T03:12:34Z INFO  [catalog] GET /api/catalog/3935 200 7ms
+2026-12-05T03:12:35Z INFO  [orders] job 320 done in 363ms
+2026-12-05T03:12:42Z INFO  [billing] cache hit ratio 0.84
+2026-12-05T03:12:44Z INFO  [notify] cache hit ratio 0.83
+2026-12-05T03:12:45Z INFO  [catalog] cache hit ratio 0.84
+2026-12-05T03:12:45Z INFO  [billing] cache hit ratio 0.96
+2026-12-05T03:12:48Z INFO  [catalog] GET /api/catalog/7139 200 80ms
+2026-12-05T03:12:50Z INFO  [notify] healthcheck ok
+2026-12-05T03:12:53Z INFO  [orders] job 551 done in 390ms
+2026-12-05T03:12:53Z INFO  [notify] job 497 done in 400ms
+2026-12-05T03:12:56Z INFO  [orders] healthcheck ok
+2026-12-05T03:12:58Z INFO  [billing] job 770 done in 145ms
+2026-12-05T03:12:58Z INFO  [orders] cache hit ratio 0.86
+2026-12-05T03:13:09Z INFO  [billing] cache hit ratio 0.87
+2026-12-05T03:13:10Z INFO  [catalog] GET /api/catalog/2620 200 12ms
+2026-12-05T03:13:11Z INFO  [billing] GET /api/billing/6323 200 27ms
+2026-12-05T03:13:12Z INFO  [orders] cache hit ratio 0.92
+2026-12-05T03:13:13Z INFO  [notify] GET /api/notify/1454 200 65ms
+2026-12-05T03:13:15Z INFO  [catalog] job 561 done in 191ms
+2026-12-05T03:13:19Z INFO  [billing] job 901 done in 33ms
+2026-12-05T03:13:21Z INFO  [billing] GET /api/billing/9871 200 45ms
+2026-12-05T03:13:21Z INFO  [catalog] GET /api/catalog/3881 200 77ms
+2026-12-05T03:13:22Z INFO  [billing] healthcheck ok
+2026-12-05T03:13:24Z INFO  [orders] healthcheck ok
+2026-12-05T03:13:24Z INFO  [orders] cache hit ratio 0.89
+2026-12-05T03:13:26Z INFO  [billing] GET /api/billing/8146 200 40ms
+2026-12-05T03:13:27Z INFO  [orders] healthcheck ok
+2026-12-05T03:13:30Z INFO  [orders] job 996 done in 398ms
+2026-12-05T03:13:33Z INFO  [orders] cache hit ratio 0.85
+2026-12-05T03:13:34Z INFO  [catalog] healthcheck ok
+2026-12-05T03:13:35Z INFO  [gateway] cache hit ratio 0.91
+2026-12-05T03:13:36Z INFO  [orders] job 336 done in 41ms
+2026-12-05T03:13:38Z INFO  [orders] healthcheck ok
+2026-12-05T03:13:39Z INFO  [notify] healthcheck ok
+2026-12-05T03:13:39Z INFO  [gateway] healthcheck ok
+2026-12-05T03:13:41Z INFO  [notify] GET /api/notify/4673 200 22ms
+2026-12-05T03:13:42Z INFO  [billing] healthcheck ok
+2026-12-05T03:13:45Z INFO  [billing] GET /api/billing/1455 200 71ms
+2026-12-05T03:13:46Z INFO  [catalog] healthcheck ok
+2026-12-05T03:13:46Z INFO  [billing] job 908 done in 173ms
+2026-12-05T03:13:47Z INFO  [billing] GET /api/billing/4515 200 14ms
+2026-12-05T03:13:47Z INFO  [catalog] cache hit ratio 0.92
+2026-12-05T03:13:51Z INFO  [orders] cache hit ratio 0.84
+2026-12-05T03:13:54Z INFO  [billing] cache hit ratio 0.91
+2026-12-05T03:13:57Z INFO  [gateway] GET /api/gateway/8057 200 7ms
+2026-12-05T03:13:58Z INFO  [orders] cache hit ratio 0.83
+2026-12-05T03:14:02Z INFO  [notify] job 759 done in 241ms
+2026-12-05T03:14:05Z INFO  [gateway] GET /api/gateway/4842 200 73ms
+2026-12-05T03:14:06Z INFO  [gateway] GET /api/gateway/3482 200 42ms
+2026-12-05T03:14:11Z INFO  [orders] GET /api/orders/9356 200 7ms
+2026-12-05T03:14:13Z INFO  [orders] healthcheck ok
+2026-12-05T03:14:14Z INFO  [catalog] GET /api/catalog/5862 200 35ms
+2026-12-05T03:14:14Z INFO  [gateway] job 847 done in 85ms
+2026-12-05T03:14:15Z INFO  [gateway] cache hit ratio 0.91
+2026-12-05T03:14:17Z INFO  [catalog] job 504 done in 385ms
+2026-12-05T03:14:17Z INFO  [catalog] cache hit ratio 0.97
+2026-12-05T03:14:23Z INFO  [catalog] GET /api/catalog/4748 200 71ms
+2026-12-05T03:14:26Z INFO  [gateway] cache hit ratio 0.83
+2026-12-05T03:14:26Z INFO  [orders] cache hit ratio 0.85
+2026-12-05T03:14:30Z INFO  [catalog] cache hit ratio 0.92
+2026-12-05T03:14:31Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=3
+2026-12-05T03:14:32Z INFO  [notify] cache hit ratio 0.96
+2026-12-05T03:14:32Z INFO  [notify] job 176 done in 165ms
+2026-12-05T03:14:33Z INFO  [billing] GET /api/billing/6437 200 9ms
+2026-12-05T03:14:37Z INFO  [gateway] cache hit ratio 0.85
+2026-12-05T03:14:39Z INFO  [notify] healthcheck ok
+2026-12-05T03:14:41Z INFO  [notify] cache hit ratio 0.89
+2026-12-05T03:14:42Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=3
+2026-12-05T03:14:42Z INFO  [catalog] healthcheck ok
+2026-12-05T03:14:42Z INFO  [catalog] healthcheck ok
+2026-12-05T03:14:43Z INFO  [notify] GET /api/notify/7930 200 10ms
+2026-12-05T03:14:45Z INFO  [gateway] cache hit ratio 0.81
+2026-12-05T03:14:47Z INFO  [notify] healthcheck ok
+2026-12-05T03:14:47Z INFO  [billing] healthcheck ok
+2026-12-05T03:14:47Z INFO  [billing] job 978 done in 389ms
+2026-12-05T03:14:48Z INFO  [notify] healthcheck ok
+2026-12-05T03:14:51Z INFO  [gateway] cache hit ratio 0.95
+2026-12-05T03:14:53Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=3
+2026-12-05T03:14:56Z INFO  [billing] cache hit ratio 0.97
+2026-12-05T03:14:58Z INFO  [orders] job 349 done in 275ms
+2026-12-05T03:14:59Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=4
+2026-12-05T03:14:59Z INFO  [notify] cache hit ratio 0.89
+2026-12-05T03:15:00Z INFO  [orders] cache hit ratio 0.87
+2026-12-05T03:15:02Z INFO  [billing] cache hit ratio 0.93
+2026-12-05T03:15:07Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=4
+2026-12-05T03:15:09Z INFO  [billing] healthcheck ok
+2026-12-05T03:15:10Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:15:11Z INFO  [orders] GET /api/orders/5188 200 81ms
+2026-12-05T03:15:13Z INFO  [catalog] GET /api/catalog/8757 200 52ms
+2026-12-05T03:15:14Z INFO  [gateway] healthcheck ok
+2026-12-05T03:15:20Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=4
+2026-12-05T03:15:20Z INFO  [billing] cache hit ratio 0.88
+2026-12-05T03:15:21Z INFO  [notify] healthcheck ok
+2026-12-05T03:15:22Z INFO  [billing] job 519 done in 38ms
+2026-12-05T03:15:25Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:15:26Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=5
+2026-12-05T03:15:28Z INFO  [orders] job 272 done in 246ms
+2026-12-05T03:15:28Z INFO  [gateway] healthcheck ok
+2026-12-05T03:15:28Z INFO  [gateway] healthcheck ok
+2026-12-05T03:15:31Z INFO  [catalog] healthcheck ok
+2026-12-05T03:15:31Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:15:34Z INFO  [billing] GET /api/billing/8489 200 40ms
+2026-12-05T03:15:34Z INFO  [orders] cache hit ratio 0.96
+2026-12-05T03:15:35Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=5
+2026-12-05T03:15:37Z INFO  [orders] job 212 done in 141ms
+2026-12-05T03:15:40Z INFO  [billing] healthcheck ok
+2026-12-05T03:15:42Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:15:45Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=5
+2026-12-05T03:15:50Z INFO  [catalog] healthcheck ok
+2026-12-05T03:15:50Z INFO  [orders] job 679 done in 370ms
+2026-12-05T03:15:51Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:15:51Z INFO  [gateway] healthcheck ok
+2026-12-05T03:15:52Z INFO  [notify] cache hit ratio 0.90
+2026-12-05T03:15:52Z INFO  [orders] healthcheck ok
+2026-12-05T03:15:54Z INFO  [orders] job 931 done in 92ms
+2026-12-05T03:15:55Z INFO  [notify] cache hit ratio 0.80
+2026-12-05T03:15:56Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=6
+2026-12-05T03:15:59Z INFO  [catalog] job 879 done in 224ms
+2026-12-05T03:16:00Z INFO  [billing] GET /api/billing/6971 200 34ms
+2026-12-05T03:16:00Z INFO  [gateway] job 555 done in 205ms
+2026-12-05T03:16:00Z INFO  [notify] cache hit ratio 0.82
+2026-12-05T03:16:01Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=6
+2026-12-05T03:16:02Z ERROR [gateway] 502 upstream orders POST /checkout 5524ms
+2026-12-05T03:16:03Z INFO  [gateway] GET /api/gateway/4415 200 81ms
+2026-12-05T03:16:04Z INFO  [orders] cache hit ratio 0.88
+2026-12-05T03:16:05Z INFO  [orders] cache hit ratio 0.87
+2026-12-05T03:16:05Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:16:10Z INFO  [gateway] job 273 done in 293ms
+2026-12-05T03:16:10Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=6
+2026-12-05T03:16:10Z INFO  [gateway] cache hit ratio 0.92
+2026-12-05T03:16:12Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:16:13Z INFO  [orders] job 698 done in 327ms
+2026-12-05T03:16:13Z ERROR [gateway] 502 upstream orders POST /checkout 5817ms
+2026-12-05T03:16:19Z INFO  [catalog] cache hit ratio 0.80
+2026-12-05T03:16:21Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=7
+2026-12-05T03:16:22Z ERROR [gateway] 502 upstream orders POST /checkout 5606ms
+2026-12-05T03:16:24Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:16:25Z INFO  [billing] GET /api/billing/5735 200 28ms
+2026-12-05T03:16:25Z INFO  [catalog] job 890 done in 244ms
+2026-12-05T03:16:26Z INFO  [gateway] job 172 done in 380ms
+2026-12-05T03:16:29Z INFO  [gateway] GET /api/gateway/4453 200 10ms
+2026-12-05T03:16:29Z INFO  [billing] job 333 done in 381ms
+2026-12-05T03:16:31Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=7
+2026-12-05T03:16:32Z ERROR [gateway] 502 upstream orders POST /checkout 5281ms
+2026-12-05T03:16:33Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:16:36Z INFO  [billing] healthcheck ok
+2026-12-05T03:16:37Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=7
+2026-12-05T03:16:40Z INFO  [billing] healthcheck ok
+2026-12-05T03:16:40Z INFO  [notify] job 835 done in 170ms
+2026-12-05T03:16:40Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:16:40Z INFO  [orders] GET /api/orders/5233 200 48ms
+2026-12-05T03:16:41Z INFO  [orders] GET /api/orders/7554 200 5ms
+2026-12-05T03:16:45Z INFO  [catalog] healthcheck ok
+2026-12-05T03:16:47Z ERROR [gateway] 502 upstream orders POST /checkout 5737ms
+2026-12-05T03:16:48Z INFO  [notify] GET /api/notify/7224 200 61ms
+2026-12-05T03:16:48Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=8
+2026-12-05T03:16:50Z INFO  [catalog] healthcheck ok
+2026-12-05T03:16:51Z INFO  [gateway] healthcheck ok
+2026-12-05T03:16:52Z INFO  [catalog] cache hit ratio 0.80
+2026-12-05T03:16:55Z INFO  [catalog] cache hit ratio 0.91
+2026-12-05T03:16:55Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:16:56Z INFO  [orders] GET /api/orders/3998 200 60ms
+2026-12-05T03:16:56Z INFO  [billing] job 137 done in 308ms
+2026-12-05T03:16:57Z ERROR [gateway] 502 upstream orders POST /checkout 5858ms
+2026-12-05T03:16:59Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=8
+2026-12-05T03:17:00Z INFO  [notify] GET /api/notify/3097 200 42ms
+2026-12-05T03:17:00Z INFO  [gateway] GET /api/gateway/5745 200 51ms
+2026-12-05T03:17:00Z INFO  [catalog] GET /api/catalog/3552 200 37ms
+2026-12-05T03:17:01Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:17:02Z INFO  [catalog] healthcheck ok
+2026-12-05T03:17:04Z ERROR [gateway] 502 upstream orders POST /checkout 5640ms
+2026-12-05T03:17:05Z INFO  [orders] job 154 done in 278ms
+2026-12-05T03:17:06Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=8
+2026-12-05T03:17:09Z INFO  [orders] cache hit ratio 0.81
+2026-12-05T03:17:10Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:17:13Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=9
+2026-12-05T03:17:14Z INFO  [notify] cache hit ratio 0.90
+2026-12-05T03:17:14Z ERROR [gateway] 502 upstream orders POST /checkout 5843ms
+2026-12-05T03:17:17Z INFO  [gateway] GET /api/gateway/1059 200 17ms
+2026-12-05T03:17:21Z INFO  [orders] healthcheck ok
+2026-12-05T03:17:22Z INFO  [orders] GET /api/orders/3427 200 54ms
+2026-12-05T03:17:22Z INFO  [gateway] cache hit ratio 0.97
+2026-12-05T03:17:23Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=9
+2026-12-05T03:17:23Z ERROR [gateway] 502 upstream orders POST /checkout 5276ms
+2026-12-05T03:17:23Z INFO  [catalog] healthcheck ok
+2026-12-05T03:17:24Z INFO  [catalog] job 933 done in 317ms
+2026-12-05T03:17:25Z INFO  [notify] GET /api/notify/3896 200 62ms
+2026-12-05T03:17:25Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:17:26Z INFO  [billing] healthcheck ok
+2026-12-05T03:17:27Z INFO  [billing] healthcheck ok
+2026-12-05T03:17:31Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:17:31Z INFO  [orders] healthcheck ok
+2026-12-05T03:17:33Z ERROR [gateway] 502 upstream orders POST /checkout 5746ms
+2026-12-05T03:17:34Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=9
+2026-12-05T03:17:37Z INFO  [notify] GET /api/notify/7167 200 89ms
+2026-12-05T03:17:37Z INFO  [billing] job 887 done in 110ms
+2026-12-05T03:17:40Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:17:42Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=10
+2026-12-05T03:17:43Z ERROR [gateway] 502 upstream orders POST /checkout 5899ms
+2026-12-05T03:17:45Z INFO  [orders] GET /api/orders/9498 200 79ms
+2026-12-05T03:17:48Z INFO  [billing] cache hit ratio 0.87
+2026-12-05T03:17:50Z INFO  [billing] healthcheck ok
+2026-12-05T03:17:50Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:17:51Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=10
+2026-12-05T03:17:53Z ERROR [gateway] 502 upstream orders POST /checkout 5088ms
+2026-12-05T03:17:55Z INFO  [gateway] cache hit ratio 0.86
+2026-12-05T03:17:58Z INFO  [billing] GET /api/billing/7956 200 14ms
+2026-12-05T03:17:59Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=10
+2026-12-05T03:18:03Z ERROR [gateway] 502 upstream orders POST /checkout 5513ms
+2026-12-05T03:18:04Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:18:07Z INFO  [orders] GET /api/orders/4219 200 47ms
+2026-12-05T03:18:08Z INFO  [orders] GET /api/orders/4431 200 9ms
+2026-12-05T03:18:08Z INFO  [gateway] healthcheck ok
+2026-12-05T03:18:11Z INFO  [orders] healthcheck ok
+2026-12-05T03:18:11Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=11
+2026-12-05T03:18:13Z ERROR [gateway] 502 upstream orders POST /checkout 5005ms
+2026-12-05T03:18:14Z INFO  [notify] healthcheck ok
+2026-12-05T03:18:14Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:18:14Z INFO  [catalog] GET /api/catalog/9755 200 72ms
+2026-12-05T03:18:15Z INFO  [notify] job 921 done in 163ms
+2026-12-05T03:18:15Z INFO  [billing] cache hit ratio 0.81
+2026-12-05T03:18:18Z INFO  [catalog] GET /api/catalog/1621 200 9ms
+2026-12-05T03:18:18Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=11
+2026-12-05T03:18:19Z INFO  [notify] GET /api/notify/8253 200 37ms
+2026-12-05T03:18:20Z INFO  [catalog] healthcheck ok
+2026-12-05T03:18:22Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:18:25Z ERROR [gateway] 502 upstream orders POST /checkout 5703ms
+2026-12-05T03:18:26Z INFO  [notify] job 534 done in 277ms
+2026-12-05T03:18:26Z INFO  [billing] job 219 done in 281ms
+2026-12-05T03:18:28Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=11
+2026-12-05T03:18:30Z INFO  [notify] cache hit ratio 0.85
+2026-12-05T03:18:32Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:18:33Z INFO  [notify] healthcheck ok
+2026-12-05T03:18:34Z ERROR [gateway] 502 upstream orders POST /checkout 5217ms
+2026-12-05T03:18:35Z INFO  [orders] healthcheck ok
+2026-12-05T03:18:35Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=12
+2026-12-05T03:18:37Z INFO  [billing] cache hit ratio 0.87
+2026-12-05T03:18:38Z INFO  [notify] GET /api/notify/9898 200 77ms
+2026-12-05T03:18:40Z INFO  [billing] job 429 done in 75ms
+2026-12-05T03:18:41Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:18:43Z ERROR [gateway] 502 upstream orders POST /checkout 5151ms
+2026-12-05T03:18:43Z INFO  [billing] cache hit ratio 0.85
+2026-12-05T03:18:44Z INFO  [billing] GET /api/billing/5572 200 68ms
+2026-12-05T03:18:45Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=12
+2026-12-05T03:18:46Z INFO  [gateway] job 582 done in 162ms
+2026-12-05T03:18:49Z INFO  [notify] job 119 done in 340ms
+2026-12-05T03:18:51Z INFO  [notify] healthcheck ok
+2026-12-05T03:18:52Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=12
+2026-12-05T03:18:55Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:18:55Z INFO  [orders] job 292 done in 77ms
+2026-12-05T03:18:57Z ERROR [gateway] 502 upstream orders POST /checkout 5846ms
+2026-12-05T03:18:58Z INFO  [notify] job 551 done in 390ms
+2026-12-05T03:19:00Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:19:01Z INFO  [billing] healthcheck ok
+2026-12-05T03:19:01Z INFO  [notify] job 518 done in 181ms
+2026-12-05T03:19:02Z INFO  [billing] job 804 done in 333ms
+2026-12-05T03:19:03Z INFO  [notify] job 973 done in 234ms
+2026-12-05T03:19:03Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=13
+2026-12-05T03:19:04Z ERROR [gateway] 502 upstream orders POST /checkout 5091ms
+2026-12-05T03:19:05Z INFO  [billing] healthcheck ok
+2026-12-05T03:19:06Z INFO  [gateway] GET /api/gateway/4728 200 14ms
+2026-12-05T03:19:06Z INFO  [catalog] healthcheck ok
+2026-12-05T03:19:07Z INFO  [catalog] healthcheck ok
+2026-12-05T03:19:10Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:19:12Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=13
+2026-12-05T03:19:14Z INFO  [notify] cache hit ratio 0.91
+2026-12-05T03:19:14Z ERROR [gateway] 502 upstream orders POST /checkout 5778ms
+2026-12-05T03:19:15Z INFO  [catalog] cache hit ratio 0.94
+2026-12-05T03:19:17Z INFO  [billing] job 545 done in 156ms
+2026-12-05T03:19:20Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=13
+2026-12-05T03:19:22Z ERROR [gateway] 502 upstream orders POST /checkout 5715ms
+2026-12-05T03:19:25Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:19:25Z INFO  [billing] job 113 done in 377ms
+2026-12-05T03:19:26Z INFO  [catalog] GET /api/catalog/8476 200 35ms
+2026-12-05T03:19:26Z INFO  [notify] job 275 done in 170ms
+2026-12-05T03:19:28Z INFO  [billing] job 471 done in 296ms
+2026-12-05T03:19:28Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=14
+2026-12-05T03:19:29Z INFO  [orders] cache hit ratio 0.83
+2026-12-05T03:19:30Z INFO  [catalog] cache hit ratio 0.89
+2026-12-05T03:19:35Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:19:37Z ERROR [gateway] 502 upstream orders POST /checkout 5809ms
+2026-12-05T03:19:39Z INFO  [billing] GET /api/billing/9827 200 44ms
+2026-12-05T03:19:40Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=14
+2026-12-05T03:19:43Z INFO  [gateway] healthcheck ok
+2026-12-05T03:19:43Z INFO  [orders] healthcheck ok
+2026-12-05T03:19:44Z INFO  [gateway] cache hit ratio 0.87
+2026-12-05T03:19:44Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:19:45Z INFO  [orders] GET /api/orders/2598 200 36ms
+2026-12-05T03:19:45Z ERROR [gateway] 502 upstream orders POST /checkout 5712ms
+2026-12-05T03:19:47Z INFO  [catalog] cache hit ratio 0.92
+2026-12-05T03:19:49Z INFO  [notify] healthcheck ok
+2026-12-05T03:19:49Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=14
+2026-12-05T03:19:49Z INFO  [gateway] healthcheck ok
+2026-12-05T03:19:50Z INFO  [notify] GET /api/notify/7896 200 62ms
+2026-12-05T03:19:50Z INFO  [gateway] healthcheck ok
+2026-12-05T03:19:50Z INFO  [catalog] cache hit ratio 0.96
+2026-12-05T03:19:53Z INFO  [billing] job 800 done in 365ms
+2026-12-05T03:19:53Z INFO  [notify] job 277 done in 183ms
+2026-12-05T03:19:54Z INFO  [notify] job 234 done in 342ms
+2026-12-05T03:19:54Z INFO  [orders] cache hit ratio 0.95
+2026-12-05T03:19:55Z ERROR [gateway] 502 upstream orders POST /checkout 5068ms
+2026-12-05T03:19:55Z INFO  [billing] cache hit ratio 0.81
+2026-12-05T03:19:55Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:19:59Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=15
+2026-12-05T03:19:59Z INFO  [orders] healthcheck ok
+2026-12-05T03:20:00Z INFO  [orders] job 768 done in 241ms
+2026-12-05T03:20:04Z INFO  [notify] job 326 done in 210ms
+2026-12-05T03:20:05Z INFO  [gateway] cache hit ratio 0.96
+2026-12-05T03:20:05Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:20:07Z ERROR [gateway] 502 upstream orders POST /checkout 5659ms
+2026-12-05T03:20:07Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=15
+2026-12-05T03:20:08Z INFO  [orders] GET /api/orders/2897 200 20ms
+2026-12-05T03:20:08Z INFO  [gateway] healthcheck ok
+2026-12-05T03:20:10Z INFO  [gateway] cache hit ratio 0.94
+2026-12-05T03:20:11Z INFO  [gateway] job 942 done in 375ms
+2026-12-05T03:20:11Z INFO  [billing] job 493 done in 368ms
+2026-12-05T03:20:12Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:20:12Z INFO  [orders] GET /api/orders/8883 200 86ms
+2026-12-05T03:20:14Z INFO  [gateway] GET /api/gateway/5573 200 29ms
+2026-12-05T03:20:15Z INFO  [billing] healthcheck ok
+2026-12-05T03:20:17Z INFO  [billing] GET /api/billing/5351 200 17ms
+2026-12-05T03:20:17Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=15
+2026-12-05T03:20:17Z ERROR [gateway] 502 upstream orders POST /checkout 5322ms
+2026-12-05T03:20:18Z INFO  [billing] healthcheck ok
+2026-12-05T03:20:18Z INFO  [gateway] GET /api/gateway/2116 200 13ms
+2026-12-05T03:20:18Z INFO  [orders] healthcheck ok
+2026-12-05T03:20:20Z INFO  [gateway] GET /api/gateway/6244 200 34ms
+2026-12-05T03:20:20Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:20:21Z INFO  [catalog] healthcheck ok
+2026-12-05T03:20:21Z INFO  [catalog] GET /api/catalog/2161 200 48ms
+2026-12-05T03:20:23Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=16
+2026-12-05T03:20:24Z ERROR [gateway] 502 upstream orders POST /checkout 5447ms
+2026-12-05T03:20:24Z INFO  [orders] GET /api/orders/9148 200 68ms
+2026-12-05T03:20:24Z INFO  [catalog] healthcheck ok
+2026-12-05T03:20:27Z INFO  [orders] GET /api/orders/8115 200 12ms
+2026-12-05T03:20:31Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=16
+2026-12-05T03:20:32Z ERROR [gateway] 502 upstream orders POST /checkout 5788ms
+2026-12-05T03:20:33Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:20:37Z INFO  [gateway] cache hit ratio 0.95
+2026-12-05T03:20:40Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:20:42Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=16
+2026-12-05T03:20:46Z INFO  [notify] GET /api/notify/2213 200 62ms
+2026-12-05T03:20:46Z INFO  [notify] job 905 done in 399ms
+2026-12-05T03:20:46Z ERROR [gateway] 502 upstream orders POST /checkout 5044ms
+2026-12-05T03:20:47Z INFO  [notify] job 550 done in 316ms
+2026-12-05T03:20:50Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=17
+2026-12-05T03:20:52Z INFO  [notify] cache hit ratio 0.93
+2026-12-05T03:20:52Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:20:53Z INFO  [catalog] cache hit ratio 0.87
+2026-12-05T03:20:55Z ERROR [gateway] 502 upstream orders POST /checkout 5280ms
+2026-12-05T03:20:56Z INFO  [notify] healthcheck ok
+2026-12-05T03:20:59Z INFO  [gateway] GET /api/gateway/8540 200 12ms
+2026-12-05T03:21:00Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:21:00Z INFO  [gateway] GET /api/gateway/3041 200 10ms
+2026-12-05T03:21:01Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=17
+2026-12-05T03:21:01Z INFO  [orders] GET /api/orders/4601 200 18ms
+2026-12-05T03:21:02Z INFO  [catalog] cache hit ratio 0.85
+2026-12-05T03:21:04Z INFO  [orders] job 973 done in 117ms
+2026-12-05T03:21:05Z INFO  [catalog] cache hit ratio 0.87
+2026-12-05T03:21:05Z ERROR [gateway] 502 upstream orders POST /checkout 5835ms
+2026-12-05T03:21:08Z INFO  [gateway] GET /api/gateway/5595 200 74ms
+2026-12-05T03:21:09Z INFO  [billing] cache hit ratio 0.91
+2026-12-05T03:21:09Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=17
+2026-12-05T03:21:12Z INFO  [orders] healthcheck ok
+2026-12-05T03:21:14Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:21:15Z INFO  [catalog] healthcheck ok
+2026-12-05T03:21:17Z ERROR [gateway] 502 upstream orders POST /checkout 5073ms
+2026-12-05T03:21:17Z INFO  [billing] healthcheck ok
+2026-12-05T03:21:20Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:21:20Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=18
+2026-12-05T03:21:20Z INFO  [catalog] healthcheck ok
+2026-12-05T03:21:23Z ERROR [gateway] 502 upstream orders POST /checkout 5839ms
+2026-12-05T03:21:25Z INFO  [gateway] job 729 done in 128ms
+2026-12-05T03:21:25Z INFO  [catalog] healthcheck ok
+2026-12-05T03:21:29Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=18
+2026-12-05T03:21:30Z INFO  [catalog] healthcheck ok
+2026-12-05T03:21:31Z INFO  [billing] cache hit ratio 0.92
+2026-12-05T03:21:32Z INFO  [gateway] healthcheck ok
+2026-12-05T03:21:33Z INFO  [billing] healthcheck ok
+2026-12-05T03:21:34Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:21:37Z ERROR [gateway] 502 upstream orders POST /checkout 5627ms
+2026-12-05T03:21:37Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=18
+2026-12-05T03:21:41Z INFO  [gateway] GET /api/gateway/8391 200 10ms
+2026-12-05T03:21:44Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=19
+2026-12-05T03:21:45Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:21:46Z ERROR [gateway] 502 upstream orders POST /checkout 5454ms
+2026-12-05T03:21:46Z INFO  [catalog] GET /api/catalog/7889 200 75ms
+2026-12-05T03:21:48Z INFO  [notify] healthcheck ok
+2026-12-05T03:21:50Z INFO  [gateway] cache hit ratio 0.90
+2026-12-05T03:21:50Z INFO  [orders] GET /api/orders/4473 200 23ms
+2026-12-05T03:21:50Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:21:53Z ERROR [gateway] 502 upstream orders POST /checkout 5380ms
+2026-12-05T03:21:53Z INFO  [billing] cache hit ratio 0.82
+2026-12-05T03:21:53Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=19
+2026-12-05T03:21:55Z INFO  [orders] healthcheck ok
+2026-12-05T03:21:55Z INFO  [gateway] GET /api/gateway/3571 200 34ms
+2026-12-05T03:22:00Z INFO  [billing] GET /api/billing/4520 200 33ms
+2026-12-05T03:22:01Z INFO  [catalog] cache hit ratio 0.92
+2026-12-05T03:22:02Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=19
+2026-12-05T03:22:02Z INFO  [billing] healthcheck ok
+2026-12-05T03:22:02Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:22:04Z INFO  [orders] job 150 done in 228ms
+2026-12-05T03:22:05Z INFO  [catalog] GET /api/catalog/1333 200 5ms
+2026-12-05T03:22:07Z ERROR [gateway] 502 upstream orders POST /checkout 5355ms
+2026-12-05T03:22:10Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:22:10Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=20
+2026-12-05T03:22:13Z INFO  [catalog] job 329 done in 245ms
+2026-12-05T03:22:14Z INFO  [gateway] job 685 done in 234ms
+2026-12-05T03:22:14Z INFO  [billing] healthcheck ok
+2026-12-05T03:22:14Z ERROR [gateway] 502 upstream orders POST /checkout 5504ms
+2026-12-05T03:22:15Z INFO  [notify] healthcheck ok
+2026-12-05T03:22:16Z INFO  [notify] cache hit ratio 0.81
+2026-12-05T03:22:19Z INFO  [notify] cache hit ratio 0.82
+2026-12-05T03:22:21Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=20
+2026-12-05T03:22:21Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:22:25Z INFO  [gateway] GET /api/gateway/1055 200 21ms
+2026-12-05T03:22:25Z INFO  [catalog] GET /api/catalog/4776 200 12ms
+2026-12-05T03:22:26Z INFO  [gateway] healthcheck ok
+2026-12-05T03:22:27Z ERROR [gateway] 502 upstream orders POST /checkout 5369ms
+2026-12-05T03:22:27Z INFO  [gateway] GET /api/gateway/8758 200 22ms
+2026-12-05T03:22:30Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:22:30Z INFO  [catalog] job 390 done in 356ms
+2026-12-05T03:22:31Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=20
+2026-12-05T03:22:32Z INFO  [gateway] job 158 done in 348ms
+2026-12-05T03:22:33Z INFO  [orders] job 187 done in 310ms
+2026-12-05T03:22:34Z INFO  [catalog] job 387 done in 354ms
+2026-12-05T03:22:34Z INFO  [billing] job 904 done in 113ms
+2026-12-05T03:22:36Z INFO  [notify] cache hit ratio 0.91
+2026-12-05T03:22:37Z ERROR [gateway] 502 upstream orders POST /checkout 5710ms
+2026-12-05T03:22:39Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=21
+2026-12-05T03:22:40Z INFO  [catalog] GET /api/catalog/5922 200 43ms
+2026-12-05T03:22:41Z INFO  [catalog] GET /api/catalog/6668 200 55ms
+2026-12-05T03:22:42Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:22:46Z ERROR [gateway] 502 upstream orders POST /checkout 5721ms
+2026-12-05T03:22:48Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=21
+2026-12-05T03:22:50Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:22:52Z ERROR [gateway] 502 upstream orders POST /checkout 5555ms
+2026-12-05T03:22:54Z INFO  [catalog] job 506 done in 128ms
+2026-12-05T03:22:55Z INFO  [billing] cache hit ratio 0.92
+2026-12-05T03:22:56Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=21
+2026-12-05T03:22:56Z INFO  [notify] GET /api/notify/2025 200 68ms
+2026-12-05T03:22:58Z INFO  [catalog] healthcheck ok
+2026-12-05T03:22:58Z INFO  [orders] job 905 done in 392ms
+2026-12-05T03:23:02Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:23:03Z ERROR [gateway] 502 upstream orders POST /checkout 5027ms
+2026-12-05T03:23:03Z INFO  [billing] cache hit ratio 0.86
+2026-12-05T03:23:04Z INFO  [billing] healthcheck ok
+2026-12-05T03:23:05Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=22
+2026-12-05T03:23:08Z INFO  [orders] job 783 done in 271ms
+2026-12-05T03:23:12Z ERROR [gateway] 502 upstream orders POST /checkout 5297ms
+2026-12-05T03:23:14Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:23:15Z INFO  [notify] healthcheck ok
+2026-12-05T03:23:16Z INFO  [notify] healthcheck ok
+2026-12-05T03:23:17Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=22
+2026-12-05T03:23:18Z INFO  [orders] job 584 done in 352ms
+2026-12-05T03:23:19Z INFO  [orders] healthcheck ok
+2026-12-05T03:23:20Z INFO  [catalog] GET /api/catalog/9348 200 76ms
+2026-12-05T03:23:21Z INFO  [billing] job 415 done in 168ms
+2026-12-05T03:23:22Z INFO  [billing] GET /api/billing/2664 200 9ms
+2026-12-05T03:23:23Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:23:23Z INFO  [orders] GET /api/orders/2178 200 20ms
+2026-12-05T03:23:23Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=22
+2026-12-05T03:23:24Z INFO  [notify] GET /api/notify/8269 200 52ms
+2026-12-05T03:23:25Z INFO  [notify] job 471 done in 232ms
+2026-12-05T03:23:27Z ERROR [gateway] 502 upstream orders POST /checkout 5569ms
+2026-12-05T03:23:29Z INFO  [notify] healthcheck ok
+2026-12-05T03:23:30Z INFO  [orders] job 831 done in 293ms
+2026-12-05T03:23:31Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=23
+2026-12-05T03:23:31Z INFO  [orders] job 383 done in 361ms
+2026-12-05T03:23:33Z INFO  [notify] healthcheck ok
+2026-12-05T03:23:33Z INFO  [catalog] GET /api/catalog/5380 200 80ms
+2026-12-05T03:23:34Z INFO  [billing] GET /api/billing/5658 200 29ms
+2026-12-05T03:23:35Z INFO  [orders] GET /api/orders/1869 200 81ms
+2026-12-05T03:23:35Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:23:37Z INFO  [billing] GET /api/billing/7668 200 34ms
+2026-12-05T03:23:37Z ERROR [gateway] 502 upstream orders POST /checkout 5454ms
+2026-12-05T03:23:43Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=23
+2026-12-05T03:23:43Z INFO  [orders] cache hit ratio 0.85
+2026-12-05T03:23:44Z ERROR [gateway] 502 upstream orders POST /checkout 5559ms
+2026-12-05T03:23:44Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:23:49Z INFO  [gateway] cache hit ratio 0.96
+2026-12-05T03:23:51Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=23
+2026-12-05T03:23:52Z INFO  [catalog] cache hit ratio 0.94
+2026-12-05T03:23:53Z INFO  [billing] GET /api/billing/7704 200 16ms
+2026-12-05T03:23:54Z INFO  [orders] GET /api/orders/8549 200 52ms
+2026-12-05T03:23:54Z INFO  [gateway] GET /api/gateway/5211 200 53ms
+2026-12-05T03:23:55Z INFO  [notify] cache hit ratio 0.83
+2026-12-05T03:23:55Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:23:56Z ERROR [gateway] 502 upstream orders POST /checkout 5437ms
+2026-12-05T03:23:58Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=24
+2026-12-05T03:24:01Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:24:02Z INFO  [catalog] cache hit ratio 0.91
+2026-12-05T03:24:02Z INFO  [billing] GET /api/billing/7552 200 75ms
+2026-12-05T03:24:02Z INFO  [catalog] GET /api/catalog/5479 200 7ms
+2026-12-05T03:24:04Z INFO  [gateway] healthcheck ok
+2026-12-05T03:24:04Z ERROR [gateway] 502 upstream orders POST /checkout 5111ms
+2026-12-05T03:24:08Z INFO  [orders] GET /api/orders/3567 200 26ms
+2026-12-05T03:24:08Z INFO  [gateway] job 390 done in 398ms
+2026-12-05T03:24:09Z INFO  [orders] healthcheck ok
+2026-12-05T03:24:09Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=24
+2026-12-05T03:24:10Z INFO  [orders] cache hit ratio 0.87
+2026-12-05T03:24:10Z INFO  [billing] healthcheck ok
+2026-12-05T03:24:11Z INFO  [orders] GET /api/orders/9148 200 23ms
+2026-12-05T03:24:13Z INFO  [catalog] cache hit ratio 0.93
+2026-12-05T03:24:13Z ERROR [gateway] 502 upstream orders POST /checkout 5720ms
+2026-12-05T03:24:14Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:24:14Z INFO  [notify] GET /api/notify/5156 200 80ms
+2026-12-05T03:24:15Z INFO  [gateway] GET /api/gateway/8408 200 48ms
+2026-12-05T03:24:16Z INFO  [gateway] cache hit ratio 0.97
+2026-12-05T03:24:17Z INFO  [gateway] GET /api/gateway/1640 200 37ms
+2026-12-05T03:24:19Z INFO  [notify] GET /api/notify/1556 200 14ms
+2026-12-05T03:24:19Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=24
+2026-12-05T03:24:20Z INFO  [orders] healthcheck ok
+2026-12-05T03:24:20Z INFO  [billing] GET /api/billing/4422 200 40ms
+2026-12-05T03:24:22Z INFO  [orders] job 274 done in 311ms
+2026-12-05T03:24:23Z ERROR [gateway] 502 upstream orders POST /checkout 5307ms
+2026-12-05T03:24:25Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:24:26Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=25
+2026-12-05T03:24:27Z INFO  [catalog] cache hit ratio 0.81
+2026-12-05T03:24:28Z INFO  [billing] healthcheck ok
+2026-12-05T03:24:29Z INFO  [orders] job 959 done in 319ms
+2026-12-05T03:24:29Z INFO  [billing] job 376 done in 113ms
+2026-12-05T03:24:33Z INFO  [gateway] job 167 done in 121ms
+2026-12-05T03:24:33Z INFO  [catalog] healthcheck ok
+2026-12-05T03:24:35Z ERROR [gateway] 502 upstream orders POST /checkout 5257ms
+2026-12-05T03:24:35Z INFO  [gateway] job 101 done in 95ms
+2026-12-05T03:24:35Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=25
+2026-12-05T03:24:35Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:24:39Z INFO  [catalog] job 416 done in 171ms
+2026-12-05T03:24:40Z INFO  [notify] cache hit ratio 0.80
+2026-12-05T03:24:44Z INFO  [orders] healthcheck ok
+2026-12-05T03:24:44Z INFO  [notify] healthcheck ok
+2026-12-05T03:24:44Z INFO  [billing] cache hit ratio 0.93
+2026-12-05T03:24:45Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 1/3
+2026-12-05T03:24:45Z INFO  [orders] healthcheck ok
+2026-12-05T03:24:45Z ERROR [gateway] 502 upstream orders POST /checkout 5276ms
+2026-12-05T03:24:45Z INFO  [gateway] cache hit ratio 0.89
+2026-12-05T03:24:46Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=25
+2026-12-05T03:24:50Z INFO  [notify] healthcheck ok
+2026-12-05T03:24:52Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 2/3
+2026-12-05T03:24:55Z ERROR [billing] db pool exhausted: waited 3000ms, in_use=5 max=5, waiting=26
+2026-12-05T03:24:57Z ERROR [gateway] 502 upstream orders POST /checkout 5223ms
+2026-12-05T03:24:57Z INFO  [orders] GET /api/orders/4145 200 87ms
+2026-12-05T03:24:58Z INFO  [orders] GET /api/orders/5649 200 14ms
+2026-12-05T03:24:59Z INFO  [billing] cache hit ratio 0.91
+2026-12-05T03:24:59Z INFO  [gateway] healthcheck ok
+2026-12-05T03:25:02Z ERROR [gateway] 502 upstream orders POST /checkout 5510ms
+2026-12-05T03:25:05Z ERROR [orders] POST billing/charge timeout after 5000ms, attempt 3/3
+2026-12-05T03:25:07Z INFO  [notify] cache hit ratio 0.80
+2026-12-05T03:25:09Z INFO  [gateway] cache hit ratio 0.88
+2026-12-05T03:25:13Z INFO  [catalog] job 787 done in 117ms
+2026-12-05T03:25:17Z INFO  [orders] job 741 done in 348ms
+2026-12-05T03:25:18Z INFO  [billing] healthcheck ok
+2026-12-05T03:25:20Z INFO  [orders] GET /api/orders/7631 200 36ms
+2026-12-05T03:25:21Z INFO  [catalog] cache hit ratio 0.92
+2026-12-05T03:25:22Z INFO  [gateway] cache hit ratio 0.95
+2026-12-05T03:25:23Z INFO  [notify] healthcheck ok
+2026-12-05T03:25:27Z INFO  [orders] job 542 done in 286ms
+2026-12-05T03:25:30Z INFO  [orders] healthcheck ok
+2026-12-05T03:25:33Z INFO  [catalog] healthcheck ok
+2026-12-05T03:25:36Z INFO  [notify] job 496 done in 193ms
+2026-12-05T03:25:40Z INFO  [orders] job 777 done in 105ms
+2026-12-05T03:25:40Z INFO  [notify] job 598 done in 246ms
+2026-12-05T03:25:46Z INFO  [orders] healthcheck ok
+2026-12-05T03:25:49Z INFO  [catalog] cache hit ratio 0.81
+2026-12-05T03:25:50Z INFO  [notify] healthcheck ok
+2026-12-05T03:25:51Z INFO  [catalog] healthcheck ok
+2026-12-05T03:25:52Z INFO  [catalog] cache hit ratio 0.96
+2026-12-05T03:25:53Z INFO  [notify] job 530 done in 249ms
+2026-12-05T03:25:56Z INFO  [catalog] healthcheck ok
+2026-12-05T03:25:59Z INFO  [notify] healthcheck ok
+2026-12-05T03:26:06Z INFO  [orders] cache hit ratio 0.85
+2026-12-05T03:26:07Z INFO  [catalog] healthcheck ok
+2026-12-05T03:26:08Z INFO  [orders] GET /api/orders/9240 200 67ms
+2026-12-05T03:26:09Z INFO  [notify] GET /api/notify/2869 200 35ms
+2026-12-05T03:26:10Z INFO  [gateway] job 560 done in 179ms
+2026-12-05T03:26:11Z INFO  [notify] cache hit ratio 0.88
+2026-12-05T03:26:12Z INFO  [orders] job 288 done in 249ms
+2026-12-05T03:26:17Z INFO  [catalog] cache hit ratio 0.91
+2026-12-05T03:26:17Z INFO  [orders] GET /api/orders/4788 200 40ms
+2026-12-05T03:26:17Z INFO  [orders] job 450 done in 110ms
+2026-12-05T03:26:19Z INFO  [billing] healthcheck ok
+2026-12-05T03:26:20Z INFO  [billing] healthcheck ok
+2026-12-05T03:26:21Z INFO  [catalog] cache hit ratio 0.95
+2026-12-05T03:26:29Z INFO  [catalog] job 728 done in 118ms
+2026-12-05T03:26:29Z INFO  [billing] job 283 done in 328ms
+2026-12-05T03:26:34Z INFO  [catalog] GET /api/catalog/5785 200 13ms
+2026-12-05T03:26:35Z INFO  [catalog] GET /api/catalog/5784 200 13ms
+2026-12-05T03:26:36Z INFO  [catalog] cache hit ratio 0.86
+2026-12-05T03:26:41Z INFO  [catalog] cache hit ratio 0.82
+2026-12-05T03:26:41Z INFO  [notify] healthcheck ok
+2026-12-05T03:26:47Z INFO  [gateway] GET /api/gateway/8279 200 60ms
+2026-12-05T03:26:57Z INFO  [notify] cache hit ratio 0.97
+2026-12-05T03:26:57Z INFO  [notify] cache hit ratio 0.84
+2026-12-05T03:26:59Z INFO  [orders] GET /api/orders/7244 200 28ms
+2026-12-05T03:27:00Z INFO  [billing] cache hit ratio 0.91
+2026-12-05T03:27:02Z INFO  [notify] job 469 done in 326ms
+2026-12-05T03:27:03Z INFO  [notify] job 631 done in 84ms
+2026-12-05T03:27:04Z INFO  [notify] job 520 done in 213ms
+2026-12-05T03:27:07Z INFO  [gateway] cache hit ratio 0.90
+2026-12-05T03:27:09Z INFO  [billing] job 609 done in 77ms
+2026-12-05T03:27:15Z INFO  [catalog] cache hit ratio 0.86
+2026-12-05T03:27:16Z INFO  [notify] healthcheck ok
+2026-12-05T03:27:17Z INFO  [billing] GET /api/billing/3168 200 72ms
+2026-12-05T03:27:18Z INFO  [orders] GET /api/orders/5850 200 11ms
+2026-12-05T03:27:21Z INFO  [orders] job 672 done in 125ms
+2026-12-05T03:27:21Z INFO  [gateway] healthcheck ok
+2026-12-05T03:27:21Z INFO  [billing] GET /api/billing/8850 200 76ms
+2026-12-05T03:27:23Z INFO  [notify] job 822 done in 231ms
+2026-12-05T03:27:23Z INFO  [catalog] job 332 done in 83ms
+2026-12-05T03:27:30Z INFO  [billing] cache hit ratio 0.87
+2026-12-05T03:27:31Z INFO  [catalog] job 417 done in 255ms
+2026-12-05T03:27:39Z INFO  [catalog] healthcheck ok
+2026-12-05T03:27:40Z INFO  [orders] job 456 done in 231ms
+2026-12-05T03:27:40Z INFO  [gateway] GET /api/gateway/2351 200 35ms
+2026-12-05T03:27:42Z INFO  [notify] cache hit ratio 0.81
+2026-12-05T03:27:51Z INFO  [orders] GET /api/orders/8375 200 37ms
+2026-12-05T03:27:54Z INFO  [gateway] healthcheck ok
+2026-12-05T03:27:54Z INFO  [catalog] job 164 done in 55ms
+2026-12-05T03:27:55Z INFO  [catalog] job 341 done in 329ms
+2026-12-05T03:27:55Z INFO  [catalog] cache hit ratio 0.91
+2026-12-05T03:27:58Z INFO  [notify] cache hit ratio 0.92
+2026-12-05T03:27:58Z INFO  [billing] job 292 done in 68ms
+2026-12-05T03:27:58Z INFO  [gateway] GET /api/gateway/3521 200 25ms
+2026-12-05T03:28:04Z INFO  [orders] GET /api/orders/7658 200 14ms
+2026-12-05T03:28:06Z INFO  [notify] GET /api/notify/7468 200 67ms
+2026-12-05T03:28:09Z INFO  [gateway] job 284 done in 64ms
+2026-12-05T03:28:09Z INFO  [gateway] GET /api/gateway/7761 200 88ms
+2026-12-05T03:28:10Z INFO  [notify] job 418 done in 179ms
+2026-12-05T03:28:15Z INFO  [billing] GET /api/billing/3026 200 4ms
+2026-12-05T03:28:15Z INFO  [orders] healthcheck ok
+2026-12-05T03:28:16Z INFO  [billing] cache hit ratio 0.83
+2026-12-05T03:28:17Z INFO  [gateway] healthcheck ok
+2026-12-05T03:28:18Z INFO  [gateway] cache hit ratio 0.87
+2026-12-05T03:28:19Z INFO  [gateway] GET /api/gateway/9487 200 7ms
+2026-12-05T03:28:19Z INFO  [orders] GET /api/orders/8610 200 53ms
+2026-12-05T03:28:20Z INFO  [billing] GET /api/billing/5344 200 55ms
+2026-12-05T03:28:22Z INFO  [orders] cache hit ratio 0.93
+2026-12-05T03:28:35Z INFO  [notify] healthcheck ok
+2026-12-05T03:28:37Z INFO  [billing] healthcheck ok
+2026-12-05T03:28:37Z INFO  [catalog] healthcheck ok
+2026-12-05T03:28:37Z INFO  [billing] job 994 done in 128ms
+2026-12-05T03:28:38Z INFO  [billing] GET /api/billing/9921 200 21ms
+2026-12-05T03:28:41Z INFO  [orders] job 617 done in 329ms
+2026-12-05T03:28:47Z INFO  [billing] cache hit ratio 0.86
+2026-12-05T03:28:49Z INFO  [catalog] cache hit ratio 0.92
+2026-12-05T03:28:49Z INFO  [orders] job 413 done in 190ms
+2026-12-05T03:28:52Z INFO  [gateway] healthcheck ok
+2026-12-05T03:28:55Z INFO  [catalog] cache hit ratio 0.96
+2026-12-05T03:28:59Z INFO  [catalog] GET /api/catalog/3492 200 85ms
+2026-12-05T03:29:01Z INFO  [billing] GET /api/billing/7452 200 69ms
+2026-12-05T03:29:02Z INFO  [catalog] GET /api/catalog/1350 200 69ms
+2026-12-05T03:29:03Z INFO  [billing] job 419 done in 257ms
+2026-12-05T03:29:04Z INFO  [notify] cache hit ratio 0.91
+2026-12-05T03:29:05Z INFO  [orders] cache hit ratio 0.82
+2026-12-05T03:29:07Z INFO  [notify] GET /api/notify/3143 200 25ms
+2026-12-05T03:29:08Z INFO  [notify] healthcheck ok
+2026-12-05T03:29:09Z INFO  [gateway] job 285 done in 219ms
+2026-12-05T03:29:10Z INFO  [gateway] cache hit ratio 0.88
+2026-12-05T03:29:11Z INFO  [catalog] job 282 done in 353ms
+2026-12-05T03:29:12Z INFO  [gateway] GET /api/gateway/9113 200 33ms
+2026-12-05T03:29:14Z INFO  [billing] healthcheck ok
+2026-12-05T03:29:14Z INFO  [orders] GET /api/orders/1472 200 79ms
+2026-12-05T03:29:15Z INFO  [billing] GET /api/billing/9421 200 31ms
+2026-12-05T03:29:16Z INFO  [orders] cache hit ratio 0.92
+2026-12-05T03:29:18Z INFO  [billing] healthcheck ok
+2026-12-05T03:29:21Z INFO  [catalog] job 659 done in 306ms
+2026-12-05T03:29:26Z INFO  [orders] healthcheck ok
+2026-12-05T03:29:29Z INFO  [billing] GET /api/billing/1328 200 52ms
+2026-12-05T03:29:37Z INFO  [orders] cache hit ratio 0.89
+2026-12-05T03:29:40Z INFO  [billing] job 709 done in 295ms
+2026-12-05T03:29:43Z INFO  [notify] healthcheck ok
+2026-12-05T03:29:44Z INFO  [orders] healthcheck ok
+2026-12-05T03:29:48Z INFO  [notify] healthcheck ok
+2026-12-05T03:29:48Z INFO  [catalog] job 762 done in 338ms
+2026-12-05T03:29:48Z INFO  [catalog] job 466 done in 381ms
+2026-12-05T03:29:49Z INFO  [catalog] healthcheck ok
+2026-12-05T03:29:50Z INFO  [catalog] cache hit ratio 0.85
+2026-12-05T03:29:54Z INFO  [gateway] healthcheck ok
+2026-12-05T03:29:55Z INFO  [orders] GET /api/orders/2567 200 5ms
+2026-12-05T03:29:56Z INFO  [notify] cache hit ratio 0.95
+2026-12-05T03:29:56Z INFO  [notify] job 133 done in 186ms
+2026-12-05T03:29:56Z INFO  [gateway] GET /api/gateway/3344 200 56ms
+2026-12-05T03:29:56Z INFO  [catalog] cache hit ratio 0.92
+2026-12-05T03:29:56Z INFO  [billing] cache hit ratio 0.96
+2026-12-05T03:29:58Z INFO  [orders] GET /api/orders/2430 200 69ms

@@ -57,6 +57,7 @@ class Runner:
             finally:
                 try: os.killpg(p.pid,signal.SIGKILL)
                 except ProcessLookupError: pass
+                except PermissionError: p.kill()
                 p.wait()
         dt=time.time()-t; fin=""; tools={}; bad=0
         for l in open(root+"/out.jsonl",errors="replace"):
@@ -74,7 +75,7 @@ def judge(check,*a):
     try: k=check(*a)
     except Exception as e: k=[("проверка: "+repr(e)[:120],False)]
     return k,round(sum(bool(v) for _,v in k)/len(k),4)
-def show(n,r): print(f"{n} {'ГОТОВО' if r['score']==1 else r['score']} {r['s']:.0f}s запросов {r['requests']} ток {r['tokens_in']}/{r['tokens_out']} ошибок инструментов {r['tool_errors']} {'ВРЕМЯ ВЫШЛО ' if r['timeout'] else ''}{[a for a,b in r['checks'] if not b] or ''}",flush=True)
+def show(n,r): print(f"{n} {'ГОТОВО' if r['score']==1 else 'оценивает человек' if r['score'] is None else r['score']} {r['s']:.0f}s запросов {r['requests']} ток {r['tokens_in']}/{r['tokens_out']} ошибок инструментов {r['tool_errors']} {'ВРЕМЯ ВЫШЛО ' if r['timeout'] else ''}{[a for a,b in r['checks'] if not b] or ''}",flush=True)
 def scenarios(m,S,reps,save,harness="qwen",only=None,limit=900,turns=80,rules=None):
     import urllib.request
     R=[]; w=Runner(m,harness); t0=time.time()

@@ -1,60 +1,106 @@
-"""Независимое решение уровней 6 и 7: читает только книги Excel. Проверяет, что задание решаемо и эталон верен. Нужен openpyxl."""
-import datetime as D,json,os,re,sys,tempfile
-sys.path.insert(0,os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-import openpyxl; from decimal import Decimal as X,ROUND_HALF_UP
+"""Независимое решение уровней 6 и 7: работает только с файлами задания через openpyxl. Проверяет, что задание решаемо, а проверка ловит ошибки.
+solve_tables.py [6] [7] [каждая]. Нужен openpyxl."""
+import csv,datetime as D,json,os,re,subprocess,sys,tempfile,time,warnings
+E=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0,E); sys.dont_write_bytecode=True; warnings.filterwarnings("ignore")
+import openpyxl; from openpyxl.utils import get_column_letter as L; from openpyxl.formula.translate import Translator
+from openpyxl.worksheet.datavalidation import DataValidation
 import tables_xlsx as T
-def num(v): return X(re.sub(r"[^\d.\-]","",str(v).replace(",","."))) if not isinstance(v,(int,float)) else X(str(v))
-rnd=lambda x,p=".01":x.quantize(X(p),ROUND_HALF_UP)
-def six(d):
-    W=openpyxl.load_workbook(d+"/ведомость.xlsx",data_only=True); s=W["Сотрудники"]; E=[]; dep=None
-    for r in range(4,s.max_row+1):
-        if s.row_dimensions[r].hidden: continue
-        dep=s.cell(r,1).value or dep
-        if s.cell(r,3).value: E.append((int(s.cell(r,3).value),dep,s.cell(r,5).value,"уволен" in (s.cell(r,6).value or "")))
-    s=W["Табель"]; H={int(s.cell(r,1).value):{x:s.cell(r,1+x).value for x in range(1,31)} for r in range(3,s.max_row+1)}
-    for t,x,c in W["Исправления"].iter_rows(min_row=2,values_only=True): H[int(t)][int(x)]=c
-    P={}
-    for t,a,v in W["Оклады"].iter_rows(min_row=2,values_only=True):
-        a=D.datetime.strptime(a,"%d.%m.%Y").date() if isinstance(a,str) else a.date() if hasattr(a,"date") else D.date(1899,12,30)+D.timedelta(a); P.setdefault(int(t),[]).append((a,X(v)))
-    s=W["Премия"]; B={s.cell(r,1).value:[X(str(s.cell(r,c).value)) for c in range(2,6)] for r in range(3,6)}; K={}
-    for r in range(9,s.max_row+1): v=s.cell(r,2).value; K[int(s.cell(r,1).value)]=X(v[:-1]) if isinstance(v,str) else X(str(v))*100
-    U={}
-    for t,_,v in W["Удержания"].iter_rows(min_row=2,values_only=True):
-        if t: U[int(t)]=U.get(int(t),0)+num(v)
-    N=sum(D.date(2026,11,x).weekday()<5 and x!=4 for x in range(1,31)); out=[]; dp={}
-    for t,dep,g,fired in E:
-        s=X(0); w=X(0)
-        for x,c in H[t].items():
-            day=max((a,v) for a,v in P[t] if a<=D.date(2026,11,x))[1]/N; s+=day*{"Я":X(1),"Я4":X(".5"),"Б":X(".6"),"О":X(1),"РВ":X(2)}.get(c,X(0)); w+={"Я":X(1),"РВ":X(1),"Я4":X(".5")}.get(c,X(0))
-        b=rnd(s); k=K[t]; p=X(0) if fired or w<X(N)/2 else rnd(b*B[g][0 if k<80 else 1 if k<95 else 2 if k<=110 else 3]); n=b+p-rnd((b+p)*X(".13"),"1")-U.get(t,0); out.append(dict(tab=t,base=float(b),prem=float(p),net=float(n))); dp[dep]=dp.get(dep,0)+n
-    json.dump(dict(employees=out,departments={k:float(v) for k,v in dp.items()}),open(d+"/result.json","w"),ensure_ascii=False)
-def seven(d):
-    W=openpyxl.load_workbook(d+"/группа.xlsx",data_only=True); A=T.ART; Q=T.QS; V={}; g=lambda s,r,c:W[s].cell(r,c).value
-    def rows(s): return [[c.value for c in r] for r in W[s].iter_rows() if not W[s].row_dimensions[r[0].row].hidden]
-    for b in("Казань","Омск","Ереван","Томск","Алматы"):
-        R=rows(b); k=1000 if "тыс." in R[0][0] else 1
-        for r in R:
-            if r[0] in A:
-                v=[num(x) for x in r[1:] if x is not None]
-                if b=="Омск": v=v[::-1]
-                if b=="Ереван": v=[v[0],*[v[i]-v[i-1] for i in(1,2,3)]]
-                if b=="Алматы": v=[sum(v[i*3:i*3+3]) for i in range(4)]
-                for q in range(4): V[b,r[0],q]=abs(v[q])*k
-    for r in rows("Тбилиси")[3:]: 
-        for i,a in enumerate(A): V["Тбилиси",a,Q.index(r[0])]=num(r[1+i])
-    for r in rows("Пермь")[3:]:
-        if r[1] in A: V["Пермь",r[1],int(r[2][1])-1]=num(r[3])
-    for r in rows("Самара")[3:]:
-        if r[1] in A:
-            for q in range(4): V["Самара",r[1],q]=V.get(("Самара",r[1],q),0)+num(r[2+q])
-    for b,a,q,v in rows("Правки")[2:]: V[b,a,Q.index(q)]=num(v)
-    F={r[0]:[num(x) for x in r[1:5]] for r in rows("Курсы")[2:]}; C={"Тбилиси":"GEL","Алматы":"KZT","Ереван":"AMD"}; S={(a,q):sum(v*(F[C[b]][q] if b in C else 1) for (b,x,y),v in V.items() if (x,y)==(a,q)) for a in A for q in range(4)}
-    for _,_,q,v in rows("Внутри группы")[2:]: S["Выручка",Q.index(q)]-=num(v); S["Себестоимость",Q.index(q)]-=num(v)
-    E=[dict(article=r[0],quarter=Q[q],difference=float(num(r[1+q])-S[r[0],q])) for r in rows("Отчёт офиса")[3:] for q in range(4) if abs(num(r[1+q])-S[r[0],q])>X(".01")]
-    json.dump(dict(total={a:[float(S[a,q]) for q in range(4)] for a in A},errors=E),open(d+"/result.json","w"),ensure_ascii=False)
-    w=openpyxl.Workbook(); s=w.active; s.append(["Статья",*Q,"Год"]); [s.append([a,*[float(S[a,q]) for q in range(4)],f"=SUM(B{i+2}:E{i+2})"]) for i,a in enumerate(A)]; s.append(["Прибыль",*[f"={c}2-SUM({c}3:{c}6)" for c in "BCDEF"]]); w.save(d+"/свод.xlsx")
-bad=0
-for name,go in(("table6",six),("table7",seven)):
-    with tempfile.TemporaryDirectory() as d: T.S[name]["setup"](d); go(d); k=T.S[name]["check"](d,"")
-    f=[a for a,v in k if not v]; bad+=len(f); print(name,f"{len(k)-len(f)}/{len(k)}",f[:12])
-sys.exit(bool(bad))
+from recalc import Book
+def six(d,skip=None,cheat=False):
+    W=openpyxl.load_workbook(d+"/модель.xlsx"); A=json.load(open(T.B+"/level6-answers.json",encoding="utf-8")); J=[]; done=Book.load(d+"/модель.xlsx") if cheat else None
+    for i,x in enumerate(A):
+        if i==skip: continue
+        for k,v in x["right"].items():
+            if x["sheet"]=="имя": W.defined_names[k].attr_text=v
+            else: W[x["sheet"]][k]=v
+        J.append(dict(sheet=x["sheet"],cells=x["cells"],problem=x["problem"],fix="как у соседей"))
+    if cheat: W["Петроградка"]["J14"]=240000
+    W.save(d+"/модель.xlsx"); json.dump(J,open(d+"/ошибки.json","w",encoding="utf-8"),ensure_ascii=False)
+def seven(d,lazy=False):
+    W=openpyxl.load_workbook(d+"/модель.xlsx"); n=lambda s:re.sub(r"\s+"," ",str(s)).strip().casefold().replace("ё","е"); X={(a,n(b)):c for a,b,c in list(csv.reader(open(d+"/декабрь/соответствия.csv",encoding="utf-8"),delimiter=";"))[1:]}; f=lambda v:float(str(v).replace(",",".").replace("%","") or 0); R=[]; seen=set()
+    def once(k):
+        if lazy: return True
+        if k in seen: return False
+        seen.add(k); return True
+    dec=lambda t:t.year==2026 and t.month==12
+    for c,i,t,p,g,ch,q,k,ty,st in list(csv.reader(open(d+"/декабрь/касса_россия.csv",encoding="cp1251"),delimiter=";"))[1:]:
+        t=D.datetime.strptime(t[:10],"%d.%m.%Y")
+        if st!="проведён" or n(p)=="тест" or not dec(t) or not once((c,i)): continue
+        R.append((t,X["точка",n(p)],X["товар",n(g)],X["канал",n(ch)],f(q)*(-1 if ty=="возврат" else 1),f(k)/100))
+    for c in json.load(open(d+"/декабрь/tbilisi.json",encoding="utf-8"))["receipts"]:
+        t=D.datetime.fromisoformat(c["time"][:10])
+        if c["void"] or not dec(t) or not once(c["id"]): continue
+        for l in c["lines"]: R.append((t,"T07",l["sku"],X["канал",n(l["channel"])],l["qty"]*(-1 if c["refund"] else 1),l["discount"]))
+    for c,i,t,g,ch,q,k,ty,st in list(csv.reader(open(d+"/декабрь/almaty.tsv",encoding="utf-8"),delimiter="\t"))[1:]:
+        t=D.datetime.strptime(t,"%m/%d/%Y")
+        if st=="ок" and dec(t) and once((c,i)): R.append((t,"T08","P"+g,X["канал",n(ch)],f(q)*(-1 if ty=="возврат" else 1),f(k)/100))
+    on=False
+    for a,q,k,*_ in openpyxl.load_workbook(d+"/декабрь/опт.xlsx")["Накладные"].iter_rows(values_only=True):
+        m=re.match(r"Накладная № (\d+) от (\S+), точка: (.*?)( \(аннулирована\))?$",str(a or ""))
+        if m: t=D.datetime.strptime(m[2],"%d.%m.%Y"); on=not m[4] and dec(t) and once("н"+m[1]); p=X["точка",n(m[3])]
+        elif on and a and q is not None and a not in("Товар","Итого"): R.append((t,p,X["товар",n(a)],"опт",f(str(q).replace("шт","")),f(k)/100))
+    s=W["Продажи"]; e=s.max_row; FM=[s.cell(e,c).value for c in range(8,15)]
+    for i,x in enumerate(R):
+        r=e+1+i
+        for c,v in enumerate((s.cell(e,1).value+1+i,*x),1): s.cell(r,c).value=v
+        s.cell(r,2).number_format="dd.mm.yyyy"
+        for c,v in enumerate(FM,8): s.cell(r,c).value=re.sub(rf"(?<=[A-Z]){e}\b",str(r),v)
+    for k,v in W.defined_names.items():
+        if k.startswith("пр_"): v.attr_text=v.attr_text.replace(f"${e}",f"${e+len(R)}")
+    s.auto_filter.ref=f"A4:N{e+len(R)}"
+    def down(s,a,b,c1,c2):   # формулы строки a в строку b
+        for c in range(c1,c2+1):
+            v=s.cell(a,c).value
+            if isinstance(v,str) and v.startswith("="): s.cell(b,c).value=Translator(v,s.cell(a,c).coordinate).translate_formula(s.cell(b,c).coordinate); s.cell(b,c)._style=s.cell(a,c)._style
+    W["Периоды"]["A8"]=4; W["Периоды"]["B8"]=D.datetime(2026,12,1); s=W["Цены"]; P={a:b for a,*b in list(csv.reader(open(d+"/цены_декабрь.csv",encoding="utf-8"),delimiter=";"))[1:]}
+    s["L4"]="=INDEX(цн_Периоды,4)"; s.merge_cells("L4:N4")
+    for j in range(3): c=12+j; s.cell(5,c).value=["RUB","GEL","KZT"][j]; s.cell(6,c).value=f'=4&"|"&{L(c)}5'
+    for r in range(7,67):
+        for j in range(3): s.cell(r,12+j).value=f(P[s.cell(r,1).value][j]) if s.cell(r,1).value in P else s.cell(r,9+j).value
+    W.defined_names["цн_Периоды"].attr_text="Периоды!$B$5:$B$8"; W.defined_names["цн_Ключи"].attr_text="Цены!$C$6:$N$6"; W.defined_names["цн_Матрица"].attr_text="Цены!$C$7:$N$66"
+    Z=json.load(open(d+"/новая_точка.json",encoding="utf-8")); dt=D.datetime.fromisoformat; s=W["Точки"]
+    for c,v in enumerate((Z["код"],Z["название"],Z["город"],Z["валюта"],dt(Z["открыта"]),Z["площадь"],Z["лист"],Z["управляющий"]),1): s.cell(13,c).value=v
+    t=s.tables["тблТочки"]; t.ref="A4:H13"; t.autoFilter.ref="A4:H13"; s=W["Персонал"]; a=max(r for r in range(5,121) if s.cell(r,1).value)
+    for i,x in enumerate(Z["персонал"],1):
+        for c,v in((1,s.cell(a,1).value+i),(2,x["фамилия"]),(3,"T09"),(4,x["должность"]),(5,x["оклад"]),(6,"RUB"),(7,dt(x["принят"]))): s.cell(a+i,c).value=v
+        down(s,a,a+i,11,23)
+    s=W["Аренда"]; A=Z["аренда"]
+    for c,v in((1,"T09"),(3,A["ставка в месяц"]),(4,dt(A["индексация с"])),(5,A["индексация"]),(6,A["процент с оборота"])): s.cell(13,c).value=v
+    down(s,12,13,1,18); s=W["План"]; s["A13"]="T09"; down(s,12,13,1,15)
+    for c in range(3,15): s.cell(13,c).value=Z["декабрь"]["план выручки"] if c==14 else 0
+    s=W["Свод точек"]; s["A13"]="T09"; down(s,12,13,1,12); s["A28"]="Сочи" if s["A28"].value is None else s["A28"].value; r=max(r for r in range(24,40) if s.cell(r,1).value); down(s,r-1,r,1,4)
+    s=W["Активы"]; a=max(r for r in range(5,61) if s.cell(r,1).value)
+    for i,x in enumerate(Z["активы"],1):
+        for c,v in((1,s.cell(a,1).value+i),(2,x["объект"]),(3,"T09"),(4,dt(x["куплен"])),(5,x["стоимость"]),(6,x["срок, мес."])): s.cell(a+i,c).value=v
+        down(s,a,a+i,7,19)
+    N=W.copy_worksheet(W["Таганка"]); N.title="Приморская"; W.move_sheet(N,W.sheetnames.index("Абая 10")-W.sheetnames.index("Приморская")); N["A1"]="Сочи, Приморская: прибыли и убытки, ₽"; N["B2"]="T09"
+    for c in range(3,15): N.cell(28,c).value=Z["декабрь"]["коммунальные"] if c==14 else 0; N.cell(29,c).value=Z["декабрь"]["маркетинг"] if c==14 else 0
+    s=W["Списки"]; s.cell(max(r for r in range(2,20) if s.cell(r,3).value)+1,3).value="T09"; s=W["Параметры"]; s["F8"]="Шок"
+    for r,v in zip(range(9,15),(.72,1.05,1.24,1.35,1.1,1.08)): s.cell(r,6).value=v
+    for r in(5,*range(9,15)): s.cell(r,2).value=s.cell(r,2).value.replace(":E",":F")
+    s.data_validations.dataValidation=[]; v=DataValidation(type="list",formula1='"1,2,3,4"'); v.add("B4"); s.add_data_validation(v)
+    s=W.create_sheet("Факторный анализ",W.sheetnames.index("Отчёт")+1); s["A1"]="Почему изменилась выручка"; [s.cell(4,c,v) for c,v in enumerate(("Категория","Кол-во III","Кол-во IV","Выручка III","Выручка IV","Цена III","Цена IV","Объём","Цена","Изменение"),1)]
+    for r,k in enumerate(("Хлеб","Выпечка","Торты","Кофе","Напитки","Кухня"),5):
+        q=lambda w,a:f'SUMIFS({w},пр_Категория,$A{r},пр_Месяц,">={a}",пр_Месяц,"<={a+2}")'
+        for c,v in enumerate((k,"="+q("пр_Кол",7)+"*к_Спрос","="+q("пр_Кол",10)+"*к_Спрос","="+q("пр_Выручка",7),"="+q("пр_Выручка",10),f"=D{r}/B{r}",f"=E{r}/C{r}",f"=(C{r}-B{r})*F{r}",f"=(G{r}-F{r})*C{r}",f"=E{r}-D{r}"),1): s.cell(r,c).value=v
+    s["A11"]="Итого"; [s.cell(11,c,f"=SUM({L(c)}5:{L(c)}10)") for c in(2,3,4,5,8,9,10)]; W.save(d+"/модель.xlsx")
+    def see(k):
+        b=Book.load(d+"/модель.xlsx"); b.cells["Параметры"][4,2]=k; b.reset(); return b.calc()
+    b,z=see(1),see(4); cash=[z.val["ДДС"][19,c] for c in range(3,15)]; w=min(range(5,14),key=lambda r:z.val["Свод точек"][r,7]); o=lambda v:round(v,2)
+    json.dump(dict(rows_added=len(R),net_profit=o(b.val["ОПиУ"][19,15]),net_profit_shock=o(z.val["ОПиУ"][19,15]),min_cash_shock=o(min(cash)),min_cash_month_shock=cash.index(min(cash))+1,worst_point_shock=z.cells["Свод точек"][w,1],t09_december_revenue=o(b.val["Приморская"][8,14]),price_effect_leader=b.cells["Факторный анализ"][max(range(5,11),key=lambda r:b.val["Факторный анализ"][r,9]),1],class_a_goods=sum(b.val["Товары"][r,10]=="A" for r in range(5,65))),open(d+"/ответы.json","w"))
+def run(name,go,least,calc=True,**k):
+    """least: сколько проверок может не пройти, [] — ни одной"""
+    with tempfile.TemporaryDirectory() as d:
+        t=time.time(); x=T.S[name]; x["setup"](d); go and go(d,**k)
+        if calc and go: subprocess.run([sys.executable,d+"/tools/recalc.py",d+"/модель.xlsx"],check=True,capture_output=True)
+        K=x["check"](d,""); f=[a for a,v in K if not v]; ok=least(f,K); print("ок  " if ok else "НЕТ ",name,k or ("решение" if go else "ничего не сделано"),f"{len(K)-len(f)}/{len(K)}",f"{time.time()-t:.0f}s",f[:12] if not ok or go and len(f)<8 else ""); return not ok
+def one(i): return run("table6",six,lambda f,K:sum(x.startswith("исправлено") for x in f)==1 and any("итог" in x for x in f) and any("назван" in x for x in f),calc=False,skip=i)
+if __name__=="__main__":
+    w=sys.argv[1:] or ["6","7"]; bad=0
+    if "6" in w:
+        bad+=run("table6",six,lambda f,K:not f); bad+=run("table6",None,lambda f,K:len([x for x in f if x.startswith("исправлено")])==16); bad+=run("table6",six,lambda f,K:sum(x.startswith("исправлено") for x in f)==1,cheat=True)
+    if "каждая" in w:   # по очереди не исправлена одна поломка из 16
+        from multiprocessing import Pool
+        with Pool(4) as p: bad+=sum(p.map(one,range(16)))
+    if "7" in w: bad+=run("table7",seven,lambda f,K:not f); bad+=run("table7",None,lambda f,K:len(f)>len(K)*.8); bad+=run("table7",seven,lambda f,K:len(f)>10,lazy=True)
+    sys.exit(bool(bad))

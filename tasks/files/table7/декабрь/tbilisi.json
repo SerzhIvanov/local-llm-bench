@@ -1,0 +1,2418 @@
+{
+ "branch": "Rustaveli",
+ "currency": "GEL",
+ "receipts": [
+  {
+   "id": "TB-884",
+   "time": "2026-11-30T12:04:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P028",
+     "qty": 16,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-883",
+   "time": "2026-11-29T12:03:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P037",
+     "qty": 24,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-882",
+   "time": "2026-11-28T12:02:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P035",
+     "qty": 28,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-881",
+   "time": "2026-11-27T12:01:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P056",
+     "qty": 19,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-880",
+   "time": "2026-11-26T12:00:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P050",
+     "qty": 14,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-901",
+   "time": "2026-12-01T16:47:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P036",
+     "qty": 38,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-902",
+   "time": "2026-12-01T10:57:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P012",
+     "qty": 14,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P010",
+     "qty": 24,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P054",
+     "qty": 74,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-2007",
+   "time": "2026-12-09T12:42:00+04:00",
+   "refund": false,
+   "void": true,
+   "lines": [
+    {
+     "sku": "P014",
+     "qty": 77,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-903",
+   "time": "2026-12-01T19:30:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P032",
+     "qty": 42,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P003",
+     "qty": 49,
+     "discount": 0.1,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-904",
+   "time": "2026-12-02T14:49:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P025",
+     "qty": 85,
+     "discount": 0.1,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-905",
+   "time": "2026-12-03T12:10:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P021",
+     "qty": 24,
+     "discount": 0.15,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P025",
+     "qty": 81,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-906",
+   "time": "2026-12-03T21:21:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P058",
+     "qty": 75,
+     "discount": 0.15,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-2006",
+   "time": "2026-12-06T14:15:00+04:00",
+   "refund": false,
+   "void": true,
+   "lines": [
+    {
+     "sku": "P002",
+     "qty": 37,
+     "discount": 0.15,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P045",
+     "qty": 55,
+     "discount": 0.2,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P051",
+     "qty": 50,
+     "discount": 0.05,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-907",
+   "time": "2026-12-04T13:02:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P050",
+     "qty": 45,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P030",
+     "qty": 55,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-908",
+   "time": "2026-12-04T20:25:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P006",
+     "qty": 67,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P039",
+     "qty": 64,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P052",
+     "qty": 90,
+     "discount": 0.1,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P024",
+     "qty": 16,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-909",
+   "time": "2026-12-04T14:01:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P005",
+     "qty": 78,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-910",
+   "time": "2026-12-05T10:12:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P046",
+     "qty": 78,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-911",
+   "time": "2026-12-05T21:58:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P040",
+     "qty": 36,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P043",
+     "qty": 53,
+     "discount": 0.05,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-912",
+   "time": "2026-12-05T08:17:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P051",
+     "qty": 15,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P019",
+     "qty": 26,
+     "discount": 0.1,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-913",
+   "time": "2026-12-05T13:41:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P018",
+     "qty": 54,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P017",
+     "qty": 71,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P020",
+     "qty": 14,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P013",
+     "qty": 48,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-914",
+   "time": "2026-12-06T19:36:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P013",
+     "qty": 28,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P004",
+     "qty": 17,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-915",
+   "time": "2026-12-06T17:19:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P008",
+     "qty": 61,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-916",
+   "time": "2026-12-06T21:33:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P039",
+     "qty": 41,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P023",
+     "qty": 27,
+     "discount": 0.1,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P002",
+     "qty": 68,
+     "discount": 0.2,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-917",
+   "time": "2026-12-06T14:15:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P002",
+     "qty": 37,
+     "discount": 0.15,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P045",
+     "qty": 55,
+     "discount": 0.2,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P051",
+     "qty": 50,
+     "discount": 0.05,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-918",
+   "time": "2026-12-07T21:24:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P059",
+     "qty": 70,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P055",
+     "qty": 32,
+     "discount": 0.05,
+     "channel": "hall"
+    },
+    {
+     "sku": "P052",
+     "qty": 32,
+     "discount": 0.1,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-919",
+   "time": "2026-12-07T11:55:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P016",
+     "qty": 33,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P039",
+     "qty": 11,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-920",
+   "time": "2026-12-07T19:07:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P020",
+     "qty": 79,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-2004",
+   "time": "2026-12-21T18:32:00+04:00",
+   "refund": true,
+   "void": true,
+   "lines": [
+    {
+     "sku": "P046",
+     "qty": 14,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-921",
+   "time": "2026-12-07T11:43:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P027",
+     "qty": 76,
+     "discount": 0.1,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P026",
+     "qty": 69,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-922",
+   "time": "2026-12-08T19:56:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P031",
+     "qty": 49,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P024",
+     "qty": 25,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-923",
+   "time": "2026-12-08T08:38:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P049",
+     "qty": 64,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P002",
+     "qty": 16,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-924",
+   "time": "2026-12-08T10:12:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P005",
+     "qty": 20,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P039",
+     "qty": 21,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-925",
+   "time": "2026-12-09T20:34:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P038",
+     "qty": 26,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P046",
+     "qty": 69,
+     "discount": 0.15,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-926",
+   "time": "2026-12-09T12:42:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P014",
+     "qty": 77,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-927",
+   "time": "2026-12-09T10:48:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P022",
+     "qty": 45,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-928",
+   "time": "2026-12-09T13:02:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P001",
+     "qty": 34,
+     "discount": 0.05,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-929",
+   "time": "2026-12-10T13:05:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P047",
+     "qty": 14,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P001",
+     "qty": 86,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P004",
+     "qty": 62,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-930",
+   "time": "2026-12-10T16:27:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P044",
+     "qty": 45,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-931",
+   "time": "2026-12-11T17:53:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P016",
+     "qty": 57,
+     "discount": 0.05,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P004",
+     "qty": 13,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P056",
+     "qty": 75,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-932",
+   "time": "2026-12-11T17:57:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P028",
+     "qty": 41,
+     "discount": 0.05,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P013",
+     "qty": 75,
+     "discount": 0.15,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-933",
+   "time": "2026-12-11T15:53:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P007",
+     "qty": 51,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-972",
+   "time": "2026-12-22T14:13:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P023",
+     "qty": 27,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-2003",
+   "time": "2026-12-24T14:35:00+04:00",
+   "refund": false,
+   "void": true,
+   "lines": [
+    {
+     "sku": "P053",
+     "qty": 76,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-934",
+   "time": "2026-12-12T20:22:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P030",
+     "qty": 64,
+     "discount": 0.1,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P042",
+     "qty": 24,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P017",
+     "qty": 86,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-935",
+   "time": "2026-12-12T17:51:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P043",
+     "qty": 76,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-936",
+   "time": "2026-12-13T17:01:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P020",
+     "qty": 22,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P039",
+     "qty": 86,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P060",
+     "qty": 72,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-937",
+   "time": "2026-12-13T15:51:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P042",
+     "qty": 56,
+     "discount": 0.1,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P037",
+     "qty": 22,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P029",
+     "qty": 49,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-938",
+   "time": "2026-12-13T21:22:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P024",
+     "qty": 55,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P024",
+     "qty": 13,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P011",
+     "qty": 54,
+     "discount": 0.15,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-939",
+   "time": "2026-12-14T13:48:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P060",
+     "qty": 67,
+     "discount": 0.05,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P026",
+     "qty": 73,
+     "discount": 0.15,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-940",
+   "time": "2026-12-14T14:55:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P007",
+     "qty": 33,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-941",
+   "time": "2026-12-14T08:35:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P019",
+     "qty": 53,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-942",
+   "time": "2026-12-14T20:36:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P051",
+     "qty": 87,
+     "discount": 0.1,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-2001",
+   "time": "2026-12-11T17:53:00+04:00",
+   "refund": false,
+   "void": true,
+   "lines": [
+    {
+     "sku": "P016",
+     "qty": 57,
+     "discount": 0.05,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P004",
+     "qty": 13,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P056",
+     "qty": 75,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-943",
+   "time": "2026-12-14T20:55:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P035",
+     "qty": 28,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P021",
+     "qty": 59,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P025",
+     "qty": 85,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-981",
+   "time": "2026-12-24T10:07:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P031",
+     "qty": 37,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P012",
+     "qty": 67,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-944",
+   "time": "2026-12-14T13:07:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P031",
+     "qty": 18,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-945",
+   "time": "2026-12-15T18:43:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P018",
+     "qty": 15,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P052",
+     "qty": 28,
+     "discount": 0.2,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-946",
+   "time": "2026-12-15T17:40:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P041",
+     "qty": 14,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P006",
+     "qty": 12,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-947",
+   "time": "2026-12-15T11:54:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P044",
+     "qty": 53,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P049",
+     "qty": 66,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-948",
+   "time": "2026-12-15T17:36:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P037",
+     "qty": 81,
+     "discount": 0.1,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-949",
+   "time": "2026-12-15T21:08:00+04:00",
+   "refund": true,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P006",
+     "qty": 11,
+     "discount": 0.05,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-950",
+   "time": "2026-12-15T15:47:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P014",
+     "qty": 79,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P059",
+     "qty": 26,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-951",
+   "time": "2026-12-16T20:28:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P023",
+     "qty": 56,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-952",
+   "time": "2026-12-16T09:15:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P012",
+     "qty": 12,
+     "discount": 0.1,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P022",
+     "qty": 89,
+     "discount": 0.2,
+     "channel": "hall"
+    },
+    {
+     "sku": "P014",
+     "qty": 18,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-953",
+   "time": "2026-12-16T16:33:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P036",
+     "qty": 38,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P045",
+     "qty": 43,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P036",
+     "qty": 23,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-954",
+   "time": "2026-12-16T08:00:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P034",
+     "qty": 46,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P036",
+     "qty": 87,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-955",
+   "time": "2026-12-17T16:43:00+04:00",
+   "refund": true,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P003",
+     "qty": 3,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-956",
+   "time": "2026-12-17T21:52:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P037",
+     "qty": 28,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P042",
+     "qty": 73,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-957",
+   "time": "2026-12-17T08:38:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P019",
+     "qty": 60,
+     "discount": 0.1,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P040",
+     "qty": 76,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-958",
+   "time": "2026-12-17T20:26:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P038",
+     "qty": 57,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P052",
+     "qty": 33,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P048",
+     "qty": 34,
+     "discount": 0.05,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-959",
+   "time": "2026-12-18T18:55:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P029",
+     "qty": 60,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-960",
+   "time": "2026-12-18T18:03:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P057",
+     "qty": 76,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-961",
+   "time": "2026-12-18T18:00:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P010",
+     "qty": 55,
+     "discount": 0.2,
+     "channel": "hall"
+    },
+    {
+     "sku": "P002",
+     "qty": 54,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P016",
+     "qty": 55,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-962",
+   "time": "2026-12-18T17:30:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P036",
+     "qty": 66,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-963",
+   "time": "2026-12-18T14:35:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P033",
+     "qty": 39,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P037",
+     "qty": 46,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-964",
+   "time": "2026-12-19T13:09:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P039",
+     "qty": 40,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-965",
+   "time": "2026-12-19T20:05:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P032",
+     "qty": 15,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P002",
+     "qty": 79,
+     "discount": 0.1,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P031",
+     "qty": 78,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-966",
+   "time": "2026-12-19T21:24:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P036",
+     "qty": 32,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-967",
+   "time": "2026-12-20T20:17:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P007",
+     "qty": 82,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P029",
+     "qty": 82,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-968",
+   "time": "2026-12-21T20:24:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P013",
+     "qty": 77,
+     "discount": 0.05,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-969",
+   "time": "2026-12-21T18:32:00+04:00",
+   "refund": true,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P046",
+     "qty": 14,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-970",
+   "time": "2026-12-21T12:07:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P027",
+     "qty": 66,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-971",
+   "time": "2026-12-22T08:07:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P045",
+     "qty": 43,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-972",
+   "time": "2026-12-22T14:13:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P023",
+     "qty": 27,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-953",
+   "time": "2026-12-16T16:33:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P036",
+     "qty": 38,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P045",
+     "qty": 43,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P036",
+     "qty": 23,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-973",
+   "time": "2026-12-22T08:47:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P056",
+     "qty": 35,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P043",
+     "qty": 39,
+     "discount": 0.15,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P051",
+     "qty": 21,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P059",
+     "qty": 67,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-974",
+   "time": "2026-12-22T13:51:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P018",
+     "qty": 73,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P041",
+     "qty": 75,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-2002",
+   "time": "2026-12-09T13:02:00+04:00",
+   "refund": false,
+   "void": true,
+   "lines": [
+    {
+     "sku": "P001",
+     "qty": 34,
+     "discount": 0.05,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-975",
+   "time": "2026-12-23T20:05:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P057",
+     "qty": 33,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P024",
+     "qty": 46,
+     "discount": 0.05,
+     "channel": "hall"
+    },
+    {
+     "sku": "P033",
+     "qty": 54,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-976",
+   "time": "2026-12-23T10:03:00+04:00",
+   "refund": true,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P010",
+     "qty": 6,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-977",
+   "time": "2026-12-23T08:36:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P052",
+     "qty": 81,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P057",
+     "qty": 44,
+     "discount": 0.05,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-978",
+   "time": "2026-12-23T21:04:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P050",
+     "qty": 27,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P060",
+     "qty": 24,
+     "discount": 0.15,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-2008",
+   "time": "2026-12-29T18:22:00+04:00",
+   "refund": false,
+   "void": true,
+   "lines": [
+    {
+     "sku": "P038",
+     "qty": 33,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-979",
+   "time": "2026-12-24T14:35:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P053",
+     "qty": 76,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-980",
+   "time": "2026-12-24T16:02:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P013",
+     "qty": 23,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P055",
+     "qty": 47,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-1003",
+   "time": "2026-12-31T13:12:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P037",
+     "qty": 76,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P052",
+     "qty": 58,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-981",
+   "time": "2026-12-24T10:07:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P031",
+     "qty": 37,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P012",
+     "qty": 67,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-982",
+   "time": "2026-12-24T12:48:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P006",
+     "qty": 81,
+     "discount": 0.1,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-983",
+   "time": "2026-12-25T19:57:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P052",
+     "qty": 25,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-984",
+   "time": "2026-12-25T13:07:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P006",
+     "qty": 13,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P060",
+     "qty": 59,
+     "discount": 0.2,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-985",
+   "time": "2026-12-25T12:50:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P007",
+     "qty": 55,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P032",
+     "qty": 44,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-986",
+   "time": "2026-12-25T09:17:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P010",
+     "qty": 30,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P009",
+     "qty": 50,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P056",
+     "qty": 49,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-987",
+   "time": "2026-12-25T12:55:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P045",
+     "qty": 70,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-992",
+   "time": "2026-12-27T19:40:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P057",
+     "qty": 22,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P057",
+     "qty": 37,
+     "discount": 0.1,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-988",
+   "time": "2026-12-26T18:54:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P014",
+     "qty": 58,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-974",
+   "time": "2026-12-22T13:51:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P018",
+     "qty": 73,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P041",
+     "qty": 75,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-989",
+   "time": "2026-12-26T21:16:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P005",
+     "qty": 34,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P029",
+     "qty": 49,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P022",
+     "qty": 64,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P042",
+     "qty": 21,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-990",
+   "time": "2026-12-26T18:50:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P055",
+     "qty": 88,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P007",
+     "qty": 47,
+     "discount": 0.1,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-991",
+   "time": "2026-12-27T13:09:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P012",
+     "qty": 33,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P059",
+     "qty": 60,
+     "discount": 0.05,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P001",
+     "qty": 75,
+     "discount": 0.15,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P052",
+     "qty": 68,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-932",
+   "time": "2026-12-11T17:57:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P028",
+     "qty": 41,
+     "discount": 0.05,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P013",
+     "qty": 75,
+     "discount": 0.15,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-992",
+   "time": "2026-12-27T19:40:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P057",
+     "qty": 22,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P057",
+     "qty": 37,
+     "discount": 0.1,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-993",
+   "time": "2026-12-28T15:40:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P034",
+     "qty": 13,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-994",
+   "time": "2026-12-28T15:23:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P051",
+     "qty": 90,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P040",
+     "qty": 21,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-995",
+   "time": "2026-12-29T17:28:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P029",
+     "qty": 12,
+     "discount": 0.05,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P034",
+     "qty": 31,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P041",
+     "qty": 77,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-996",
+   "time": "2026-12-29T19:22:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P038",
+     "qty": 54,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P025",
+     "qty": 50,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-997",
+   "time": "2026-12-29T13:15:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P053",
+     "qty": 36,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P041",
+     "qty": 25,
+     "discount": 0,
+     "channel": "hall"
+    }
+   ]
+  },
+  {
+   "id": "TB-998",
+   "time": "2026-12-29T18:22:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P038",
+     "qty": 33,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-999",
+   "time": "2026-12-29T08:10:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P026",
+     "qty": 57,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P059",
+     "qty": 78,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-1000",
+   "time": "2026-12-30T18:02:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P021",
+     "qty": 73,
+     "discount": 0,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P019",
+     "qty": 66,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-2005",
+   "time": "2026-12-09T12:42:00+04:00",
+   "refund": false,
+   "void": true,
+   "lines": [
+    {
+     "sku": "P014",
+     "qty": 77,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-1001",
+   "time": "2026-12-30T09:53:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P048",
+     "qty": 79,
+     "discount": 0.05,
+     "channel": "delivery"
+    },
+    {
+     "sku": "P016",
+     "qty": 15,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-1002",
+   "time": "2026-12-30T11:31:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P043",
+     "qty": 52,
+     "discount": 0.2,
+     "channel": "hall"
+    },
+    {
+     "sku": "P053",
+     "qty": 38,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P013",
+     "qty": 72,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-1003",
+   "time": "2026-12-31T13:12:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P037",
+     "qty": 76,
+     "discount": 0,
+     "channel": "takeaway"
+    },
+    {
+     "sku": "P052",
+     "qty": 58,
+     "discount": 0,
+     "channel": "delivery"
+    }
+   ]
+  },
+  {
+   "id": "TB-2000",
+   "time": "2026-12-15T17:36:00+04:00",
+   "refund": false,
+   "void": true,
+   "lines": [
+    {
+     "sku": "P037",
+     "qty": 81,
+     "discount": 0.1,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-1004",
+   "time": "2026-12-31T17:55:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P023",
+     "qty": 44,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P052",
+     "qty": 41,
+     "discount": 0.15,
+     "channel": "hall"
+    },
+    {
+     "sku": "P028",
+     "qty": 17,
+     "discount": 0.05,
+     "channel": "takeaway"
+    }
+   ]
+  },
+  {
+   "id": "TB-1005",
+   "time": "2026-12-31T11:17:00+04:00",
+   "refund": false,
+   "void": false,
+   "lines": [
+    {
+     "sku": "P004",
+     "qty": 24,
+     "discount": 0,
+     "channel": "hall"
+    },
+    {
+     "sku": "P057",
+     "qty": 36,
+     "discount": 0,
+     "channel": "takeaway"
+    }
+   ]
+  }
+ ]
+}

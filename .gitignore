@@ -7,3 +7,5 @@ harnesses.json
 __pycache__/
 .DS_Store
 .venv/
+# готовые ролики: там живой человек
+results/**/works/**/reel-*/

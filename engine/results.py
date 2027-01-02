@@ -22,12 +22,15 @@ def clean(t,url=""):
 def saver(m,suite,f):
     meta=dict(model=m.name,served=m.id.rstrip("/").split("/")[-1] if m.id.startswith(("/","~")) else m.id,suite=suite,bench=VERSION,date=datetime.date.today().isoformat(),settings=dict(fast=m.fast,think=m.think,agent=m.agent,parallel=m.parallel,context=m.context,inputs=sorted(m.sees)))
     return lambda x: write(f,clean(json.dumps({**meta,**x},ensure_ascii=False,indent=1),m.url)+"\n")
+def failed(f):
+    """Задачи, где хоть один повтор набрал не всё, и ролики: их сравнивает человек, баллов у них нет. Остальные задачи без автоматической оценки сюда не входят."""
+    return list(dict.fromkeys(r["id"] for r in load(f)["res"] if r["score"] not in(1,None) or r.get("film")))
 def rows(d,suites):
     """Строки таблицы одной модели: название -> значение."""
     T={}; W={}; V=set(); G={}; Y=[]
     for f in sorted(os.listdir(d+"/data")):
         if not f.endswith(".json") or f.endswith("-part.json"): continue
-        x=load(f"{d}/data/{f}"); k=f[:-5]; V.add(x.get("bench","?")); Y+=[x["memory"]] if x.get("memory") else []
+        x=load(f"{d}/data/{f}"); k=f[:-5].replace("-retry"," (повтор невыполненного)")+(" (не закончено)" if x.get("done") is False else ""); V.add(x.get("bench","?")); Y+=[x["memory"]] if x.get("memory") else []
         if x["suite"]=="speed":
             for p in x["prefill"]: T[f"Префил, вход около {round(p['prompt'],-3) or p['prompt']} ток"]=f"{p['prefill_tps']} ток/с"
             for p in x["parallel"]: T[f"Генерация, запросов сразу: {p['requests']}"]=f"{p['total_tps']} ток/с"
@@ -40,6 +43,14 @@ def rows(d,suites):
     Y={AVG:ru(sum(y["avg_gib"]*y["samples"] for y in Y)/sum(y["samples"] for y in Y)),MAX:ru(max(y["max_gib"] for y in Y))} if Y else {}
     return {**T,**W},V,Y
 def table(head,body): return "\n".join("| "+" | ".join(str(c).replace("|","\\|").replace("\n"," ") for c in r)+" |" for r in [head,["---"]*len(head),*body])
+def parts(d):
+    """Большие проекты по частям: что проходило сразу после своей части и что осталось рабочим в конце."""
+    o=""; N={"site":"Сайт кинофестиваля","site3d":"3D-комната","game":"Игра","reel-effects":"Рилс с анимациями","reel-basic":"Базовый монтаж"}; n=lambda L:f"{sum(v for _,v in L)}/{len(L)}" if L else "—"
+    for f in sorted(os.listdir(d+"/data")):
+        if f.startswith("big-") and f.endswith(".json"):
+            for r in load(f"{d}/data/{f}")["res"]:
+                if r.get("steps"): o+=f"\n\n### {N[r['id']]}{' (повтор невыполненного)' if '-retry' in f else ''}\n\n"+table(["Часть","Сразу","В конце","Время"],[[x["part"],n(x["checks"]),n(x["final"]),f"{x['s']/60:.0f} мин"+(", не успела" if x["timeout"] else "")] for x in r["steps"]])
+    return "\n\n## Большие проекты по частям\n\nСколько проверок проходило сразу после своей части и сколько осталось в готовой работе."+o if o else ""
 def report(suites):
     M={}; V=set()
     L=["low","medium","high","xhigh"]  # уровни рассуждений одной модели идут от низкого к высокому, а не по алфавиту
@@ -52,9 +63,9 @@ def report(suites):
         c={**CARD,**load(d+"/card.json")}
         if y: c["memory_avg"],c["memory_max"]=y[AVG],y[MAX]
         V|=v; M[m]=(c,T); info=[(LABEL[k],c[k]) for k in CARD if c[k] not in("",None)]
-        works=[f"- [{os.path.relpath(p,d)}]({os.path.relpath(p,d)})" for p,s,_ in sorted(os.walk(d+"/works")) if "work" in s and p.count("/")-d.count("/")==3]
+        works=[f"- [{os.path.relpath(p,d)}]({os.path.relpath(p,d)})" for p,s,F in sorted(os.walk(d+"/works")) if p.count("/")-d.count("/")==3 and "work" in s]
         f=d+"/README.md"; old=open(f,encoding="utf-8").read().split(NOTES,1)[1] if os.path.exists(f) and NOTES in open(f,encoding="utf-8").read() else "\n"
-        write(f,f"# {c['name'] or m}\n\n"+table(["Параметр","Значение"],info+[("Версия тестов",", ".join(sorted(v)))])+"\n\n## Результаты\n\n"+table(["Тест","Итог"],T.items())+("\n\n## Работы\n\n"+"\n".join(works) if works else "")+"\n\nОтветы и списки проверок лежат в [data](data).\n\n"+NOTES+old)
+        write(f,f"# {c['name'] or m}\n\n"+table(["Параметр","Значение"],info+[("Версия тестов",", ".join(sorted(v)))])+"\n\n## Результаты\n\n"+table(["Тест","Итог"],T.items())+parts(d)+("\n\n## Работы\n\n"+"\n".join(works) if works else "")+"\n\nОтветы и списки проверок лежат в [data](data).\n\n"+NOTES+old)
     if not M: raise SystemExit("В results/ пока нет прогонов")
     K=list(dict.fromkeys(k for _,T in M.values() for k in T)); K.sort(key=lambda k:k.startswith("Время: "))
     t=table(["Тест",*[f"[{c['name'] or m}]({m}/README.md)" for m,(c,_) in M.items()]],[[LABEL[k],*[(str(c[k]).replace(".",",") if k=="size_gb" else c[k]) or ("не измеряли" if k.startswith("memory") else "") for c,_ in M.values()]] for k in("quant","size_gb","memory_avg","memory_max","server","hardware") if k.startswith("memory") or any(c[k] for c,_ in M.values())]+[[k,*[T.get(k,"не запускали") for _,T in M.values()]] for k in K])

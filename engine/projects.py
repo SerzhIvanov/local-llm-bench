@@ -16,13 +16,18 @@ def names(name):
     try: return hidden(name,root,w)
     finally: shutil.rmtree(root,ignore_errors=True)
 def suite(w,root): return subprocess.run([*box(profile(root,[1])),PY,"-B","-m","unittest","discover","-s","tests","-t","."],cwd=w,env={"PATH":"/usr/bin:/bin","HOME":root+"/tmp","TMPDIR":root+"/tmp","PYTHONIOENCODING":"utf-8"},capture_output=True,text=True,timeout=300).returncode==0
+def pick(name,only):
+    """Какие описания давать модели. Номер можно писать как 2 или dispatch-2. Если задачи идут друг за другом, они повторяются все: следующая опирается на прошлые."""
+    c=P[name]; T=sorted(glob.glob(f"{H}/{name}/base/{c['tickets']}")); K=[os.path.basename(f).lstrip("0")[0] for f in T]
+    if not only: return list(zip(K,T))
+    want={str(x).removeprefix(name+"-") for x in only}
+    if want-set(K): raise SystemExit("Нет задач: "+", ".join(sorted(want-set(K))))
+    return [(k,f) for k,f in zip(K,T) if c["chain"] or k in want]
 def run(m,name,reps,save,harness="qwen",only=None,limit=3600):
-    c=P[name]; ref=names(name); assert ref and all(ref.values()),"эталон не проходит свои проверки"; R=[]; r=Runner(m,harness); t0=time.time(); T=sorted(glob.glob(f"{H}/{name}/base/{c['tickets']}"))
+    c=P[name]; ref=names(name); assert ref and all(ref.values()),"эталон не проходит свои проверки"; R=[]; r=Runner(m,harness); t0=time.time(); T=pick(name,only)
     for i in range(reps):
         root=None
-        for f in T:
-            b=os.path.basename(f); k=b.lstrip("0")[0]
-            if only and k not in only: continue
+        for k,f in T:
             if root is None or not c["chain"]: root=r.new(f"{name}-{i}" if c["chain"] else f"{name}-{k}-{i}"); w=root+"/work"; shutil.rmtree(w); shutil.copytree(f"{H}/{name}/base",w)
             x=r.go(root,"Выполни задачу из этого описания.\n\n"+open(f).read()+FOOT,limit,200); h=hidden(name,root,w); x["checks"]=[(a,bool(h.get(a))) for a in ref if a[0]==k]+[("тесты проекта",suite(w,root))]; x["score"]=round(sum(v for _,v in x["checks"])/len(x["checks"]),4); x.update(id=f"{name}-{k}",rep=i)
             if c["chain"]: x["broken_before"]=[a for a in ref if a[0]<k and not h.get(a)]

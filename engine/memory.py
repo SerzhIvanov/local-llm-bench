@@ -13,7 +13,7 @@ def tree(port):
     return P
 class Meter:
     def __init__(s,url,every=1.0):
-        u=urllib.parse.urlsplit(url); s.every=every; s.sum=s.max=s.n=0; s.stop=threading.Event(); s.t=None
+        u=urllib.parse.urlsplit(url); s.every=every; s.sum=s.max=s.n=s.first=0; s.stop=threading.Event(); s.t=None
         s.port=u.port or (443 if u.scheme=="https" else 80) if LIB and u.hostname in("127.0.0.1","localhost","::1") else None
     def loop(s):
         i=0
@@ -21,7 +21,7 @@ class Meter:
             try:
                 if i%15==0: P=tree(s.port)  # состав процессов меняется редко
                 v=[x for p in P if (x:=footprint(p))]
-                if v: t=sum(v); s.sum+=t; s.n+=1; s.max=max(s.max,t)
+                if v: t=sum(v); s.first=s.first or t; s.sum+=t; s.n+=1; s.max=max(s.max,t)
             except Exception: pass
             i+=1; s.stop.wait(s.every)
     def __enter__(s):
@@ -30,4 +30,4 @@ class Meter:
     def __exit__(s,*a):
         s.stop.set()
         if s.t: s.t.join(5)
-    def stats(s): return dict(avg_gib=round(s.sum/s.n/2**30,1),max_gib=round(s.max/2**30,1),samples=s.n) if s.n else None
+    def stats(s): return dict(start_gib=round(s.first/2**30,1),avg_gib=round(s.sum/s.n/2**30,1),max_gib=round(s.max/2**30,1),samples=s.n) if s.n else None

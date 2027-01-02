@@ -23,5 +23,6 @@ class Services:
         for p in s.p:
             try: os.killpg(p.pid,signal.SIGKILL)
             except ProcessLookupError: pass
+            except PermissionError: p.kill()  # macOS так отвечает, если часть группы Chrome уже завершается; следующий процесс всё равно надо закрыть
             p.wait()
         shutil.rmtree(s.d,ignore_errors=True)
