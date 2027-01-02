@@ -3,8 +3,9 @@ import datetime,json,os,re
 from client import ROOT
 VERSION="1"  # увеличьте, если поменялись задания или проверки: результаты разных версий сравнивать нельзя
 BASE=ROOT+"/results"; NOTES="<!-- Ниже ваши заметки, bench.py report их не трогает -->"
-CARD={"name":"","link":"","quant":"","size_gb":None,"server":"","hardware":"","note":""}
-LABEL={"name":"Модель","link":"Где взять","quant":"Сборка","size_gb":"Размер, ГБ","server":"Сервер","hardware":"Железо","note":"Примечание"}
+AVG="Память за работой, средняя, ГиБ"; MAX="Память за работой, максимум, ГиБ"  # измеряет memory.py; в карточку вписывают вручную, если замера не было
+CARD={"name":"","link":"","quant":"","size_gb":None,"server":"","hardware":"","memory_avg":"","memory_max":"","note":""}
+LABEL={"name":"Модель","link":"Где взять","quant":"Сборка","size_gb":"Размер, ГБ","server":"Сервер","hardware":"Железо","memory_avg":AVG,"memory_max":MAX,"note":"Примечание"}
 def load(f): return json.load(open(f,encoding="utf-8"))
 def write(f,t):
     with open(f+".tmp","w",encoding="utf-8") as o: o.write(t)
@@ -23,10 +24,10 @@ def saver(m,suite,f):
     return lambda x: write(f,clean(json.dumps({**meta,**x},ensure_ascii=False,indent=1),m.url)+"\n")
 def rows(d,suites):
     """Строки таблицы одной модели: название -> значение."""
-    T={}; W={}; V=set(); G={}
+    T={}; W={}; V=set(); G={}; Y=[]
     for f in sorted(os.listdir(d+"/data")):
         if not f.endswith(".json") or f.endswith("-part.json"): continue
-        x=load(f"{d}/data/{f}"); k=f[:-5]; V.add(x.get("bench","?"))
+        x=load(f"{d}/data/{f}"); k=f[:-5]; V.add(x.get("bench","?")); Y+=[x["memory"]] if x.get("memory") else []
         if x["suite"]=="speed":
             for p in x["prefill"]: T[f"Префил, вход около {round(p['prompt'],-3) or p['prompt']} ток"]=f"{p['prefill_tps']} ток/с"
             for p in x["parallel"]: T[f"Генерация, запросов сразу: {p['requests']}"]=f"{p['total_tps']} ток/с"
@@ -35,7 +36,9 @@ def rows(d,suites):
             if r["score"] is not None: G.setdefault(r.get("group") or re.split("[:,]",suites[x["suite"]])[0]+k[len(x["suite"]):],[]).append(r["score"])
         W["Время: "+k]=f"{x['wall']/60:.1f} мин"
     for g,v in G.items(): T[g]=f"{sum(a==1 for a in v)}/{len(v)}, балл {100*sum(v)/len(v):.0f}%"
-    return {**T,**W},V
+    ru=lambda v:f"{v:.1f}".replace(".",",")
+    Y={AVG:ru(sum(y["avg_gib"]*y["samples"] for y in Y)/sum(y["samples"] for y in Y)),MAX:ru(max(y["max_gib"] for y in Y))} if Y else {}
+    return {**T,**W},V,Y
 def table(head,body): return "\n".join("| "+" | ".join(str(c).replace("|","\\|").replace("\n"," ") for c in r)+" |" for r in [head,["---"]*len(head),*body])
 def report(suites):
     M={}; V=set()
@@ -44,15 +47,17 @@ def report(suites):
     for m in sorted(os.listdir(BASE),key=order) if os.path.isdir(BASE) else []:
         d=f"{BASE}/{m}"
         if not os.path.exists(d+"/card.json") or not os.path.isdir(d+"/data"): continue
-        T,v=rows(d,suites)
+        T,v,y=rows(d,suites)
         if not T: continue
-        c={**CARD,**load(d+"/card.json")}; V|=v; M[m]=(c,T); info=[(LABEL[k],c[k]) for k in CARD if c[k] not in("",None)]
+        c={**CARD,**load(d+"/card.json")}
+        if y: c["memory_avg"],c["memory_max"]=y[AVG],y[MAX]
+        V|=v; M[m]=(c,T); info=[(LABEL[k],c[k]) for k in CARD if c[k] not in("",None)]
         works=[f"- [{os.path.relpath(p,d)}]({os.path.relpath(p,d)})" for p,s,_ in sorted(os.walk(d+"/works")) if "work" in s and p.count("/")-d.count("/")==3]
         f=d+"/README.md"; old=open(f,encoding="utf-8").read().split(NOTES,1)[1] if os.path.exists(f) and NOTES in open(f,encoding="utf-8").read() else "\n"
         write(f,f"# {c['name'] or m}\n\n"+table(["Параметр","Значение"],info+[("Версия тестов",", ".join(sorted(v)))])+"\n\n## Результаты\n\n"+table(["Тест","Итог"],T.items())+("\n\n## Работы\n\n"+"\n".join(works) if works else "")+"\n\nОтветы и списки проверок лежат в [data](data).\n\n"+NOTES+old)
     if not M: raise SystemExit("В results/ пока нет прогонов")
     K=list(dict.fromkeys(k for _,T in M.values() for k in T)); K.sort(key=lambda k:k.startswith("Время: "))
-    t=table(["Тест",*[f"[{c['name'] or m}]({m}/README.md)" for m,(c,_) in M.items()]],[[LABEL[k],*[c[k] or "" for c,_ in M.values()]] for k in("quant","server","hardware") if any(c[k] for c,_ in M.values())]+[[k,*[T.get(k,"не запускали") for _,T in M.values()]] for k in K])
+    t=table(["Тест",*[f"[{c['name'] or m}]({m}/README.md)" for m,(c,_) in M.items()]],[[LABEL[k],*[(str(c[k]).replace(".",",") if k=="size_gb" else c[k]) or ("не измеряли" if k.startswith("memory") else "") for c,_ in M.values()]] for k in("quant","size_gb","memory_avg","memory_max","server","hardware") if k.startswith("memory") or any(c[k] for c,_ in M.values())]+[[k,*[T.get(k,"не запускали") for _,T in M.values()]] for k in K])
     warn="\n\n**Внимание:** прогоны сделаны на разных версиях тестов ("+", ".join(sorted(V))+"), сравнивать их напрямую нельзя." if len(V)>1 else ""
     f=BASE+"/README.md"; s=open(f,encoding="utf-8").read(); a,b="<!-- таблица -->","<!-- конец таблицы -->"
     write(f,s.split(a)[0]+a+"\n"+t+warn+"\n"+b+s.split(b)[1]); print(t+warn); audit()

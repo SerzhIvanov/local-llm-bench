@@ -22,7 +22,8 @@ def main():
     if a.cmd=="selftest": sys.exit(subprocess.run([sys.executable,ROOT+"/engine/tests/selftest.py"]).returncode)
     from client import Model
     m=Model(a.model); only=a.only.split(",") if a.only else None; d=results.folder(m.name); tag="" if a.harness=="qwen" else "-"+a.harness; tag+=f"-{a.profile}" if a.suite=="big" else ""; f=f"{d}/data/{a.suite}{tag}{'-part' if only else ''}.json"
-    save=results.saver(m,a.suite,f)
+    import memory
+    put=results.saver(m,a.suite,f); mem=memory.Meter(m.url).__enter__(); save=lambda x:put({**x,"memory":mem.stats()})
     n=a.suite; c=oneshots(n)
     if c is not None:
         import oneshot
